@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-11-28T21:23:42.829250Z",
+  "generatedAt": "2026-11-29T02:24:32.339741Z",
   "posts": [
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2126849018303226196",
+      "handle": "CryptoKid",
+      "author": "Crypto Kid",
+      "sourceId": "kid-x",
+      "url": "https://x.com/CryptoKid/status/2126849018303226196",
+      "publishedAt": "2026-11-29T01:21:35Z",
+      "text": "My worst case level for $BTC this bear market is shaping up to be at $39,000.\n\nIf we are going to face one more heavy drop downwards, it will likely start soon (2-3 weeks).\n\nNot waiting for any magical number to buy, I’m a buyer already.\n\nBut potential low price targets are",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "originalCheckedAt": "2026-11-29T02:24:32.339741Z",
+      "swedish": {
+        "text": "Min mest pessimistiska bedömning för BTC under den här nedgången ser ut att vara vid 39 000 dollar.\n\nOm vi ska få uppleva ytterligare en kraftig nedgång, är det troligt att den kommer att börja snart (inom 2-3 veckor).\n\nJag väntar inte på att nå någon magisk siffra innan jag köper, jag är redan en köpare.\n\nMen potentiella låga riktkurser är:",
+        "method": "translation",
+        "sourceHash": "9b6996d127d0fb659f13176425799e2b771fcd915a5c520acf93be4f09bc9ad2",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
     {
       "sourceTruncated": false,
       "media": [
@@ -503,6 +533,36 @@
     },
     {
       "sourceTruncated": false,
+      "media": [],
+      "id": "2126609876289990665",
+      "handle": "MMCrypto",
+      "author": "MMCrypto",
+      "sourceId": "mmcrypto-x",
+      "url": "https://x.com/MMCrypto/status/2126609876289990665",
+      "publishedAt": "2026-11-28T09:31:19Z",
+      "text": "BITCOIN: Another POV!\n[down / up - 70% / 30%] https://t.co/ZkDh38Gq5N",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "originalCheckedAt": "2026-11-29T02:24:32.339741Z",
+      "swedish": {
+        "text": "Bitcoin: En annan synvinkel!\n[Nedgång / Uppgång - 70 % / 30 %]",
+        "method": "translation",
+        "sourceHash": "152b23f12290ecd86a9144dcf36af3605f34b8745260a6ce42b9c5b38f5751ea",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
       "media": [
         {
           "url": "https://pbs.twimg.com/media/HYMkEHxagAABgZt.jpg",
@@ -656,6 +716,36 @@
     },
     {
       "sourceTruncated": false,
+      "media": [],
+      "id": "2126578200117690567",
+      "handle": "CryptoKid",
+      "author": "Crypto Kid",
+      "sourceId": "kid-x",
+      "url": "https://x.com/CryptoKid/status/2126578200117690567",
+      "publishedAt": "2026-11-28T07:25:27Z",
+      "text": "According to my research so far, $WLFI did this to themselves.\n\nThey reportedly have 5.1B WLFI pledged on Dolomite as collateral, with a liquidation price near $0.021.\n\nTo defend it, they dumped $20M of ETH at $1,655, after buying at $3,244. That's a $19M realised loss.\n\nThe cash",
+      "coins": [
+        "ETH"
+      ],
+      "categories": [
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "originalCheckedAt": "2026-11-29T02:24:32.339741Z",
+      "swedish": {
+        "text": "Enligt min forskning hittills, så gjorde $wlfi detta själva.\n\nEnligt uppgifter har de 5,1 miljarder WLFI-tokens som är pantsatta som säkerhet på Dolomite, och en potentiell likvidationspris nära 0,021 dollar.\n\nFör att försvara sin position sålde de för 20 miljoner dollar i ETH till ett pris av 1 655 dollar, efter att ha köpt det för 3 244 dollar. Det resulterade i en realiserad förlust på 19 miljoner dollar.\n\nKontanterna.",
+        "method": "translation",
+        "sourceHash": "db534ffd912e744d71b9cbe22de55d40b9ae665f025702b7922decaedbae7768",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
       "media": [
         {
           "url": "https://pbs.twimg.com/amplify_video_thumb/2126514588170821632/img/QSbXoS2RAoA267Fi.jpg",
@@ -716,6 +806,36 @@
         "text": "Familjen Trumps kryptovaluta \"World Liberty Financial\" (symbol: $wlfi) har kraschat med över 35% under loppet av 15 minuter.",
         "method": "translation",
         "sourceHash": "9408bc6d1ffc57febcfb60c17c30d10d4e1f6967412793aab8618705e7fddaf6",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2126509356934127638",
+      "handle": "CryptoKid",
+      "author": "Crypto Kid",
+      "sourceId": "kid-x",
+      "url": "https://x.com/CryptoKid/status/2126509356934127638",
+      "publishedAt": "2026-11-28T02:51:53Z",
+      "text": "This line held at $1,006 in July 2022 and again at $1,385 in April 2025.\n\nToday it's being tested at $1,665 for the third time.\n\nIf you believe in Ethereum for the long term, I don't think there's a better accumulation zone than where we're trading right now.\n\nBut if this line https://t.co/LWYtqgd1cQ",
+      "coins": [
+        "ETH"
+      ],
+      "categories": [
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "originalCheckedAt": "2026-11-29T02:24:32.339741Z",
+      "swedish": {
+        "text": "Denna nivå noterades på 1 006 dollar i juli 2022 och återigen på 1 385 dollar i april 2025.\n\nIdag testas den för tredje gången till ett pris av 1 665 dollar.\n\nOm du tror på Ethereum på lång sikt, så tror jag inte att det finns en bättre tidpunkt för att köpa än just nu, när vi handlar till dessa priser.\n\nMen om den här linjen...",
+        "method": "translation",
+        "sourceHash": "8380b73116dcaaf797301c2a5941e26b9302d9a595ff9d9e683c69550f622afe",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -1207,6 +1327,37 @@
         "text": "Att uppnå ett nytt rekordhögt pris för Bitcoin under 2027.",
         "method": "translation",
         "sourceHash": "273cedf3930667d1e13fe193877f99a9f87a8b42db11c3ef5d2f96920c38a04e",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2126326029728063994",
+      "handle": "saylor",
+      "author": "Michael Saylor",
+      "sourceId": "saylor-x",
+      "url": "https://x.com/saylor/status/2126326029728063994",
+      "publishedAt": "2026-11-27T14:43:25Z",
+      "text": "On Nov. 25, the 13-week U.S. Treasury bill (IRX), a three-month benchmark for dollar credit, was quoted at a 4.16% discount rate. Stretch ($STRC) had a 12.24% effective yield. Our ambition is for Stretch to become the three-month benchmark for Digital Credit built on Bitcoin.",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin",
+        "Institutionellt"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "originalCheckedAt": "2026-11-29T02:24:32.339741Z",
+      "swedish": {
+        "text": "Den 25 november handlades den amerikanska statsobligationen med en löptid på 13 veckor (irx), en referens för dollarfordringar med en löptid på tre månader, till en diskontränta på 4,16 %. Stretch ($STRC) hade en effektiv avkastning på 12,24 %. Vårt mål är att Stretch ska bli referensen för digitala krediter baserade på Bitcoin, med en löptid på tre månader.",
+        "method": "translation",
+        "sourceHash": "071ef3069c17b3ee8acb24c075a414e789a68d976796c647a996d00efecdb0e3",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -1883,6 +2034,36 @@
     },
     {
       "sourceTruncated": false,
+      "media": [],
+      "id": "2126235483873361999",
+      "handle": "MMCrypto",
+      "author": "MMCrypto",
+      "sourceId": "mmcrypto-x",
+      "url": "https://x.com/MMCrypto/status/2126235483873361999",
+      "publishedAt": "2026-11-27T08:43:37Z",
+      "text": "BITCOIN: I JUST LOST $10 MILLION [but here is my new Trade]\n\n👉 https://t.co/OpgckJvAFx (click) https://t.co/croLOjUICp",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "originalCheckedAt": "2026-11-29T02:24:32.339741Z",
+      "swedish": {
+        "text": "Bitcoin: Jag har just förlorat 10 miljoner dollar, men här är min nya handelsstrategi.\n\n(klicka)",
+        "method": "translation",
+        "sourceHash": "78a82bc3cca0330d18261691b5dc13ba616180e8e8a2d386a6ec2dda676b1898",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
       "media": [
         {
           "url": "https://pbs.twimg.com/media/HYHicHfWcAAL2A0.jpg",
@@ -1944,6 +2125,36 @@
         "text": "Bitcoin har en tendens att sätta din tålamod på prov, men varje marknadsfas är en påminnelse om att historien inte är över.\n\nNya möjligheter uppstår alltid. Förbli fokuserad. ₿",
         "method": "translation",
         "sourceHash": "1fd364bdd901c6f4f88bf7062106c702165bc8bd239ba8e183e375594c1d07b8",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2126209963869843912",
+      "handle": "MMCrypto",
+      "author": "MMCrypto",
+      "sourceId": "mmcrypto-x",
+      "url": "https://x.com/MMCrypto/status/2126209963869843912",
+      "publishedAt": "2026-11-27T07:02:13Z",
+      "text": "Bitcoin W & Double Bottom Looming: 👇 https://t.co/grz1ZsCM83",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "originalCheckedAt": "2026-11-29T02:24:32.339741Z",
+      "swedish": {
+        "text": "Bitcoin visar tecken på en \"W\"-formation och en potentiell \"dubbel botten\":",
+        "method": "translation",
+        "sourceHash": "fd1c347bbe9e5b585f93db12b24fcc95f96673f074057d9c5dd89b703ffb4a05",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -3933,96 +4144,6 @@
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [],
-      "id": "2121787960810942665",
-      "handle": "CryptoKid",
-      "author": "Crypto Kid",
-      "sourceId": "kid-x",
-      "url": "https://x.com/CryptoKid/status/2121787960810942665",
-      "publishedAt": "2026-11-15T02:10:45Z",
-      "text": "So let me get this straight… Aliens landing on Earth is BEARISH FOR BITCOIN????",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "originalCheckedAt": "2026-11-21T22:22:49.316889Z",
-      "swedish": {
-        "text": "Så låt mig bara bekräfta att jag förstår rätt... Att utomjordingar landar på jorden är negativt för Bitcoin????",
-        "method": "translation",
-        "sourceHash": "88b3611ed2d672060ca629fb55cf86bf62c43b1d60ea798402163f5923c5010e",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [],
-      "id": "2121782957807747423",
-      "handle": "CryptoKid",
-      "author": "Crypto Kid",
-      "sourceId": "kid-x",
-      "url": "https://x.com/CryptoKid/status/2121782957807747423",
-      "publishedAt": "2026-11-15T01:50:52Z",
-      "text": "MULTI-MONTH $BTC LONG LIQUIDATIONS TAKEN OUT!\n\nMarket makers have once again flushed the majority of our market.\n\nThis could create a short-term recovery. https://t.co/ewYgZc3U5b",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "originalCheckedAt": "2026-11-21T22:22:49.316889Z",
-      "swedish": {
-        "text": "Långa positioner i BTC med löptider om flera månader har avslutats med förlust!\n\nMarknadsaktörerna har återigen påverkat majoriteten av vår marknad.\n\nDetta kan leda till en tillfällig återhämtning.",
-        "method": "translation",
-        "sourceHash": "678aca8060a91e0437e16023a11af5c90ce834437ed6d4400999b2448fa86a0b",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [],
-      "id": "2121744521222590868",
-      "handle": "MMCrypto",
-      "author": "MMCrypto",
-      "sourceId": "mmcrypto-x",
-      "url": "https://x.com/MMCrypto/status/2121744521222590868",
-      "publishedAt": "2026-11-14T23:18:08Z",
-      "text": "Bitcoin: Our very, very last line of defense. https://t.co/AqyObpzzLO",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "originalCheckedAt": "2026-11-22T10:06:16.462536Z",
-      "swedish": {
-        "text": "Bitcoin: Vår allra, allra sista försvarslinje.",
-        "method": "translation",
-        "sourceHash": "f17942fac5095705ab3636800102b6726f7d7aead6c46bd5cfd26ed252779a4d",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
     }
   ],
   "sources": [
@@ -4031,32 +4152,20 @@
       "name": "Watcher.Guru – X",
       "handle": "WatcherGuru",
       "url": "https://x.com/WatcherGuru",
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastSuccessAt": "2026-11-29T02:24:32.339741Z",
       "lastIndividualSuccessAt": "2026-11-19T17:41:16.069597Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 10
-        },
-        {
-          "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
-        },
-        {
-          "method": "public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "eligiblePosts": 8
         }
       ],
-      "newestAvailableAt": "2026-11-28T19:45:54+00:00",
-      "lastProfileSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "newestAvailableAt": "2026-11-29T01:01:58+00:00",
+      "lastProfileSuccessAt": "2026-11-29T02:24:32.339741Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
@@ -4067,20 +4176,25 @@
       "name": "Crypto Rover – X",
       "handle": "cryptorover",
       "url": "https://x.com/cryptorover",
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastSuccessAt": "2026-11-29T02:24:32.339741Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
           "eligiblePosts": 18
+        },
+        {
+          "method": "x-public-profile-reference",
+          "result": "ok",
+          "candidateIds": 5
         }
       ],
       "newestAvailableAt": "2026-11-28T20:58:00+00:00",
-      "lastProfileSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastProfileSuccessAt": "2026-11-29T02:24:32.339741Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
@@ -4091,10 +4205,10 @@
       "name": "The Moon Show – X",
       "handle": "TheMoonShow",
       "url": "https://x.com/TheMoonShow",
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastSuccessAt": "2026-11-29T02:24:32.339741Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
@@ -4104,19 +4218,22 @@
         },
         {
           "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "result": "ok",
+          "candidateIds": 5
         },
         {
-          "method": "public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "method": "individual-post",
+          "id": "2126698619856462245",
+          "result": "rejected"
+        },
+        {
+          "method": "individual-post",
+          "id": "2126681539870380205",
+          "result": "rejected"
         }
       ],
       "newestAvailableAt": "2026-11-28T15:24:12+00:00",
-      "lastProfileSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastProfileSuccessAt": "2026-11-29T02:24:32.339741Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 29,
@@ -4127,11 +4244,11 @@
       "name": "Michael Saylor – X",
       "handle": "saylor",
       "url": "https://x.com/saylor",
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-28T21:23:42.829250Z",
-      "lastIndividualSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastSuccessAt": "2026-11-29T02:24:32.339741Z",
+      "lastIndividualSuccessAt": "2026-11-29T02:24:32.339741Z",
       "attempts": [
         {
           "method": "user-id",
@@ -4143,19 +4260,32 @@
           "result": "error",
           "error": "HTTPError",
           "httpStatus": 429,
-          "retryAfterAt": "2026-11-28T21:53:42.829250Z"
+          "retryAfterAt": "2026-11-29T02:54:32.339741Z"
         },
         {
           "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "result": "ok",
+          "candidateIds": 5
         },
         {
-          "method": "public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "method": "individual-post",
+          "id": "2126730262054883547",
+          "result": "rejected"
+        },
+        {
+          "method": "individual-post",
+          "id": "2126326029728063994",
+          "result": "ok"
+        },
+        {
+          "method": "individual-post",
+          "id": "2126008963850518995",
+          "result": "rejected"
+        },
+        {
+          "method": "individual-post",
+          "id": "2125941406128607460",
+          "result": "rejected"
         },
         {
           "method": "individual-post",
@@ -4166,47 +4296,27 @@
           "method": "individual-post",
           "id": "2109253809176232059",
           "result": "rejected"
-        },
-        {
-          "method": "individual-post",
-          "id": "2125390580305846369",
-          "result": "ok"
-        },
-        {
-          "method": "individual-post",
-          "id": "2125228316986646901",
-          "result": "ok"
-        },
-        {
-          "method": "individual-post",
-          "id": "2124628454540759493",
-          "result": "ok"
-        },
-        {
-          "method": "individual-post",
-          "id": "2124581068053631407",
-          "result": "ok"
         }
       ],
       "newestAvailableAt": "2026-04-04T14:37:46+00:00",
-      "lastProfileSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastProfileSuccessAt": "2026-11-29T02:24:32.339741Z",
       "errorType": "HTTPError",
       "httpStatus": 429,
       "profileConnection": "limited",
       "message": "Enskilda aktuella originalposter har verifierats hos X. Profilflödet är begränsat; alla nya inlägg kan inte garanteras.",
       "method": "individual-post",
-      "count": 7,
-      "newestPostAt": "2026-11-25T00:46:16Z"
+      "count": 8,
+      "newestPostAt": "2026-11-27T14:43:25Z"
     },
     {
       "id": "bitcoin-archive-x",
       "name": "Bitcoin Archive – X",
       "handle": "BitcoinArchive",
       "url": "https://x.com/BitcoinArchive",
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastSuccessAt": "2026-11-29T02:24:32.339741Z",
       "lastIndividualSuccessAt": "2026-10-26T16:03:04.261845Z",
       "attempts": [
         {
@@ -4216,15 +4326,8 @@
         },
         {
           "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
-        },
-        {
-          "method": "public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "result": "ok",
+          "candidateIds": 5
         },
         {
           "method": "individual-post",
@@ -4258,7 +4361,7 @@
         }
       ],
       "newestAvailableAt": "2026-11-28T18:57:20+00:00",
-      "lastProfileSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastProfileSuccessAt": "2026-11-29T02:24:32.339741Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 29,
@@ -4269,11 +4372,11 @@
       "name": "MMCrypto – X",
       "handle": "MMCrypto",
       "url": "https://x.com/MMCrypto",
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-28T21:23:42.829250Z",
-      "lastIndividualSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastSuccessAt": "2026-11-29T02:24:32.339741Z",
+      "lastIndividualSuccessAt": "2026-11-29T02:24:32.339741Z",
       "attempts": [
         {
           "method": "user-id",
@@ -4285,71 +4388,64 @@
           "result": "error",
           "error": "HTTPError",
           "httpStatus": 429,
-          "retryAfterAt": "2026-11-28T21:53:42.829250Z"
+          "retryAfterAt": "2026-11-29T02:54:32.339741Z"
         },
         {
           "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
-        },
-        {
-          "method": "public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "result": "ok",
+          "candidateIds": 6
         },
         {
           "method": "individual-post",
-          "id": "2109513358278054238",
-          "result": "rejected"
-        },
-        {
-          "method": "individual-post",
-          "id": "2124801546269733314",
+          "id": "2126609876289990665",
           "result": "ok"
         },
         {
           "method": "individual-post",
-          "id": "2124544535485407319",
+          "id": "2126235483873361999",
           "result": "ok"
         },
         {
           "method": "individual-post",
-          "id": "2124139184759898135",
+          "id": "2126209963869843912",
           "result": "ok"
         },
         {
           "method": "individual-post",
-          "id": "2122589004138979676",
+          "id": "2125494191895790017",
           "result": "ok"
         },
         {
           "method": "individual-post",
-          "id": "2122323413641400338",
+          "id": "2124866061300539672",
+          "result": "ok"
+        },
+        {
+          "method": "individual-post",
+          "id": "2123865396197691436",
           "result": "ok"
         }
       ],
       "newestAvailableAt": "2025-08-24T03:57:06+00:00",
-      "lastProfileSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastProfileSuccessAt": "2026-11-29T02:24:32.339741Z",
       "errorType": "HTTPError",
       "httpStatus": 429,
       "profileConnection": "limited",
       "message": "Enskilda aktuella originalposter har verifierats hos X. Profilflödet är begränsat; alla nya inlägg kan inte garanteras.",
       "method": "individual-post",
-      "count": 7,
-      "newestPostAt": "2026-11-23T09:45:40Z"
+      "count": 12,
+      "newestPostAt": "2026-11-28T09:31:19Z"
     },
     {
       "id": "kid-x",
       "name": "Crypto Kid – X",
       "handle": "CryptoKid",
       "url": "https://x.com/CryptoKid",
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-28T21:23:42.829250Z",
-      "lastIndividualSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastSuccessAt": "2026-11-29T02:24:32.339741Z",
+      "lastIndividualSuccessAt": "2026-11-29T02:24:32.339741Z",
       "attempts": [
         {
           "method": "user-id",
@@ -4361,60 +4457,53 @@
           "result": "error",
           "error": "HTTPError",
           "httpStatus": 429,
-          "retryAfterAt": "2026-11-28T21:53:42.829250Z"
+          "retryAfterAt": "2026-11-29T02:54:32.339741Z"
         },
         {
           "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "result": "ok",
+          "candidateIds": 6
         },
         {
-          "method": "public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "method": "individual-post",
+          "id": "2126849018303226196",
+          "result": "ok"
+        },
+        {
+          "method": "individual-post",
+          "id": "2126578200117690567",
+          "result": "ok"
+        },
+        {
+          "method": "individual-post",
+          "id": "2126550703191769376",
+          "result": "rejected"
+        },
+        {
+          "method": "individual-post",
+          "id": "2126509356934127638",
+          "result": "ok"
+        },
+        {
+          "method": "individual-post",
+          "id": "2125496503842341063",
+          "result": "ok"
         },
         {
           "method": "individual-post",
           "id": "2109623947969098114",
           "result": "rejected"
-        },
-        {
-          "method": "individual-post",
-          "id": "2109614430459961492",
-          "result": "rejected"
-        },
-        {
-          "method": "individual-post",
-          "id": "2124923467468534150",
-          "result": "ok"
-        },
-        {
-          "method": "individual-post",
-          "id": "2124874755966894452",
-          "result": "ok"
-        },
-        {
-          "method": "individual-post",
-          "id": "2124318804213891187",
-          "result": "ok"
-        },
-        {
-          "method": "individual-post",
-          "id": "2124274693339541556",
-          "result": "ok"
         }
       ],
       "newestAvailableAt": "2025-11-04T21:36:38+00:00",
-      "lastProfileSuccessAt": "2026-11-28T21:23:42.829250Z",
+      "lastProfileSuccessAt": "2026-11-29T02:24:32.339741Z",
       "errorType": "HTTPError",
       "httpStatus": 429,
       "profileConnection": "limited",
       "message": "Enskilda aktuella originalposter har verifierats hos X. Profilflödet är begränsat; alla nya inlägg kan inte garanteras.",
       "method": "individual-post",
-      "count": 9,
-      "newestPostAt": "2026-11-23T17:50:08Z"
+      "count": 11,
+      "newestPostAt": "2026-11-29T01:21:35Z"
     }
   ],
   "discovery": {
@@ -4453,15 +4542,15 @@
       "error": "HTTPError"
     },
     "x-public-profile:cryptokid": {
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "links": [
         [
           "CryptoKid",
-          "2125013667695767701"
+          "2125496503842341063"
         ],
         [
           "CryptoKid",
-          "2124874755966894452"
+          "2126509356934127638"
         ],
         [
           "CryptoKid",
@@ -4469,20 +4558,34 @@
         ],
         [
           "CryptoKid",
-          "2125288015157481501"
+          "2126849018303226196"
         ],
         [
           "CryptoKid",
-          "2124923467468534150"
+          "2126578200117690567"
+        ],
+        [
+          "CryptoKid",
+          "2126550703191769376"
         ]
       ],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "x-public-profile:mmcrypto": {
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "links": [
+        [
+          "MMCrypto",
+          "2126609876289990665"
+        ],
+        [
+          "MMCrypto",
+          "2126209963869843912"
+        ],
+        [
+          "MMCrypto",
+          "2126235483873361999"
+        ],
         [
           "MMCrypto",
           "2124866061300539672"
@@ -4493,39 +4596,17 @@
         ],
         [
           "MMCrypto",
-          "2124801546269733314"
-        ],
-        [
-          "MMCrypto",
-          "2124544535485407319"
-        ],
-        [
-          "MMCrypto",
-          "2124139184759898135"
-        ],
-        [
-          "MMCrypto",
-          "2124844039791141053"
-        ],
-        [
-          "MMCrypto",
-          "2124442498642952674"
+          "2125494191895790017"
         ]
       ],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "x-public-profile:saylor": {
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "links": [
         [
           "saylor",
-          "2125390580305846369"
-        ],
-        [
-          "saylor",
-          "2125341642756354145"
+          "2125941406128607460"
         ],
         [
           "saylor",
@@ -4533,16 +4614,18 @@
         ],
         [
           "saylor",
-          "2125228316986646901"
+          "2126730262054883547"
         ],
         [
           "saylor",
-          "2124942899356082554"
+          "2126326029728063994"
+        ],
+        [
+          "saylor",
+          "2126008963850518995"
         ]
       ],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "x-public-profile:watcherguru": {
       "checkedAt": "2026-11-28T21:23:42.829250Z",
@@ -4573,32 +4656,30 @@
       "error": "HTTPError"
     },
     "x-public-profile:themoonshow": {
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "links": [
         [
           "TheMoonShow",
-          "2125308973180150136"
+          "2126698619856462245"
         ],
         [
           "TheMoonShow",
-          "2125306371273101456"
+          "2126681539870380205"
         ],
         [
           "TheMoonShow",
-          "2115730120724095091"
+          "2126668942416719985"
         ],
         [
           "TheMoonShow",
-          "2125317277851549766"
+          "2126632632805183891"
         ],
         [
           "TheMoonShow",
-          "2125312748082893107"
+          "2126643013632028906"
         ]
       ],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "https://www6.twstalker.com/TheMoonShow": {
       "checkedAt": "2026-11-28T21:23:42.829250Z",
@@ -4607,35 +4688,33 @@
       "error": "HTTPError"
     },
     "x-public-profile:cryptorover": {
-      "checkedAt": "2026-11-28T04:45:48.666034Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "links": [
         [
           "cryptorover",
-          "2124443767872913586"
+          "2126538443450937788"
         ],
         [
           "cryptorover",
-          "2124593257229238393"
+          "2126782683917558042"
         ],
         [
           "cryptorover",
-          "2124583694455234749"
+          "2126755504965795847"
         ],
         [
           "cryptorover",
-          "2124572623321313723"
+          "2126730342438695332"
         ],
         [
           "cryptorover",
-          "2124561045054267766"
+          "2126743425382764997"
         ]
       ],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "x-public-profile:bitcoinarchive": {
-      "checkedAt": "2026-11-28T21:23:42.829250Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "links": [
         [
           "BitcoinArchive",
@@ -4643,67 +4722,28 @@
         ],
         [
           "BitcoinArchive",
-          "2125388528205140215"
+          "2126746734873469304"
         ],
         [
           "BitcoinArchive",
-          "2125382515649061281"
+          "2126411510293364932"
         ],
         [
           "BitcoinArchive",
-          "2125380378395570613"
+          "2126387793920184444"
         ],
         [
           "BitcoinArchive",
-          "2125344051503219160"
+          "2126384839679234128"
         ]
       ],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "https://www6.twstalker.com/cryptorover": {
       "checkedAt": "2026-11-28T04:45:48.666034Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
-    },
-    "https://cryptoslate.com/bitcoin-drops-below-66000-as-bullish-bets-get-wiped-out/": {
-      "checkedAt": "2026-11-14T23:58:12.921411Z",
-      "links": []
-    },
-    "https://cryptoslate.com/peter-schiff-argues-bitcoin-may-fall-below-16500-by-year-end-if-50000-breaks-next/": {
-      "checkedAt": "2026-11-14T23:58:12.921411Z",
-      "links": [
-        [
-          "PeterSchiff",
-          "2121585681331814477"
-        ],
-        [
-          "PeterSchiff",
-          "2121596606617182528"
-        ],
-        [
-          "PeterSchiff",
-          "2061942885591789703"
-        ],
-        [
-          "PeterSchiff",
-          "2024538869396304014"
-        ],
-        [
-          "PeterSchiff",
-          "2121481731219784015"
-        ]
-      ]
-    },
-    "https://cryptoslate.com/cryptos-168-million-election-78-winners-13-newcomers-and-one-costly-defeat/": {
-      "checkedAt": "2026-11-14T23:58:12.921411Z",
-      "links": []
-    },
-    "https://cryptoslate.com/evernorths-35-million-fundraising-could-buy-35-million-xrp-but-theres-a-catch/": {
-      "checkedAt": "2026-11-14T23:58:12.921411Z",
-      "links": []
     },
     "https://cryptoslate.com/solanas-retired-validators-still-vote-with-15-of-active-stake/": {
       "checkedAt": "2026-11-15T05:50:18.394727Z",
@@ -5482,7 +5522,7 @@
       "links": []
     },
     "https://www.theblock.co/news/markets/2026-11-26-jpmorgan-bitcoin-capitulation-strategy-low-nav-multiple-447007": {
-      "checkedAt": "2026-11-27T23:14:50.095737Z",
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
       "links": []
     },
     "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -5593,21 +5633,33 @@
     "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking": {
       "checkedAt": "2026-11-28T21:23:42.829250Z",
       "links": []
+    },
+    "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/": {
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
+      "links": []
+    },
+    "https://cryptoslate.com/ukraine-passes-crypto-tax-bill-leaving-a-question-for-stablecoin-recipients/": {
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
+      "links": []
+    },
+    "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607": {
+      "checkedAt": "2026-11-29T02:24:32.339741Z",
+      "links": []
     }
   },
   "language": {
     "version": "x-sv-rules-v1",
-    "checkedAt": "2026-11-28T21:24:46.075189+00:00",
+    "checkedAt": "2026-11-29T02:26:00.689741+00:00",
     "original": 0,
     "reviewed": 0,
-    "automatic": 73,
-    "pending": 19,
+    "automatic": 85,
+    "pending": 23,
     "machine": {
       "engine": "translategemma-12b-sv-v1",
       "cached": 0,
-      "local": 9,
+      "local": 7,
       "freeFallback": 0,
-      "pending": 19
+      "pending": 23
     }
   }
 }
