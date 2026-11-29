@@ -31,4 +31,4 @@ Read current main and current blog.json. Add the post, validate schema and uniqu
 
 Sections may include optional `table: {headers: string[], rows: string[][]}` for factual comparisons. Every row must match the header length; source links belong in sourceIds.
 
-<!-- Blog publication trigger: 2026-11-22 -->
+<!-- Blog publication trigger: 2026-11-29 -->
