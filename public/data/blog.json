@@ -1515,6 +1515,168 @@
           "url": "https://ethereum-magicians.org/t/all-core-devs-execution-acde-249-november-19-2026/30071/3"
         }
       ]
+    },
+    {
+      "id": "2026-11-29",
+      "title": "Kryptoveckan: ECB öppnar för tokeniserade säkerheter och Ethereum väljer ny kryptografisk väg",
+      "dek": "Europeiska centralbanken tog ett steg mot att godta fler DLT-baserade värdepapper som säkerhet, samtidigt som amerikanska myndigheter förtydligade villkoren för kryptotillgångar och funktionella tokens. Ethereum Foundation gjorde dessutom skydd mot framtida kryptografiska hot till högsta prioritet.",
+      "publishedAt": "2026-11-29T20:01:19+01:00",
+      "period": "23–29 november 2026",
+      "readingMinutes": 5,
+      "takeaways": [
+        "ECB planerar att från juni 2027 godta vissa DLT-baserade marknadstillgångar som säkerhet, men bara inom befintliga regler och tekniska skydd.",
+        "CFTC-personal tillåter att vissa kryptotillgångar räknas in i en del av reglerade marknadsaktörers finansiella resurser, men inte i deras separata likviditetskrav.",
+        "Ethereum Foundation prioriterar en långsiktig övergång till hashbaserad kryptografi och rekommenderar Keccak-256 som grund, utan att någon huvudnätsaktivering är fastställd."
+      ],
+      "sections": [
+        {
+          "heading": "Veckan i korthet",
+          "paragraphs": [
+            "Veckan den 23–29 november handlade mindre om en enskild prisrörelse och mer om hur krypto vävs in i reglerad finans. ECB presenterade nya villkor för tokeniserade värdepapper, CFTC förklarade hur bitcoin, ether och betalnings-stablecoins kan behandlas i vissa kapitalkrav och SEC-personal gav ett avgränsat besked om forskningsanknutna tokens. Samtidigt skärpte Ethereum sin långsiktiga säkerhetsplan och ett japanskt samarbete kring Solana gick in i operativ fas."
+          ],
+          "sourceIds": [
+            "coinbase-btc",
+            "coinbase-eth",
+            "cftc-resources",
+            "ecb-dlt",
+            "sec-molecule",
+            "ethereum-pqai0",
+            "ethereum-pqai1",
+            "sbi-solana"
+          ]
+        },
+        {
+          "heading": "Bitcoin svängde kraftigt men slutade nära veckans start",
+          "paragraphs": [
+            "Coinbase marknadsdata visar att bitcoin öppnade måndagen kring 61 200 dollar. Veckans högsta notering var omkring 64 500 dollar och den lägsta cirka 57 200 dollar. Vid publicering på söndagskvällen handlades bitcoin runt 60 600 dollar. Ether gick från ungefär 1 722 dollar vid veckans början till omkring 1 671 dollar, efter att som lägst ha handlats nära 1 601 dollar.",
+            "Priserna kommer från en handelsplats och kan avvika något mellan börser. De visar att marknaden fortsatte vara ryckig efter föregående veckas fall, men de fastställer inte varför varje rörelse skedde. Att bitcoin slutade nära startnivån betyder därför inte att osäkerheten eller risken för stora svängningar försvann."
+          ],
+          "sourceIds": [
+            "coinbase-btc",
+            "coinbase-eth"
+          ]
+        },
+        {
+          "heading": "CFTC-personal öppnar för krypto i en del av marknadsaktörernas reserver",
+          "paragraphs": [
+            "CFTC:s marknads- och clearingavdelningar publicerade den 23 november en rådgivning för reglerade derivatbörser, handelsplattformar och clearingorganisationer. Enligt personalens bedömning får vissa kryptotillgångar, däribland bitcoin, ether och betalnings-stablecoins, räknas mot kravet att hålla finansiella resurser som täcker minst tolv månaders driftskostnader. Värdena ska först minskas med lämpliga säkerhetsavdrag, så kallade haircuts, för att ta höjd för prisrisk.",
+            "Tillgångarna får däremot inte räknas som kontanter eller mycket likvida värdepapper i det separata likviditetskravet. Skillnaden är viktig: en tillgång kan ha ett redovisat värde utan att vara tillräckligt stabil eller lätt att använda för omedelbara betalningar. Dokumentet är dessutom personalvägledning, inte en ny regel eller ett beslut från hela kommissionen."
+          ],
+          "sourceIds": [
+            "cftc-resources",
+            "cftc-letter"
+          ]
+        },
+        {
+          "heading": "ECB ska godta fler DLT-baserade värdepapper som säkerhet",
+          "paragraphs": [
+            "ECB meddelade den 23 november att Eurosystemet ska kunna godta vissa marknadstillgångar som har getts ut på plattformar med distribuerad liggare, DLT, som säkerhet i centralbankens kreditoperationer. DLT är den bredare teknikfamilj där blockkedjor ingår. Beslutet gäller plattformar med licens under EU:s försöksregler och tillgångar som kan göras tillgängliga via avvecklingssystemet TARGET2-Securities.",
+            "Det innebär inte att alla tokeniserade tillgångar automatiskt blir godtagbara. De måste fortfarande klara vanliga krav på kreditkvalitet och säkerhet, och systemen måste uppfylla särskilda krav på juridisk säkerhet, slutlig avveckling och kritiska funktioner. ECB väntas lämna detaljer våren 2027 och planerar att införa ändringen i juni 2027. Betydelsen ligger i att tokeniserade värdepapper får en tydligare väg in i den etablerade europeiska finansinfrastrukturen."
+          ],
+          "sourceIds": [
+            "ecb-dlt"
+          ]
+        },
+        {
+          "heading": "SEC-personal gav Molecule ett snävt besked om forskningstokens",
+          "paragraphs": [
+            "SEC:s bolagsfinansieringsavdelning meddelade den 24 november att personalen inte avser att rekommendera en tillsynsåtgärd om bolag i Molecules modell säljer så kallade Project Tokens utan den registrering som normalt gäller värdepapper. Underlaget beskriver tokenen som ett digitalt verktyg för medlemskap, åtkomst till forskningsmaterial, deltagande i evenemang och icke bindande omröstningar.",
+            "Villkoren är avgörande. Tokenen ska inte ge rätt till vinst, avkastning, företagets tillgångar eller framtida aktier, och marknadsföringen får inte utlova prisuppgång. Ett eventuellt senare erbjudande om aktier är en separat process med egna regler. Beskedet är ett no-action-brev baserat på de presenterade omständigheterna; det är varken en dom eller ett allmänt undantag för DeSci-tokens, alltså tokens kopplade till decentraliserad forskning."
+          ],
+          "sourceIds": [
+            "sec-molecule",
+            "sec-molecule-request"
+          ]
+        },
+        {
+          "heading": "Ethereum prioriterar skydd mot framtida kryptografiska hot",
+          "paragraphs": [
+            "Ethereum Foundation skrev den 23 november att en övergång till mer motståndskraftig, hashbaserad kryptografi nu är nätverkets högsta protokollprioritet. Planen omfattar validatorernas signaturer, användarkonton och de kryptografiska åtaganden som skyddar datablobbar. Stiftelsen uppger att den har fördubblat storleken på sitt protokollsäkerhetsteam och beskriver december 2028 som ett mål, med 2029 som intern tidsgräns som ska omprövas.",
+            "Dagen därpå rekommenderade stiftelsen Keccak-256 som grund för den hashbaserade lösningen. Ethereum använder redan Keccak i delar av nätverket och valet motiveras med lång offentlig granskning och stor säkerhetsmarginal. Det här är en teknisk inriktning och tidig utvecklingsplan, inte en aktiverad uppgradering. Plånböcker, validatorer, smarta kontrakt och hårdvara behöver testas och anpassas innan en sådan förändring kan nå huvudnätet."
+          ],
+          "sourceIds": [
+            "ethereum-pqai0",
+            "ethereum-pqai1"
+          ]
+        },
+        {
+          "heading": "SBI, SMFG och Solana startade gemensam verksamhet i Japan",
+          "paragraphs": [
+            "SBI Holdings, Sumitomo Mitsui Financial Group och Solana Foundation meddelade den 25 november att SBI R3 Japan har övergått till den nya strukturen SBI Solana Global och inlett full verksamhet. Bolaget ska arbeta med stablecoinbetalningar, tokenisering av finansiella och reala tillgångar samt kapitalförvaltning på blockkedjor.",
+            "Meddelandet visar att stora japanska finansgrupper bygger en organisatorisk plattform för on-chain-tjänster tillsammans med Solana. Det redovisar däremot inga lanserade kundprodukter, volymer eller intäkter. Den praktiska betydelsen får därför bedömas när konkreta betalningslösningar och tokeniserade tillgångar når marknaden."
+          ],
+          "sourceIds": [
+            "sbi-solana"
+          ]
+        },
+        {
+          "heading": "Det här är värt att följa",
+          "paragraphs": [
+            "Nästa steg för ECB är de tekniska kraven som ska publiceras våren 2027. I USA blir det viktigt att se om CFTC:s personalvägledning förändrar hur reglerade marknadsplatser håller sina reserver och om SEC:s avgränsade besked leder till fler ansökningar för tokens med tydlig praktisk funktion.",
+            "För Ethereum är kommande specifikationer och testnät viktigare än det preliminära målåret. För SBI Solana Global återstår den avgörande frågan: vilka produkter som faktiskt lanseras och används. På marknaden är det fortsatt värt att följa om bitcoin och ether stabiliseras efter veckans stora intervall. Ingen av händelserna ger en säker prisprognos."
+          ],
+          "sourceIds": [
+            "ecb-dlt",
+            "cftc-resources",
+            "sec-molecule",
+            "ethereum-pqai0",
+            "sbi-solana",
+            "coinbase-btc"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "coinbase-btc",
+          "name": "Coinbase Exchange – dagliga BTC-USD-priser 23–29 november 2026",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-11-23T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z"
+        },
+        {
+          "id": "coinbase-eth",
+          "name": "Coinbase Exchange – dagliga ETH-USD-priser 23–29 november 2026",
+          "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=86400&start=2026-11-23T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z"
+        },
+        {
+          "id": "cftc-resources",
+          "name": "CFTC – rådgivning om kryptotillgångar i finansiella resurskrav, 23 november 2026",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9331-26"
+        },
+        {
+          "id": "cftc-letter",
+          "name": "CFTC Staff Advisory 26-31, 23 november 2026",
+          "url": "https://www.cftc.gov/csl/26-31/download"
+        },
+        {
+          "id": "ecb-dlt",
+          "name": "ECB – DLT-baserade tillgångar som säkerhet, 23 november 2026",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html"
+        },
+        {
+          "id": "sec-molecule",
+          "name": "SEC – no-action-besked till Molecule AG, 24 november 2026",
+          "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/molecule-ag-112426"
+        },
+        {
+          "id": "sec-molecule-request",
+          "name": "Molecule AG – begäran och beskrivning av Project Tokens, 19 november 2026",
+          "url": "https://www.sec.gov/files/corpfin/no-action/molecule-ag-nal-111926.pdf"
+        },
+        {
+          "id": "ethereum-pqai0",
+          "name": "Ethereum Foundation – plan för postkvant-säkerhet, 23 november 2026",
+          "url": "https://blog.ethereum.org/2026/11/23/pqai-0"
+        },
+        {
+          "id": "ethereum-pqai1",
+          "name": "Ethereum Foundation – rekommendation av Keccak-256, 24 november 2026",
+          "url": "https://blog.ethereum.org/2026/11/24/pqai-1"
+        },
+        {
+          "id": "sbi-solana",
+          "name": "SBI Holdings, SMFG och Solana Foundation – SBI Solana Global startar, 25 november 2026",
+          "url": "https://www.sbigroup.co.jp/english/news/pdf/2026/1125_a_en.pdf"
+        }
+      ]
     }
   ]
 }
