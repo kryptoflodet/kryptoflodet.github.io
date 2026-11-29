@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-11-29T10:47:53.099015Z",
+  "checkedAt": "2026-11-29T19:10:25.354705Z",
   "sourcesConnected": 25,
   "sourcesTotal": 29,
-  "candidates": 207,
+  "candidates": 206,
   "published": 28,
-  "held": 207,
+  "held": 206,
   "heldReasons": {
-    "awaiting_editorial_review": 38,
-    "insufficient_source": 169
+    "insufficient_source": 168,
+    "awaiting_editorial_review": 38
   },
   "editorAttempts": 0,
   "paidApis": false,
   "editorMode": "reviewed-only",
-  "awaitingReview": 207
+  "awaitingReview": 206
 }
