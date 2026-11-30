@@ -1,6 +1,569 @@
 {
-  "generatedAt": "2026-11-30T01:03:31.838717Z",
+  "generatedAt": "2026-11-30T09:45:56.593930Z",
   "posts": [
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYXNSfvaEAAsNYL.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127335480782102792",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127335480782102792",
+      "publishedAt": "2026-11-30T09:34:37Z",
+      "text": "JUST IN: WisdomTree receives another $5.14M in Bitcoin and Ethereum from Flow Traders.\n\nIts tracked crypto holdings now stand at $1.38 billion. https://t.co/Hd5JPl043H",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "categories": [
+        "Bitcoin",
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "WisdomTree har mottagit ytterligare 5,14 miljoner dollar i Bitcoin och Ethereum från Flow Traders.\n\nDess totala innehav av kryptovalutor uppgår nu till 1,38 miljarder dollar.",
+        "method": "translation",
+        "sourceHash": "70ab948b5292c42c0aee39b686a437a9eb2ca6a723c2babfb5d62d9ee6fa481e",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYXJQmkWkAAxVg9.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYXJWi0WUAAvkPd.png",
+          "alt": ""
+        }
+      ],
+      "id": "2127327896377364760",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127327896377364760",
+      "publishedAt": "2026-11-30T09:04:28Z",
+      "text": "JUST IN: Binance launches Hong Kong stock trading, allowing eligible users to trade over 1,000 Hong Kong-listed stocks and ETFs. https://t.co/F89jRzI3S7",
+      "coins": [],
+      "categories": [
+        "Institutionellt"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Binance lanserar aktiehandel i Hongkong, vilket gör det möjligt för berättigade användare att handla med över 1000 aktier och ETF:er som är noterade på börsen i Hongkong.",
+        "method": "translation",
+        "sourceHash": "82078f3e555bfb0b9e43c7eba726d9f26a41e15db75fd984cbeeef5bc8ddc68f",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2127327447280423249",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127327447280423249",
+      "publishedAt": "2026-11-30T09:02:41Z",
+      "text": "Strategy and Metaplanet are set to leave the MSCI indexes today.\n\nThe move could trigger share sales by index-tracking funds. What does it mean for the companies’ Bitcoin holdings? 👇\nhttps://t.co/oSaCluFS9l",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Strategy och Metaplanet kommer idag att tas bort från MSCI-indexen.\n\nDetta beslut kan utlösa försäljning av aktier av fondbolag som följer index. Vad innebär det för företagens innehav av Bitcoin?",
+        "method": "translation",
+        "sourceHash": "de8812ec4c6e5e320d25f96e215fa2c4abd7df75812eb627e6ee53925078606f",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYW_4ThWkAA05v-.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYW_5JiXAAAZp5m.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127317518293361006",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127317518293361006",
+      "publishedAt": "2026-11-30T08:23:14Z",
+      "text": "JUST IN: Two wallets have deposited a combined $8.08 million worth of $ETH into Coinbase. https://t.co/omIDCUtLow",
+      "coins": [
+        "ETH"
+      ],
+      "categories": [
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Två digitala plånböcker har tillsammans överfört 8,08 miljoner dollar i ETH till Coinbase.",
+        "method": "translation",
+        "sourceHash": "22211bad0f2cb032af00cfab6831040f8ac3c6325906c7efbc35fcdb7f914e68",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYWziiaaoAASgOo.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127311166171140477",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2127311166171140477",
+      "publishedAt": "2026-11-30T07:58:00Z",
+      "text": "Bitcoin just fell below the electricity cost of mining it.\n\nThe last time this happened was March 2020.\n\nWatch what came next. https://t.co/oOUXc3raZt",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Bitcoin har precis fallit under eldkostnaden för att bryta den.\n\nSenast detta inträffade var i mars 2020.\n\nSe vad som hände sedan.",
+        "method": "translation",
+        "sourceHash": "2a2812972c22dc2b755b55721fc028fefbd3e3bd8573c3c282f0892832c7aaf2",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HYW4vF2aoAA3qK7.jpg",
+          "alt": "Crypto Bitcoin GIF by CryptoCrunchApp"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYW4uEBaUAAPNIU.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127309528043749439",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127309528043749439",
+      "publishedAt": "2026-11-30T07:51:29Z",
+      "text": "Capital B has added more $BTC to its holdings! 🟠 \n\nTotal holdings now: 3,561 BTC\nBTC Yield of 2.26% YTD https://t.co/JRswVr6MMW",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Capital B har ökat sin innehav av BTC!\n\nTotala innehav: 3 561 BTC\nAvkastning på BTC: 2,26 % sedan årsskiftet.",
+        "method": "translation",
+        "sourceHash": "8645e1a4c3dde7fab805db449b4eb8e40144f9710606276c79586e417e945bcf",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYWvHUBaUAIIahv.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYWvJKWbgAABjc2.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYWvKeCb0AA4cIm.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYWvMGDacAAOlGg.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127299262556094934",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127299262556094934",
+      "publishedAt": "2026-11-30T07:10:42Z",
+      "text": "Textbook case of buying the top and selling the bottom. 🚨\n\n - 10,117 ETH acquired near $4,278 in late 2021.\n - 990 ETH earned from staking.\n - 10,000 ETH just sold around $1,663.\n\nDespite the rewards, the position remains underwater by about $24.8M. https://t.co/6t4uwds41q",
+      "coins": [
+        "ETH"
+      ],
+      "categories": [
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Ett klassiskt exempel på att köpa det dyraste och sälja det billigaste.\n\n- 10 117 ETH förvärvades till ett pris nära 4 278 dollar i slutet av 2021.\n- 990 ETH intjänades genom staking.\n- 10 000 ETH såldes nyligen till ett pris runt 1 663 dollar.\n\nTrots intäkterna är fortfarande resultatet negativt med cirka 24,8 miljoner dollar.",
+        "method": "translation",
+        "sourceHash": "455c8a1d766d07def357dfc49c587ea7e023225308143ea71f3370cdf7c4f24f",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2127298279075729654",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2127298279075729654",
+      "publishedAt": "2026-11-30T07:06:47Z",
+      "text": "🚨 $BTC INVESTORS ARE CAPITULATING.\n\nOne of the very few analysts I trust when it comes to Bitcoin cycles.\n\nHis updates are well worth following.",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "BTC-investerare kapitulerar.\n\nEn av de få analytikerna som jag litar på när det gäller Bitcoin-cykler.\n\nHans uppdateringar är väl värda att följa.",
+        "method": "translation",
+        "sourceHash": "ed8fb4b2eb8170003d506daa31d3258e82de1ee14a2b7d858b15de79a4aa4a5b",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127292924186730496/img/9mZ8gNQHWfH_601u.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127295311827665183",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127295311827665183",
+      "publishedAt": "2026-11-30T06:55:00Z",
+      "text": "Bitcoin's weekly chart has been under pressure for two straight months! \n\nBTC has slipped from $86.5K to $59.8K, marking an 8-week losing streak and over 30% decline.\n\nBut Bitcoin has bounced back from brutal downturns before. Don't doubt it now. \n\nThe comeback story is far from https://t.co/5fh3ghS29E",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Bitcoins veckodiagram har varit under press under två hela månader!\n\nBTC har sjunkit från 86 500 dollar till 59 800 dollar, vilket markerar en förlusttrend som pågått i 8 veckor och en nedgång på över 30 %.\n\nMen Bitcoin har tidigare återhämtat sig från kraftiga nedgångar. Tveka inte nu.\n\nComeback-berättelsen är långt ifrån...",
+        "method": "translation",
+        "sourceHash": "508fd688906bce8216b41e5641b74485e898137ade5f5671a63fda22f1b032e1",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYWlwACXYAA7yEI.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127288836581724245",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127288836581724245",
+      "publishedAt": "2026-11-30T06:29:16Z",
+      "text": "Aguila Trades is back shorting #Bitcoin. 📢\n\n - New position: 500 $BTC short at 40x leverage ($30.27M).\n - Liquidation price: $63,066.5. https://t.co/ZjWt9HkIBP",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Aguila Trades har återigen inlett en blankning av #Bitcoin.\n\n- Ny position: 500 BTC short med en hävstång på 40x (30,27 miljoner dollar).\n- Likvidationpris: 63 066,5 dollar.",
+        "method": "translation",
+        "sourceHash": "9a3c04d4e4e3a3e3762a518f0e793153fa6f36b81efff12af9e9f981ddf610e4",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127281589466107904/img/OwvQpYpxTPUwkajB.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127284490552868995",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127284490552868995",
+      "publishedAt": "2026-11-30T06:12:00Z",
+      "text": "🚨 HUGE MOVE FROM THE U.S. TREASURY!\n\nThe Treasury plans to buy back $47 BILLION in its own debt next month.\n\nA development markets will be watching closely. \n\nCould this add fresh momentum to stocks and crypto? https://t.co/7nWQtGFtxl",
+      "coins": [],
+      "categories": [
+        "Institutionellt"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "En stor förändring från den amerikanska finansministeriet!\n\nFinansministeriet planerar att återköpa för 47 miljarder dollar av sina egna obligationer nästa månad.\n\nUtvecklingsmarknaderna kommer att följa detta noga.\n\nKan detta ge aktier och kryptovalutor ett nytt uppsving?",
+        "method": "translation",
+        "sourceHash": "0976002db99effde9584b7836484f37dd2b0ddc3f47c16c0858a781441322213",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HYWY-e4bAAAYQOM.jpg",
+          "alt": "Xrp Ripple GIF by eToro"
+        }
+      ],
+      "id": "2127274607682240996",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127274607682240996",
+      "publishedAt": "2026-11-30T05:32:43Z",
+      "text": "JUST IN: Big step for the XRP Ledger. 📢\n\nRipple’s lending system has gathered enough support to start paying interest on-chain. https://t.co/Ranf0lG5aY",
+      "coins": [
+        "XRP"
+      ],
+      "categories": [
+        "Altcoins"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Ett stort steg för XRP Ledger.\n\nRipple's utlåningssystem har fått tillräckligt med stöd för att börja betala ränta direkt i blockkedjan.",
+        "method": "translation",
+        "sourceHash": "a401f42b3d6077f886de9e7a0de781d51751bfd4368fbf98e3954432b1187777",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2127270721718034910",
+      "handle": "WatcherGuru",
+      "author": "Watcher Guru",
+      "sourceId": "watcher-x",
+      "url": "https://x.com/WatcherGuru/status/2127270721718034910",
+      "publishedAt": "2026-11-30T05:17:17Z",
+      "text": "JUST IN: Ripple's lending system secures enough votes to add interest payments to the XRP Ledger.",
+      "coins": [
+        "XRP"
+      ],
+      "categories": [
+        "Altcoins"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Ripple's utlåningssystem har fått tillräckligt med röster för att möjliggöra att räntor läggs till XRP Ledger.",
+        "method": "translation",
+        "sourceHash": "648c1beacd9e365ba08c9a6cbe4207ef733236c11ab48391bf8c69904ef04afd",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HYWTyb6WkAAXnXs.jpg",
+          "alt": "Geometry Eth GIF by MotionIsland"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYWTlxHW0AAyqXY.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYWTmi6WsAAEL4U.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127268907887292523",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127268907887292523",
+      "publishedAt": "2026-11-30T05:10:05Z",
+      "text": "Biggest ETH long onchain just got even bigger. 📢\n\nA trader has opened a 20x position on 30,000 $ETH worth $50M, right after pocketing $4M from his last two wins. https://t.co/GcbYSEhDto",
+      "coins": [
+        "ETH"
+      ],
+      "categories": [
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Den största \"long\"-positionen i ETH som finns på blockkedjan har precis blivit ännu större.\n\nEn handlare har öppnat en position som motsvarar 20 gånger värdet av 30 000 ETH, vilket motsvarar 50 miljoner dollar, strax efter att ha tjänat 4 miljoner dollar från sina två senaste vinster.",
+        "method": "translation",
+        "sourceHash": "2a9c68ddde983f05e15729197501f58f444e95bc38802d863f6d8b3a16b47f02",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYWPS7JWcAA8FBx.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYWPUF3XAAA0aV1.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127264218399617111",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127264218399617111",
+      "publishedAt": "2026-11-30T04:51:26Z",
+      "text": "Liquid Network just saw a sharp wave of Bitcoin redemptions. 📢\n\n$214 MILLION (3,564 BTC) left in a single day.\nOver half of it has already landed on Bitfinex.\n\nTheir on-hand BTC has been cut nearly in half, from ~4.7K down to 2,443.\n\nNo exploit according to the team, but the https://t.co/Jz53POTudx",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Liquid Network har nyligen upplevt en kraftig ökning av antalet Bitcoin-återlösen.\n\n214 miljoner dollar (3 564 BTC) försvann under en enda dag.\nMer än hälften av detta har redan hamnat på Bitfinex.\n\nDeras innehav av Bitcoin har minskat med nästan hälften, från cirka 4 700 till 2 443.\n\nEnligt teamet finns det ingen känd säkerhetsbrist, men...",
+        "method": "translation",
+        "sourceHash": "3d2d583093be3fddd8875c97e84792d0d858afbee5cf5c25d11af69c64184314",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2127207743979225088/img/wKGrUqyWzMjWjSKT.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2127257473207717933",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2127257473207717933",
+      "publishedAt": "2026-11-30T04:24:38Z",
+      "text": "CEO of Coinbase, Brian Armstrong, says, \"The case for Bitcoin is as strong as ever...\"\n\n\"Also good chance the four year cycle keeps repeating.\" https://t.co/bSWCVJxZab",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "VD:n för Coinbase, Brian Armstrong, säger: \"Argumenten för Bitcoin är starkare än någonsin...\"\n\n\"Det finns också en god chans att den fyråriga cykeln fortsätter att upprepas.\"",
+        "method": "translation",
+        "sourceHash": "265820c8bbd1500db73c1f6e8508a9faccc6eb03201e9d45a7f9973e427d5184",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
     {
       "sourceTruncated": false,
       "media": [
@@ -530,7 +1093,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Min mest pessimistiska bedömning för BTC under den här nedgången ser ut att vara vid 39 000 dollar.\n\nOm vi ska få uppleva ytterligare en kraftig nedgång, är det troligt att den kommer att börja snart (inom 2-3 veckor).\n\nJag väntar inte på att nå någon magisk siffra innan jag köper, jag är redan en köpare.\n\nMen potentiella låga riktkurser är:",
         "method": "translation",
@@ -1060,7 +1623,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Bitcoin: En annan synvinkel!\n[Nedgång / Uppgång - 70 % / 30 %]",
         "method": "translation",
@@ -1243,45 +1806,11 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Enligt min forskning hittills, så gjorde $wlfi detta själva.\n\nEnligt uppgifter har de 5,1 miljarder WLFI-tokens som är pantsatta som säkerhet på Dolomite, och en potentiell likvidationspris nära 0,021 dollar.\n\nFör att försvara sin position sålde de för 20 miljoner dollar i ETH till ett pris av 1 655 dollar, efter att ha köpt det för 3 244 dollar. Det resulterade i en realiserad förlust på 19 miljoner dollar.\n\nKontanterna.",
         "method": "translation",
         "sourceHash": "db534ffd912e744d71b9cbe22de55d40b9ae665f025702b7922decaedbae7768",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/amplify_video_thumb/2126514588170821632/img/QSbXoS2RAoA267Fi.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2126570535941214310",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2126570535941214310",
-      "publishedAt": "2026-11-28T06:55:00Z",
-      "text": "It's official: 500 days left until the next Bitcoin halving.\n\nBuy $BTC 500 days before the halving.\n\nSell $BTC 500 days after the halving.\n\nThis never fails... https://t.co/SWb2sloadW",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Det är officiellt: Det återstår 500 dagar tills nästa halvering av Bitcoin.\n\nKöp BTC 500 dagar innan halveringen.\n\nSälj BTC 500 dagar efter halveringen.\n\nDetta misslyckas aldrig...",
-        "method": "translation",
-        "sourceHash": "222284794815607bfc3dfe29377031d110ae23b465362934c2427679a8d3f3c2",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -1339,7 +1868,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Denna nivå noterades på 1 006 dollar i juli 2022 och återigen på 1 385 dollar i april 2025.\n\nIdag testas den för tredje gången till ett pris av 1 665 dollar.\n\nOm du tror på Ethereum på lång sikt, så tror jag inte att det finns en bättre tidpunkt för att köpa än just nu, när vi handlar till dessa priser.\n\nMen om den här linjen...",
         "method": "translation",
@@ -1592,7 +2121,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Den 25 november handlades den amerikanska statsobligationen med en löptid på 13 veckor (irx), en referens för dollarfordringar med en löptid på tre månader, till en diskontränta på 4,16 %. Stretch ($STRC) hade en effektiv avkastning på 12,24 %. Vårt mål är att Stretch ska bli referensen för digitala krediter baserade på Bitcoin, med en löptid på tre månader.",
         "method": "translation",
@@ -2078,35 +2607,6 @@
     {
       "sourceTruncated": false,
       "media": [],
-      "id": "2126242115382358364",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2126242115382358364",
-      "publishedAt": "2026-11-27T09:09:58Z",
-      "text": "Bitcoin to $100K is inevitable... \n\nThe question is, will you be ready for the comeback?",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Det är oundvikligt att Bitcoin når en värdering på 100 000 dollar...\n\nFrågan är: kommer du att vara redo för återkomsten?",
-        "method": "translation",
-        "sourceHash": "46539b4fd29987422a22cb5310b86d0d42a49706fca8c79dc878b79117040d95",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [],
       "id": "2126240709862711494",
       "handle": "WatcherGuru",
       "author": "Watcher Guru",
@@ -2152,7 +2652,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Bitcoin: Jag har just förlorat 10 miljoner dollar, men här är min nya handelsstrategi.\n\n(klicka)",
         "method": "translation",
@@ -2196,40 +2696,6 @@
     },
     {
       "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HYHfwzsW8AAKNfW.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2126227525798187487",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2126227525798187487",
-      "publishedAt": "2026-11-27T08:12:00Z",
-      "text": "Bitcoin has a way of testing your patience, but every market cycle is a reminder that the story isn't over.\n\nNew opportunities always emerge. Stay focused. ₿ https://t.co/PXxFSzReCD",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Bitcoin har en tendens att sätta din tålamod på prov, men varje marknadsfas är en påminnelse om att historien inte är över.\n\nNya möjligheter uppstår alltid. Förbli fokuserad. ₿",
-        "method": "translation",
-        "sourceHash": "1fd364bdd901c6f4f88bf7062106c702165bc8bd239ba8e183e375594c1d07b8",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
       "media": [],
       "id": "2126209963869843912",
       "handle": "MMCrypto",
@@ -2249,7 +2715,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Bitcoin visar tecken på en \"W\"-formation och en potentiell \"dubbel botten\":",
         "method": "translation",
@@ -2334,74 +2800,6 @@
       "sourceTruncated": false,
       "media": [
         {
-          "url": "https://pbs.twimg.com/media/HYErh6vWEAEMNek.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2126038278872727764",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2126038278872727764",
-      "publishedAt": "2026-11-26T19:40:00Z",
-      "text": "⏳ BITCOIN JUST WENT 98 MINUTES WITHOUT A NEW BLOCK!\n\nThe gap between blocks 977,967 and 977,968 lasted 98 minutes and 19 seconds....\n\nThe longest block interval since July and the 69th longest recorded since 2011. https://t.co/ht3R4VEt2W",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "⏳ Bitcoin har precis varit utan en ny blockkedja under 98 minuter!\n\nSkillnaden mellan blocken 977 967 och 977 968 varade i 98 minuter och 19 sekunder....\n\nDen längsta blockintervallen sedan juli, och den 69:e längsta som registrerats sedan 2011.",
-        "method": "translation",
-        "sourceHash": "463f94322be990180460ea0b709647d78005f038f2ea545f6f10a2ede63ca06b",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HYEh3wFWQAAM9cs.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2126030729280934176",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2126030729280934176",
-      "publishedAt": "2026-11-26T19:10:00Z",
-      "text": "📊 Bitcoin is showing resilience at its June lows!\n\nBTC has erased its entire August breakout and returned to the lows seen in June. \n\nWhile price has briefly dipped below this zone twice, it has yet to record a daily close beneath it.\n\nSo far, buyers are holding their ground.",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Bitcoin visar en viss motståndskraft vid sina lägsta nivåer under juni månad!\n\nBTC har raderat hela den uppgång som skedde i augusti och har återgått till de nivåer som sågs i juni.\n\nÄven om priset tillfälligt har sjunkit under denna nivå två gånger, har det ännu inte registrerat någon daglig stängning under den nivån.\n\nHittills har köparna stått fast vid sina priser.",
-        "method": "translation",
-        "sourceHash": "157e338550f20c3fac151156d4395592c0f3750b8de2c36aeb068d3b5baafa13",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
           "url": "https://pbs.twimg.com/media/HYEo12nWkAAucBj.png",
           "alt": ""
         },
@@ -2432,226 +2830,6 @@
         "text": "Tyskland förbjuder kapitalförvaltare från att själva förvara Bitcoin och andra kryptovalutor.",
         "method": "translation",
         "sourceHash": "65fbb58edd693ce9249d6c91bbdd7698a5bfcfe8d2463db8c56751f5ffc67716",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/tweet_video_thumb/HYEhHSzbEAA45JA.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2126023179307290719",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2126023179307290719",
-      "publishedAt": "2026-11-26T18:40:00Z",
-      "text": "1 BTC is still 1 BTC.\n\nThe market price changes. Sentiment shifts. Fear and greed take turns driving the narrative.\n\nBut Bitcoin's supply, scarcity and core design remain unchanged.\n\nDon't mistake a change in price for a change in value. https://t.co/jTC6ikuSYd",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "1 BTC är fortfarande 1 BTC.\n\nMarknadspriset förändras. Stämningen skiftar. Rädslan och girigheten turas om att styra berättelsen.\n\nMen Bitcoins utbud, sällsynthet och grundläggande design förblir oförändrade.\n\nFörväxla inte en förändring i pris med en förändring i värde.",
-        "method": "translation",
-        "sourceHash": "e3d13065ab3190ac80e5081511b28c7263cb9127e09b5645b925e76ca957396c",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/tweet_video_thumb/HYEgitIbIAAUyoR.jpg",
-          "alt": "Ufc 190 Bitcoin GIF"
-        },
-        {
-          "url": "https://pbs.twimg.com/tweet_video_thumb/HYEgitjbgAAxC-k.jpg",
-          "alt": "Fun Eth GIF by jorgemariozuleta"
-        }
-      ],
-      "id": "2126019404659831135",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2126019404659831135",
-      "publishedAt": "2026-11-26T18:25:00Z",
-      "text": "LATEST: $7.4 BILLION in Bitcoin and Ethereum options expire tomorrow (08:00 UTC). 🚨 https://t.co/oXrjFYAmM4",
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "categories": [
-        "Bitcoin",
-        "Ethereum"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Senaste nytt: För en summa på 7,4 miljarder dollar i optioner kopplade till Bitcoin och Ethereum löper ut imorgon (kl. 08:00 UTC).",
-        "method": "translation",
-        "sourceHash": "04c50cdafba48c84bcf20827f93234fb701157b03ef732e28a552c56dfbe154d",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HYEa1KLasAEsBF3.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://pbs.twimg.com/tweet_video_thumb/HYEbJbma0AAZEmP.jpg",
-          "alt": "Money Cloud GIF by Podcast ohne Kohle"
-        }
-      ],
-      "id": "2126011854820683973",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2126011854820683973",
-      "publishedAt": "2026-11-26T17:55:00Z",
-      "text": "BNB Chain is building a new high-speed Layer 1 aimed at high-frequency trading, payments, private finance, and AI agents. 📢\n\nKey features include:\n\n • 200ms block times\n • Preliminary transaction feedback in as little as 20ms via SubBlocks\n • Dedicated lanes for specific use https://t.co/DdzT4k0EPO",
-      "coins": [
-        "BNB"
-      ],
-      "categories": [
-        "Altcoins"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "BNB Chain utvecklar en ny, snabb Layer 1-plattform som är inriktad på högfrekvenshandel, betalningar, privat finansiering och AI-agenter.\n\nViktiga funktioner inkluderar:\n\n• Blocktid på 200 millisekunder.\n• Preliminär transaktionsbekräftelse på så lite som 20 millisekunder via SubBlocks.\n• Dedikerade kanaler för specifika användningsområden.",
-        "method": "translation",
-        "sourceHash": "e1b3d6d39c43ab306434a92e85b1566b41cf4735f7398a20f258f186c78b67ae",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HYES7K_aoAAJ8n-.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://pbs.twimg.com/media/HYES7cqa8AAsczk.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2126004305018704280",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2126004305018704280",
-      "publishedAt": "2026-11-26T17:25:00Z",
-      "text": "Someone has pulled in a serious amount of #Bitcoin. 📢\n\nAn unidentified wallet collected roughly 7,186 BTC ($435M) from Börse Stuttgart in only 48 hours. \n\nThe biggest single move was 2,500 BTC.\n\nIt is still unclear if this is deliberate accumulation or an internal reshuffle. https://t.co/VFEPwYLWKl",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Någon har köpt en betydande mängd #Bitcoin.\n\nEn okänd plånbok samlade in ungefär 7 186 BTC (motsvarande 435 miljoner dollar) från Börse Stuttgart på bara 48 timmar.\n\nDen största enskilda transaktionen var 2 500 BTC.\n\nDet är fortfarande oklart om detta är en medveten samling eller en intern omfördelning.",
-        "method": "translation",
-        "sourceHash": "e0515334e7ac406a0a6d14a6d50106f130df34d9e3d0ea8ceba27dd01dbf4ddd",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HYERL3naUAAn_Tp.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2126000781904277948",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2126000781904277948",
-      "publishedAt": "2026-11-26T17:11:00Z",
-      "text": "Ethereum has seen a massive USDT drain. 📢\n\n$8.1 BILLION left the stablecoin supply in only two months, marking the largest 60-day contraction since the depths of 2022. https://t.co/JHb0adJ5Pn",
-      "coins": [
-        "ETH"
-      ],
-      "categories": [
-        "Ethereum"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Ethereum har upplevt en enorm utflöde av USDT.\n\n8,1 miljarder dollar lämnade utbudet av stablecoins under bara två månader, vilket markerar den största minskningen under en 60-dagarsperiod sedan lågpunkten under 2022.",
-        "method": "translation",
-        "sourceHash": "99cfbef27183a8c6e18fdcd76c8be88a186c386ff33bef1487662569bc265f9f",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HYEOm28bgAApBGq.png",
-          "alt": ""
-        },
-        {
-          "url": "https://pbs.twimg.com/media/HYEOuRdbYAAbFAq.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2125996701374640352",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2125996701374640352",
-      "publishedAt": "2026-11-26T16:54:47Z",
-      "text": "🚨 ICYMI: Rep. Maxine Waters says the first crypto bill her committee must pass in January is the \"Stop TRUMP in Crypto Act\".\n\nThis would ban the president, VP, Congress, and their families from issuing or profiting from crypto. https://t.co/cziaKxmGKw",
-      "coins": [],
-      "categories": [
-        "Marknaden"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Representanten Maxine Waters säger att det första lagförslaget om kryptovalutor som hennes utskott måste godkänna i januari är \"Stop Trump in Crypto Act\".\n\nDetta skulle förbjuda presidenten, vicepresidenten, kongressen och deras familjer att använda eller dra ekonomisk nytta av kryptovalutor.",
-        "method": "translation",
-        "sourceHash": "e209790f733991dba1a5de69ded5404d90975f07b654fa9ff007baab3e439488",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -3191,7 +3369,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Stretch ($STRC) presterade bäst bland de tillgångar som jämfördes utifrån riskjusterad avkastning under det senaste året. Dess Sharpe-kvot var +0,57, vilket var bättre än S&P 500 ETF:s kvot på +0,47 och Bitcoins kvot på −0,77.",
         "method": "translation",
@@ -3317,7 +3495,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Bitcoin är digital kapital. Personalen inom CFTC (Commodity Futures Trading Commission) erkänner nu att amerikanska börser och clearingcentraler för derivatinstrument kan räkna in Bitcoin i sina operativa reserver, under förutsättning att vissa avdrag görs. Nästa steg i acceptansen är att börja använda Bitcoin.",
         "method": "translation",
@@ -3414,7 +3592,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "BTC: Jag tror att dagens uppgång var en tillfällig återhämtning, och att vi kommer att återse prisnivåer runt 50 000 dollar.",
         "method": "translation",
@@ -3529,7 +3707,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Bitcoin: Är det här rätt val, eller kommer jag att bli likviderad?",
         "method": "translation",
@@ -3586,7 +3764,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Digital Equity bygger på Digital Capital. Under Bitcoin Standard-eran genererade $MSTR en årlig avkastning på 34%, vilket överträffade Bitcoin och de traditionella tillgångsreferenserna som visas.",
         "method": "translation",
@@ -3648,7 +3826,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-11-30T01:03:31.838717Z",
+      "originalCheckedAt": "2026-11-30T09:45:56.593930Z",
       "swedish": {
         "text": "Uppdatering om Bitcoin och ETH-handel, värde 12,5 miljoner dollar:",
         "method": "translation",
@@ -3879,33 +4057,6 @@
     {
       "sourceTruncated": false,
       "media": [],
-      "id": "2124079194032533739",
-      "handle": "WatcherGuru",
-      "author": "Watcher Guru",
-      "sourceId": "watcher-x",
-      "url": "https://x.com/WatcherGuru/status/2124079194032533739",
-      "publishedAt": "2026-11-21T09:55:17Z",
-      "text": "JUST IN: 🇪🇺 European Central Bank seeks partners to test tokenized bank deposits and securities.",
-      "coins": [],
-      "categories": [
-        "Marknaden"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Europeiska centralbanken söker partners för att testa digitaliserade bankinsättningar och värdepapper.",
-        "method": "translation",
-        "sourceHash": "532a98ab0f8f581a234d352bd74a73cf52e804a082f933db516d758c613a1f09",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [],
       "id": "2124022907860930628",
       "handle": "CryptoKid",
       "author": "Crypto Kid",
@@ -4090,16 +4241,16 @@
       "name": "Watcher.Guru – X",
       "handle": "WatcherGuru",
       "url": "https://x.com/WatcherGuru",
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastSuccessAt": "2026-11-30T09:45:56.593930Z",
       "lastIndividualSuccessAt": "2026-11-19T17:41:16.069597Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 5
+          "eligiblePosts": 4
         },
         {
           "method": "x-public-profile-reference",
@@ -4114,95 +4265,71 @@
           "error": "HTTPError"
         }
       ],
-      "newestAvailableAt": "2026-11-29T22:51:51+00:00",
-      "lastProfileSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "newestAvailableAt": "2026-11-30T05:19:30+00:00",
+      "lastProfileSuccessAt": "2026-11-30T09:45:56.593930Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-11-29T17:13:39Z"
+      "newestPostAt": "2026-11-30T05:17:17Z"
     },
     {
       "id": "rover-x",
       "name": "Crypto Rover – X",
       "handle": "cryptorover",
       "url": "https://x.com/cryptorover",
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastSuccessAt": "2026-11-30T09:45:56.593930Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 17
-        },
-        {
-          "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
-        },
-        {
-          "method": "public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "eligiblePosts": 13
         }
       ],
-      "newestAvailableAt": "2026-11-29T20:56:00+00:00",
-      "lastProfileSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "newestAvailableAt": "2026-11-30T09:45:00+00:00",
+      "lastProfileSuccessAt": "2026-11-30T09:45:56.593930Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-11-29T20:56:00Z"
+      "newestPostAt": "2026-11-30T09:45:00Z"
     },
     {
       "id": "moon-x",
       "name": "The Moon Show – X",
       "handle": "TheMoonShow",
       "url": "https://x.com/TheMoonShow",
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastSuccessAt": "2026-11-30T09:45:56.593930Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 9
-        },
-        {
-          "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
-        },
-        {
-          "method": "public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "eligiblePosts": 15
         }
       ],
-      "newestAvailableAt": "2026-11-29T16:19:58+00:00",
-      "lastProfileSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "newestAvailableAt": "2026-11-30T09:34:37+00:00",
+      "lastProfileSuccessAt": "2026-11-30T09:45:56.593930Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-11-29T16:19:12Z"
+      "newestPostAt": "2026-11-30T09:34:37Z"
     },
     {
       "id": "saylor-x",
       "name": "Michael Saylor – X",
       "handle": "saylor",
       "url": "https://x.com/saylor",
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-30T01:03:31.838717Z",
-      "lastIndividualSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastSuccessAt": "2026-11-30T09:45:56.593930Z",
+      "lastIndividualSuccessAt": "2026-11-30T09:45:56.593930Z",
       "attempts": [
         {
           "method": "user-id",
@@ -4211,8 +4338,10 @@
         },
         {
           "method": "screen-name",
-          "result": "empty",
-          "eligiblePosts": 0
+          "result": "error",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "retryAfterAt": "2026-11-30T10:15:56.593930Z"
         },
         {
           "method": "x-public-profile-reference",
@@ -4258,7 +4387,9 @@
         }
       ],
       "newestAvailableAt": "2026-04-04T14:37:46+00:00",
-      "lastProfileSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastProfileSuccessAt": "2026-11-30T09:45:56.593930Z",
+      "errorType": "HTTPError",
+      "httpStatus": 429,
       "profileConnection": "limited",
       "message": "Enskilda aktuella originalposter har verifierats hos X. Profilflödet är begränsat; alla nya inlägg kan inte garanteras.",
       "method": "individual-post",
@@ -4270,16 +4401,28 @@
       "name": "Bitcoin Archive – X",
       "handle": "BitcoinArchive",
       "url": "https://x.com/BitcoinArchive",
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastSuccessAt": "2026-11-30T09:45:56.593930Z",
       "lastIndividualSuccessAt": "2026-10-26T16:03:04.261845Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
           "eligiblePosts": 16
+        },
+        {
+          "method": "x-public-profile-reference",
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
+        },
+        {
+          "method": "public-profile-reference",
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
         },
         {
           "method": "individual-post",
@@ -4313,7 +4456,7 @@
         }
       ],
       "newestAvailableAt": "2026-11-30T00:30:01+00:00",
-      "lastProfileSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastProfileSuccessAt": "2026-11-30T09:45:56.593930Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 28,
@@ -4324,11 +4467,11 @@
       "name": "MMCrypto – X",
       "handle": "MMCrypto",
       "url": "https://x.com/MMCrypto",
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-30T01:03:31.838717Z",
-      "lastIndividualSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastSuccessAt": "2026-11-30T09:45:56.593930Z",
+      "lastIndividualSuccessAt": "2026-11-30T09:45:56.593930Z",
       "attempts": [
         {
           "method": "user-id",
@@ -4337,8 +4480,10 @@
         },
         {
           "method": "screen-name",
-          "result": "empty",
-          "eligiblePosts": 0
+          "result": "error",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "retryAfterAt": "2026-11-30T10:15:56.593930Z"
         },
         {
           "method": "x-public-profile-reference",
@@ -4384,7 +4529,9 @@
         }
       ],
       "newestAvailableAt": "2025-08-24T03:57:06+00:00",
-      "lastProfileSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastProfileSuccessAt": "2026-11-30T09:45:56.593930Z",
+      "errorType": "HTTPError",
+      "httpStatus": 429,
       "profileConnection": "limited",
       "message": "Enskilda aktuella originalposter har verifierats hos X. Profilflödet är begränsat; alla nya inlägg kan inte garanteras.",
       "method": "individual-post",
@@ -4396,11 +4543,11 @@
       "name": "Crypto Kid – X",
       "handle": "CryptoKid",
       "url": "https://x.com/CryptoKid",
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-11-30T01:03:31.838717Z",
-      "lastIndividualSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastSuccessAt": "2026-11-30T09:45:56.593930Z",
+      "lastIndividualSuccessAt": "2026-11-30T09:45:56.593930Z",
       "attempts": [
         {
           "method": "user-id",
@@ -4409,8 +4556,10 @@
         },
         {
           "method": "screen-name",
-          "result": "empty",
-          "eligiblePosts": 0
+          "result": "error",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "retryAfterAt": "2026-11-30T10:15:56.593930Z"
         },
         {
           "method": "x-public-profile-reference",
@@ -4456,7 +4605,9 @@
         }
       ],
       "newestAvailableAt": "2025-11-04T21:36:38+00:00",
-      "lastProfileSuccessAt": "2026-11-30T01:03:31.838717Z",
+      "lastProfileSuccessAt": "2026-11-30T09:45:56.593930Z",
+      "errorType": "HTTPError",
+      "httpStatus": 429,
       "profileConnection": "limited",
       "message": "Enskilda aktuella originalposter har verifierats hos X. Profilflödet är begränsat; alla nya inlägg kan inte garanteras.",
       "method": "individual-post",
@@ -4470,37 +4621,37 @@
       "links": []
     },
     "https://www6.twstalker.com/BitcoinArchive": {
-      "checkedAt": "2026-11-29T19:10:26.978358Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/saylor": {
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/MMCrypto": {
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/CryptoKid": {
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/WatcherGuru": {
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "x-public-profile:cryptokid": {
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "links": [
         [
           "CryptoKid",
@@ -4532,7 +4683,7 @@
       "error": "HTTPError"
     },
     "x-public-profile:mmcrypto": {
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "links": [
         [
           "MMCrypto",
@@ -4564,7 +4715,7 @@
       "error": "HTTPError"
     },
     "x-public-profile:saylor": {
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "links": [
         [
           "saylor",
@@ -4592,7 +4743,7 @@
       "error": "HTTPError"
     },
     "x-public-profile:watcherguru": {
-      "checkedAt": "2026-11-30T01:03:31.838717Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "links": [
         [
           "WatcherGuru",
@@ -4682,7 +4833,7 @@
       "error": "HTTPError"
     },
     "x-public-profile:bitcoinarchive": {
-      "checkedAt": "2026-11-29T19:10:26.978358Z",
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
       "links": [
         [
           "BitcoinArchive",
@@ -4714,23 +4865,6 @@
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
-    },
-    "https://cointelegraph.com/news/luxor-ceo-warns-of-ai-dark-forest-after-bitcoin-miner-hijack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
-      "checkedAt": "2026-11-16T02:56:33.090931Z",
-      "links": [
-        [
-          "CoreX_Hosting",
-          "2121802488898863443"
-        ],
-        [
-          "hash_bender",
-          "2122016210628096216"
-        ],
-        [
-          "hash_bender",
-          "2122028102150983770"
-        ]
-      ]
     },
     "https://cointelegraph.com/markets/btc-price-18-week-low-nvidia-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
       "checkedAt": "2026-11-16T10:44:49.369589Z",
@@ -5612,21 +5746,42 @@
           "2126997386874786013"
         ]
       ]
+    },
+    "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
+      "links": []
+    },
+    "https://cryptoslate.com/new-york-asks-fed-to-let-some-stablecoin-issuers-return-to-state-oversight/": {
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
+      "links": []
+    },
+    "https://cryptoslate.com/a-solana-update-can-cut-off-one-supply-feed-while-servers-still-look-healthy/": {
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
+      "links": [
+        [
+          "anza_xyz",
+          "2126458885674533324"
+        ]
+      ]
+    },
+    "https://cryptoslate.com/binances-emergency-fund-adds-500-million-usdc-as-7500-btc-moves-out/": {
+      "checkedAt": "2026-11-30T09:45:56.593930Z",
+      "links": []
     }
   },
   "language": {
     "version": "x-sv-rules-v1",
-    "checkedAt": "2026-11-30T01:05:25.898519+00:00",
+    "checkedAt": "2026-11-30T09:47:38.846285+00:00",
     "original": 0,
     "reviewed": 0,
-    "automatic": 83,
-    "pending": 19,
+    "automatic": 82,
+    "pending": 15,
     "machine": {
       "engine": "translategemma-12b-sv-v1",
       "cached": 0,
-      "local": 1,
+      "local": 16,
       "freeFallback": 0,
-      "pending": 19
+      "pending": 15
     }
   }
 }
