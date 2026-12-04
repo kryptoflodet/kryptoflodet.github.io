@@ -3,6 +3,729 @@
   "posts": [
     {
       "sourceTruncated": false,
+      "media": [],
+      "id": "2128874809174143046",
+      "handle": "WatcherGuru",
+      "author": "Watcher Guru",
+      "sourceId": "watcher-x",
+      "url": "https://x.com/WatcherGuru/status/2128874809174143046",
+      "publishedAt": "2026-12-04T15:31:21Z",
+      "text": "JUST IN: Ethereum accelerates development of quantum-resistant security amid growing concerns over AI-assisted cryptography attacks.",
+      "coins": [
+        "ETH"
+      ],
+      "categories": [
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Ethereum accelererar utvecklingen av säkerhetslösningar som är motståndskraftiga mot kvantdatorer, i takt med att farhågorna ökar kring attacker som utförs med hjälp av artificiell intelligens inom kryptografi.",
+        "method": "translation",
+        "sourceHash": "91994afae113026390a73f5b45393f9d5cb244242b9eb784abbf7dc36cab6803",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYtCrvbWIAEtiCk.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2128869185258234074",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2128869185258234074",
+      "publishedAt": "2026-12-04T15:09:00Z",
+      "text": "Tech stocks take a beating as OpenAI revenue stalls.\n\nRight as Bitcoin steadies near $50K.\n\nPre-weekend risk-off? https://t.co/KjDEvcT33B",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Teknikaktier får klämska som ett resultat av att OpenAIs intäkter stagnerar.\n\nPrecis när Bitcoin stabiliseras nära 50 000 dollar.\n\nÄr det en \"risk-off\"-trend som börjar inför helgen?",
+        "method": "translation",
+        "sourceHash": "db9dc60d2d60e815d24498ee7edbdc15c73fdf6a45c8a2d1d514c88c1af3697a",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2128868820676678053",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2128868820676678053",
+      "publishedAt": "2026-12-04T15:07:33Z",
+      "text": "'DAILY CRYPTO LIVE' with Crypto Kid! https://t.co/KalN0IPbZ4",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "\"Daglig livesändning om kryptovalutor\" med Crypto Kid!",
+        "method": "translation",
+        "sourceHash": "558e7e1e3075c69276e407292229831eadba02036b4d9d366d9c462c8af7ee60",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2128814317051252736/img/C6GdmWz1nQhT-1hV.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2128868176977076556",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2128868176977076556",
+      "publishedAt": "2026-12-04T15:05:00Z",
+      "text": "Bitcoin has just fallen below its realized price for the first time since 2022.\n\nThe average Bitcoin holder is now at a loss.\n\nThis has only happened at the bottom of bear markets:\n\n• 2015: 294 days below.\n• 2018: 133 days below.\n• 2022: 175 days below.\n\nEvery one of those https://t.co/ayUpykqJTb",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Bitcoin har precis fallit under sin genomsnittliga inköpspris, vilket är första gången sedan 2022.\n\nDen genomsnittlige Bitcoin-innehavaren går nu med förlust.\n\nDetta har bara inträffat under bottenlägena av nedgångsmarknader:\n\n• 2015: 294 dagar under [en viss nivå/gräns].\n• 2018: 133 dagar under [en viss nivå/gräns].\n• 2022: 175 dagar under [en viss nivå/gräns].\n\nVar och en av dem.",
+        "method": "translation",
+        "sourceHash": "df523b847dd7c063174bc620bd15aa95130156ab9e3929fc0663f6e6681e6f6b",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2128865722059325463",
+      "handle": "WatcherGuru",
+      "author": "Watcher Guru",
+      "sourceId": "watcher-x",
+      "url": "https://x.com/WatcherGuru/status/2128865722059325463",
+      "publishedAt": "2026-12-04T14:55:15Z",
+      "text": "JUST IN: Michael Saylor says Bitcoin's quantum-resistant upgrade will protect holders and keep lost coins permanently out of circulation.",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Michael Saylor säger att Bitcoins kvantresistenta uppgradering kommer att skydda innehavarna och permanent förhindra att förlorade mynt återförs i omlopp.",
+        "method": "translation",
+        "sourceHash": "f9f1f7386d3c9bd2df24e2cd0aa83743cf85c18a374ceaaa1ebb67e837cd9ea5",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2128848591884292593",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2128848591884292593",
+      "publishedAt": "2026-12-04T13:47:11Z",
+      "text": "Anthropic, OpenAi, Cloudflare and others will continue propagating FUD targeting Bitcoin because it gives them massive worldwide free marketing exposure and boosts their share prices. \n\nZero consequences for the damage they caused to investors and markets.",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Anthropic, OpenAI, Cloudflare och andra kommer att fortsätta sprida falsk information som riktar sig mot Bitcoin, eftersom det ger dem enorm exponering i form av gratis marknadsföring över hela världen och ökar deras aktiekurser.\n\nInga konsekvenser för den skada de orsakade för investerare och marknader.",
+        "method": "translation",
+        "sourceHash": "6f8d29290cb847d89dbe6c898645531dc17917f245f227f3d5094e6f5f4a124d",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2128844717995741189",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2128844717995741189",
+      "publishedAt": "2026-12-04T13:31:47Z",
+      "text": "JUST IN: Michael Saylor says there is no credible quantum threat to Bitcoin, calling the recent panic a “guerrilla marketing success” for Anthropic and Cloudflare.",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Michael Saylor säger att det inte finns något trovärdigt hot mot Bitcoin från kvantteknik, och att den senaste paniken var en \"framgångsrik marknadsföringskampanj\" för Anthropic och Cloudflare.",
+        "method": "translation",
+        "sourceHash": "66bc82222d2c0c2e2b639dda2e87d300f253d62d4bfd8d6fbcb4816553c57f2e",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYsrOIWWoAAuJ8D.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2128843354771517785",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2128843354771517785",
+      "publishedAt": "2026-12-04T13:26:22Z",
+      "text": "BITCOIN ETFs SOLD $715M YESTERDAY 👀\n\nSharp reversal from prior day's $190M inflows.\n\nOngoing capitulation! https://t.co/NvAteTwBFM",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin",
+        "Institutionellt"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Bitcoin-börshandlade fonder såldes för 715 miljoner dollar igår.\n\nEn kraftig vändning jämfört med gårdagens inflöde på 190 miljoner dollar.\n\nPågående kapitulation!",
+        "method": "translation",
+        "sourceHash": "7966fe9ee6fc3e8ea8bee46d9886105dcb5d1edbf0ea08578ef25d9d156718e2",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYsoq4CXYAAswGz.png",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYsoxGyXsAAMc33.png",
+          "alt": ""
+        }
+      ],
+      "id": "2128840129250750564",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2128840129250750564",
+      "publishedAt": "2026-12-04T13:13:33Z",
+      "text": "🇯🇵 JAPAN'S METAPLANET MAY SELL BITCOIN TO FUND STOCK BUYBACKS\n\n• Could sell up to 15% of holdings \n\n• Drops its 100,000 BTC goal for 2026 https://t.co/bhODptt82R",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Japanska Metaplanet kan sälja Bitcoin för att finansiera återköp av aktier.\n\n• Kan potentiellt sälja upp till 15 % av aktieinnehavet.\n\n• Sänker sitt mål om att samla in 100 000 BTC fram till 2026.",
+        "method": "translation",
+        "sourceHash": "eaefbbc4be3df0762d301cff4357970b312db0cd27f57979607ecd447d5b2390",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYsmsmMWkAAdXy8.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2128838630957273249",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2128838630957273249",
+      "publishedAt": "2026-12-04T13:07:36Z",
+      "text": "PRESSURE ONLY UNLOCKS BITCOIN'S ANTIFRAGILE STRENGTH.\n\n— Rapha Zagury, XXI Capital CEO https://t.co/5aJoZNN7Hs",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Trycket frigör bara Bitcoins antifragila styrka.\n\n— Rapha Zagury, VD för xxi Capital.",
+        "method": "translation",
+        "sourceHash": "82341e6b263cd84a2dcc89106b8d889d7e8548ee7864f195057a3252e9b51cd3",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYshrc3XQAA3K96.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2128835802251608235",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2128835802251608235",
+      "publishedAt": "2026-12-04T12:56:21Z",
+      "text": "Bitcoin is approaching a critical level.\n\nShort-term holder cost basis: $69K\nLong-term holder cost basis: $48K\n\nAt the 2015, 2018 and 2022 bear market bottoms, BTC traded below both. https://t.co/oEN67ZOgdi",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Bitcoin närmar sig en kritisk nivå.\n\nKostnadsgrund för kortvariga innehav: 69 000 dollar.\nKostnadsgrund för långvariga innehav: 48 000 dollar.\n\nUnder bottenlägena för börskrascherna 2015, 2018 och 2022 handlades BTC till priser som låg under båda dessa nivåer.",
+        "method": "translation",
+        "sourceHash": "29c15aae7eb10f0518d0b4210a4584d42a04f7aceed63a16292cb5e4a2d77191",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2128827387227910439",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2128827387227910439",
+      "publishedAt": "2026-12-04T12:22:55Z",
+      "text": "Bitcoin is back above $52,000! 🚀",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Bitcoin är återigen över 52 000 dollar!",
+        "method": "translation",
+        "sourceHash": "134fee8feffb5885b2b5fcb2cfc78fb2ba0718ce930b34b382e3bbf4058c4199",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYsaQ9MW8AE20Gi.png",
+          "alt": ""
+        }
+      ],
+      "id": "2128824149665538305",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2128824149665538305",
+      "publishedAt": "2026-12-04T12:10:03Z",
+      "text": "LATEST: Peter Schiff predicts the biggest crash in Bitcoin's history if BTC breaks below $49,600.\n\nDo you agree with him? https://t.co/mpXJap9rIc",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Senaste nytt: Peter Schiff förutspår den största nedgången i Bitcoins historia om BTC bryter igenom nivån 49 600 dollar.\n\nHåller du med honom?",
+        "method": "translation",
+        "sourceHash": "0bfb0b0014a92e42330832252ce306214db34f7068964fcfc275bb061366801d",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYsPzhvXEAAL1r3.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYsP09PXYAAOTZr.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2128813376596005124",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2128813376596005124",
+      "publishedAt": "2026-12-04T11:27:15Z",
+      "text": "JUST IN: The Bank of Russia reports a 35% decline in ruble-denominated crypto exchange flows and a 25% drop in fund balances during Q2–Q3 2026. https://t.co/EXAEMwKkrr",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Ryska centralbanken rapporterar en nedgång på 35 % i transaktioner inom kryptovalutor som utförs i rubel, samt en minskning på 25 % i fondtillgångar under perioden Q2–Q3 2026.",
+        "method": "translation",
+        "sourceHash": "23a78d9443460c9fd9c2ee3fd003e6a65954c596b899393d1c539fc11b2e2e50",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2128802497502286143",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2128802497502286143",
+      "publishedAt": "2026-12-04T10:44:01Z",
+      "text": "Could someone spend your Bitcoin while your wallet stays locked?\n\nPublic keys tied to an estimated 6.9 million BTC were already visible on-chain in April. Here’s why a future quantum breakthrough could put those coins at risk 👇\nhttps://t.co/lmjBRctElR",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Kan någon spendera dina Bitcoin medan din plånbok fortfarande är låst?\n\nOffentliga nycklar som är kopplade till uppskattningsvis 6,9 miljoner BTC var redan synliga i blockkedjan i april. Här är varför ett framtida genombrott inom kvantteknik kan utsätta dessa mynt för risk.",
+        "method": "translation",
+        "sourceHash": "9a81594ec2c49375a18eadbfafbee9ffc26425105cb7b8357b6dba740246859d",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYsFHy9aEAAVtw7.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYsFHzAaUAAjXtc.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2128800887216967685",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2128800887216967685",
+      "publishedAt": "2026-12-04T10:37:37Z",
+      "text": "💥BREAKING: Elon Musk CONFIRMS bank accounts and crypto face no immediate risk from the AI cryptography vulnerability. \n\nExtremely bullish. 🚀 https://t.co/ZyyVuckB7s",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Elon Musk bekräftar att bankkonton och kryptovalutor inte står inför någon omedelbar risk från sårbarheten inom AI-kryptografi.\n\nExtremt optimistisk.",
+        "method": "translation",
+        "sourceHash": "bf2320f76fa71073435f2562ed00fe12e6de37efa8746e502f5e32bb81e0983f",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2128799069212414283",
+      "handle": "WatcherGuru",
+      "author": "Watcher Guru",
+      "sourceId": "watcher-x",
+      "url": "https://x.com/WatcherGuru/status/2128799069212414283",
+      "publishedAt": "2026-12-04T10:30:23Z",
+      "text": "JUST IN: Elon Musk says \"there is no immediate risk to your bank account or cryptocurrency\" following cryptography vulnerability found by AI.",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Elon Musk säger: \"Det finns ingen omedelbar risk för ditt bankkonto eller dina kryptovalutor\" efter att en sårbarhet inom kryptografi upptäckts av en AI.",
+        "method": "translation",
+        "sourceHash": "2f8625557afbe8bf7275aa58943c88af32df2ee920dd3562026989f911acf504",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYsCe18WgAAt_B9.png",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HYsCiK3WoAAGj4w.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2128798058565480484",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2128798058565480484",
+      "publishedAt": "2026-12-04T10:26:22Z",
+      "text": "BREAKING: Elon Musk addresses growing cryptography security concerns:\n\n“There is no immediate risk to your bank account or cryptocurrency.” https://t.co/WbANzLe4JT",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Elon Musk tar upp de ökande säkerhetsproblemen inom kryptografi:\n\n\"Det finns ingen omedelbar risk för ditt bankkonto eller dina kryptovalutor.\"",
+        "method": "translation",
+        "sourceHash": "f7390e0008c742edb1de736f10092bd25a96791d3bf581ad7b2f905f3cfb6f79",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2128786566189629506",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2128786566189629506",
+      "publishedAt": "2026-12-04T09:40:42Z",
+      "text": "Check this account if you're worried about the bitcoin crash.\n\nThis is a realistic worst-case scenario for Bitcoin. \n\nFollow data, not headlines.",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Kontrollera detta konto om du är orolig för nedgången i bitcoin-kursen.\n\nDetta är ett realistiskt scenario för det allra värsta som kan hända med Bitcoin.\n\nFölj data, inte rubriker.",
+        "method": "translation",
+        "sourceHash": "cf27212f026182f903374397f96ede20c65e2a04dfa0d6692cbe59d726359f49",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYrzhb_XIAAwZnM.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2128786009823588768",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2128786009823588768",
+      "publishedAt": "2026-12-04T09:38:30Z",
+      "text": "🚨 Bitcoin futures open interest is nearing a one-year high at 795,000 BTC ($40B).\n\nDespite Bitcoin falling 10.44% over the past week, open interest in BTC terms has surged 18.7%, with new short positions being added. https://t.co/Ri2rF6i9tr",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Volymen av Bitcoin-terminer, vilket representerar det totala antalet kontrakt som är öppna, närmar sig en toppnivå under det senaste året, med 795 000 BTC (40 miljarder dollar).\n\nTrots att Bitcoin har sjunkit med 10,44% under den senaste veckan, har det öppna antalet kontrakt (mätt i BTC) ökat med 18,7%, och nya korta positioner har öppnats.",
+        "method": "translation",
+        "sourceHash": "f0b153121c0928817324115d96a56b27aa74b4afabf88c094ff0d4dd6af7030f",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HYryWifX0AAPCI-.png",
+          "alt": ""
+        }
+      ],
+      "id": "2128780654636876174",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2128780654636876174",
+      "publishedAt": "2026-12-04T09:17:13Z",
+      "text": "BREAKING: The Crypto Fear & Greed Index dropped from 13 to 6 in just 24 hours. 🚨\n\nThe market is experiencing its highest level of fear since February. https://t.co/fiMa1NPmO9",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Kryptovalutornas \"rädsla och girighet\"-index sjönk från 13 till 6 på bara 24 timmar.\n\nMarknaden upplever för närvarande den högsta nivån av oro sedan februari.",
+        "method": "translation",
+        "sourceHash": "219f920ab884e9b56a4ac1827b074edf1514ee59c3530d02f6118b6cf4fe78c7",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2128764127149494669",
+      "handle": "WatcherGuru",
+      "author": "Watcher Guru",
+      "sourceId": "watcher-x",
+      "url": "https://x.com/WatcherGuru/status/2128764127149494669",
+      "publishedAt": "2026-12-04T08:11:33Z",
+      "text": "JUST IN: Hyperliquid announces it will upgrade its blockchain to quantum-resistant cryptography, citing it as a \"top priority.\"",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
+      "swedish": {
+        "text": "Hyperliquid meddelar att de kommer att uppgradera sin blockkedja till att använda kryptering som är motståndskraftig mot kvantdatorer, och beskriver detta som en \"högsta prioritet\".",
+        "method": "translation",
+        "sourceHash": "41fbef931f9621d09d5ed505b17fa071ae0b3c98d266ff8f598983223c14d7ce",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
       "media": [
         {
           "url": "https://pbs.twimg.com/media/HYrY2kcbQAA_lqZ.jpg",
@@ -31,7 +754,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Google planerar att inaktivera stöd för den kryptografiska algoritmen ECDSA P-256 (secp256r1) inom tre månader, med hänvisning till framväxande säkerhetshot.\n\nBitcoin använder en mycket liknande algoritm (secp256k1), vilket väcker oro kring dess långsiktiga säkerhet.",
         "method": "translation",
@@ -67,7 +790,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "De amerikanska börshandlade fonderna (ETFer) som investerar direkt i Bitcoin noterade en nettoutflöde på -715,61 miljoner dollar igår!\n\nDet största uttaget under en enskild dag på över sex månader, sedan den 27 maj.",
         "method": "translation",
@@ -102,7 +825,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin-innehavare: Förlora inte perspektivet nu.\n\nBitcoin håller på att rasa, finansieringsräntorna har blivit negativa, och det totala antalet öppna positioner ökar kraftigt till nya toppnivåer.\n\nDet ser ut som att antalet korta positioner ökar i en aldrig tidigare skådad takt på denna diagram.\n\nFörutsättningarna för en omfattande \"short squeeze\" håller på att uppstå.",
         "method": "translation",
@@ -135,7 +858,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Kryptovalutornas \"Fear & Greed Index\" har sjunkit till 6 (extrem rädsla)!\n\nDet är galet!",
         "method": "translation",
@@ -165,7 +888,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Rädslan för kvantberäkningar har skakat Bitcoin. Nu står optioner värda ungefär 1,6 miljarder dollar i BTC på att löpa ut bara några timmar innan den amerikanska arbetsmarknadsrapporten publiceras.\n\nVarför säkerhetsvarningen är viktig för Bitcoin-plånböcker, och var handlarna håller utkik efter stöd.",
         "method": "translation",
@@ -200,7 +923,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Under Teslas årsstämma år 2026 sade Elon Musk: \"Bitcoins långsiktiga framtid ser bra ut.\"\n\nHan uttalade också att BTC är en konstruerad bristvara och att det är en utmärkt design.",
         "method": "translation",
@@ -241,7 +964,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Stora investerare köper $zec!\n\nYtterligare 3 nya digitala plånböcker har tagit ut totalt 9 189 ZEC, vilket motsvarar 7,79 miljoner dollar, från Wintermute och Binance.",
         "method": "translation",
@@ -280,7 +1003,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "En misstänkt hackares digitala plånbok har precis omvandlat 3 080 ETH till 7 137 ETH (+132%) i en enda transaktion.\n\n• Såldes 3 080 ETH (motsvarande 11,64 miljoner dollar) till ett pris av cirka 3 780 dollar för ett år sedan.\n\n• Jag köpte 7 137 ETH (motsvarande 11,57 miljoner dollar) idag till ett pris av cirka 1 621 dollar per enhet.\n\nPerfekt genomförd försäljning till höga priser och köp till låga priser.",
         "method": "translation",
@@ -316,7 +1039,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Det har aldrig sett värre ut för företag som förvaltar kryptovalutareserver.\n\n• Metaplanet: 1,61 miljarder dollar i realiserade förluster.\n• Strategy: 19,7 miljarder dollar i realiserade förluster.\n• BitMine: 10,7 miljarder dollar i realiserade förluster.\n\nMetaplanet överväger nu att sälja en del av sina Bitcoin-innehav, som uppgår till 2,3 miljarder dollar.\n\nDet känns som att vi är...",
         "method": "translation",
@@ -355,7 +1078,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Metaplanet har ändrat sin policy för att tillåta försäljning av upp till cirka 15 % av sina innehav av BTC (motsvarande cirka 6 600 BTC) och har avstått från sitt mål om 100 000 BTC för år 2026.\n\nDen har också tagit bort tidsfristen för år 2027 för sitt mål att förvärva 210 000 BTC, och hänvisade till likviditet och flexibilitet för återköp och förtida inlösen.",
         "method": "translation",
@@ -395,7 +1118,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "BlackRock säljer Bitcoin för 420 miljoner dollar.\n\nRädslan för artificiell intelligens och kvantberäkning skapar oro bland institutionella investerare.",
         "method": "translation",
@@ -430,7 +1153,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Elon Musk har precis delat en inlägg som bekräftar hans övertygelse om att Bitcoins framtid ser ljus ut.\n\nElon uttrycker öppet en positiv syn på Bitcoin igen, vilket verkar vara första gången sedan 2022.",
         "method": "translation",
@@ -471,7 +1194,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Cardano-grundaren Charles Hoskinson säger att Satoshi Nakamotos Bitcoin kommer att bli stulen.\n\n\"Bitcoin kan inte hantera den här attacken. Det krävs att Satoshi flyttar sina mynt.\"",
         "method": "translation",
@@ -506,7 +1229,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Elon Musk har precis gjort ett positivt uttalande om Bitcoin efter gårdagens stora oro som orsakades av en \"kvantpanik\".\n\nNär Elon blev frågad om att köpa Bitcoin när priset är lågt, sa han att han tror att Bitcoin har en bra framtid på lång sikt och berömde dess konstruerade brist.\n\nKom ihåg vad som hände igår:\n\n• Åtta.",
         "method": "translation",
@@ -536,7 +1259,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Ripple-VD:n säger att \"hotet från kvantdatorer är verkligt\" och att företaget accelererar planerna för att göra XRP motståndskraftigt mot kvantdatorer år 2027.",
         "method": "translation",
@@ -571,7 +1294,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin-indexen för \"rädsla och girighet\" har sjunkit till 6, vilket indikerar extrem rädsla.",
         "method": "translation",
@@ -606,7 +1329,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Elon Musk: \"Bitcoins långsiktiga framtid ser bra ut. Den har en utmärkt design när det gäller begränsad tillgång.\"",
         "method": "translation",
@@ -645,7 +1368,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Elon Musk sade nyligen: \"Min gissning är att Bitcoins långsiktiga framtid är god.\"\n\nPumpa nu upp allt igen!",
         "method": "translation",
@@ -684,7 +1407,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Elon Musk säger: \"Bitcoins långsiktiga framtid ser bra ut. Det är en utmärkt design.\"",
         "method": "translation",
@@ -723,7 +1446,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin-utvecklare har gjort kvantresistens till sin högsta prioritet och siktar på att lägga fram förslag till uppgraderingar senast i januari 2027.\n\nBitcoin är tillbaka och kommer starkare än någonsin!",
         "method": "translation",
@@ -753,7 +1476,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin-utvecklarna planerar att presentera förslag för säkerhet som är motståndskraftig mot kvantdatorer i januari 2027.",
         "method": "translation",
@@ -783,7 +1506,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "JPMorgan säger att Bitcoin och guld snart kan återhämta sig i takt med att handlare börjar stänga sina korta positioner.",
         "method": "translation",
@@ -818,7 +1541,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Amerikansk dollar på sin högsta nivå sedan mars 2025.\n\n• Överträffar andra stora valutor som stöds av staten.\n\n• Brukar röra sig i motsatt riktning till Bitcoin.\n\nAmerikansk ekonomisk optimism – eller håller man på kontanter i takt med att riskerna ökar?",
         "method": "translation",
@@ -857,7 +1580,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "President Trump undertecknar en lag som kräver att stora Bitcoin-gruvarbetare betalar hela kostnaden för sin användning av elnätet.\n\nMer press på BTC-gruvarbetare!",
         "method": "translation",
@@ -896,7 +1619,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Twenty One Capital köper 93,59 Bitcoin för 5 miljoner dollar.\n\n• Genomsnittspriset idag: 53 426 dollar.\n\n• Totala innehav: 43 935 BTC.\n\nVD: \"BTC är antifragmenterande, och vår långsiktiga syn förblir oförändrad.\"",
         "method": "translation",
@@ -931,7 +1654,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Topp-5 dag för Bitcoin-insättningar till börser under de senaste 3 åren – enligt Glassnode.\n\nStora investerare som säljer sina aktier när marknaden är som lägst?",
         "method": "translation",
@@ -966,7 +1689,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Min tradinggrupp, AlphaCartel, genererade över 50 000 dollar i handelsvinster på plattformen weex under Bitcoins krasch!\n\nVill du handla tillsammans med oss?\n\nGå med i vår handelsgemenskap här: (det är gratis).",
         "method": "translation",
@@ -1006,7 +1729,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Den amerikanska finansministeriet har precis köpt tillbaka statsobligationer till ett värde av 12 500 000 000 dollar.\n\nPositiv inställning till BTC.",
         "method": "translation",
@@ -1042,7 +1765,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Alternativ för Bitcoin-börshandlade fonder (ETF) signalerar extrem rädsla.\n\n• Put-optioner handlas med en premie på 20 %.\n• Ses som en typisk indikator på totalt förtroendeavbrott.",
         "method": "translation",
@@ -1079,7 +1802,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Coinbase säger att de har förberett sig för en framtid efter kvantcomputering i flera år och att de nu accelererar sin utvecklingsplan för att skydda sig mot framtida hot från kvantdatorer.",
         "method": "translation",
@@ -1118,7 +1841,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin-kryptografen och tidiga bidragsgivaren Adam Back säger att han köper mer BTC.",
         "method": "translation",
@@ -1158,7 +1881,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Grant Cardone säger att en prissänkning till 50 000 dollar skulle göra det möjligt för Cardone Capital att öka sitt mål för antalet Bitcoin från 1 000 BTC till 1 200 BTC.\n\nDen större visionen? Att kombinera institutionella fastigheter, hyresintäkter och exponering mot Bitcoin i en enda affärsmodell.\n\nEtt ambitiöst satsning på framtiden för...",
         "method": "translation",
@@ -1197,7 +1920,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "En tidig investerare i Ethereum har överfört 7 340 ETH till Coinbase efter att ha ägt dem i över 8 år.\n\nDen ursprungliga investeringen? Bara 213 000 dollar.\n\nUnder sin topp var dessa tillgångar värda mer än 36 miljoner dollar. Även efter marknadens nedgång, har plånboken fortfarande en uppskattad mängd...",
         "method": "translation",
@@ -1236,7 +1959,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "VD:n för The Smarter Web Company, Andrew Webley, säger:\n\n\"Det är en stor skillnad mellan att ta potentiella hot på allvar och att få panik.\"\n\n\"Bitcoin har några av de mest framstående hjärnorna som arbetar med dess fortsatta utveckling, och jag är fortfarande lika övertygad som tidigare om dess långsiktiga framtid.\"",
         "method": "translation",
@@ -1275,7 +1998,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "bitwise: Ingen omedelbar risk för Bitcoin.\n\n• Förbättringar inom testingenjörskonst och samordning.\n\n• Historien visar att blockkedjor kan anpassas.\n\n• Bör vara kryptovalutors högsta prioritet.",
         "method": "translation",
@@ -1314,7 +2037,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Trump Media överförde 481,3 BTC, vilket motsvarar ungefär 25,49 miljoner dollar, från sina spårade digitala plånböcker!",
         "method": "translation",
@@ -1349,7 +2072,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin möter en ny försäljningsvåg efter ett misslyckat försök att nå 55 000 dollar.\n\n1,6 miljarder dollar i långpositioner avvecklades under 24 timmar.",
         "method": "translation",
@@ -1388,7 +2111,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Hur man skyddar Bitcoin från kvantattacker – Nick Neuman, VD för Casa.\n\n• Undvik Taproot, eftersom det avslöjar publika nycklar.\n\n• Använd inte samma adress om du har handlat klart.\n\n• Undvik plånböcker som använder äldre P2PK-adresser.",
         "method": "translation",
@@ -1418,7 +2141,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Den här kraftiga nedgången i Bitcoin-priset ser ut som ren och skär marknadsmanipulation.\n\nDe av oss som köper nu kommer att kallas \"lyckliga\" om 2-3 år.\n\nJag är optimistisk angående Bitcoin på lång sikt.",
         "method": "translation",
@@ -1459,7 +2182,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin och Ethereum gör en återkomst och stiger!",
         "method": "translation",
@@ -1489,7 +2212,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Jag tror att detta är den sista nedgången innan en fantastisk uppgång för Bitcoin.",
         "method": "translation",
@@ -1517,7 +2240,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "OKX:s grundare, Star Xu, uppmanar kryptobranschen att förbereda sig för den \"post-kvant\"-eran.",
         "method": "translation",
@@ -1552,7 +2275,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "48 000 dollar kan vara det sista hoppet för BTC-handlare som förväntar sig att priserna ska stiga.\n\nDet stora, nedåtriktade kilmönstret som vi sett är på väg att brytas nedåt, och det verkar inte lyckas.\n\n48 700 dollar är nästa viktiga nivå som måste hållas.\n\nFörlora det, och situationen kan bli mycket värre.",
         "method": "translation",
@@ -1587,7 +2310,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin har under dagen sjunkit med så mycket som 11%.\n\nVilken hemsk dag!",
         "method": "translation",
@@ -1628,7 +2351,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Binance uppmanar hela kryptovalutaindustrin att samarbeta för att motverka riskerna som kvantberäkning utgör.\n\nVD:n Yi He säger att Bitcoin och Ethereum inte står inför något omedelbart hot, men förberedelserna måste börja nu.",
         "method": "translation",
@@ -1658,7 +2381,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin sjönk kraftigt när likvidationer av terminer med en löptid på 24 timmar närmade sig 1,04 miljarder dollar.\n\nRapporten om amerikanska sysselsättningsdata som publiceras på fredag är nästa test. Vad skulle kunna få handlare att satsa på en större räntehöjning från Federal Reserve?",
         "method": "translation",
@@ -1691,7 +2414,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "En blodbad av likvidationer inom kryptovalutor.\n\n1,65 miljarder dollar avvecklades på bara 12 timmar, varav 1,53 miljarder dollar utgjordes av positioner som var långa.",
         "method": "translation",
@@ -1719,7 +2442,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "En studie från BIS visar att kryptovalutor av typen \"stablecoins\" bidrar till att stärka den amerikanska dollarn och sänker avkastningen på statsobligationer.",
         "method": "translation",
@@ -1754,7 +2477,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin faller under 55 000 dollar och når en ny lägsta nivå!",
         "method": "translation",
@@ -1789,7 +2512,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Hur du kan skydda dina kryptovalutor från en potentiell attack med kvantdatorer.\n\nMed åtta teknikjättar, NSA och Elon Musk som efterlyser brådskande uppgraderingar inom kryptografi, här är vad varje investerare i kryptovalutor kan göra för att minska sin risk relaterad till kvantdatorer:\n\n1. Sluta att återanvända Bitcoin-adresser.\n\nNär du betalar med BTC,",
         "method": "translation",
@@ -1824,7 +2547,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "En stor investerare har precis överfört Bitcoin motsvarande 252,8 miljoner dollar till plattformarna FalconX och Binance.\n\nKommer det att bli ännu mer säljtryck?",
         "method": "translation",
@@ -1898,7 +2621,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "All likviditeten i #Bitcoin finns ovanför den aktuella nivån.\n\nVi vet alla vad det här betyder.",
         "method": "translation",
@@ -1928,7 +2651,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Solana kommer att integrera post-kvantkryptografi och säkerhetsfunktioner i sitt huvudnätverk senast i mars 2027.",
         "method": "translation",
@@ -1963,7 +2686,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Satoshi Nakamoto förberedde redan Bitcoin för detta för 16 år sedan.\n\nÅr 2010 förklarade Satoshi vad som skulle hända om sha-256, Bitcoins hashningsalgoritm, någonsin skulle knäckas.\n\nHan föreslog två lösningar:\n\n• Om den skulle gå sönder plötsligt, skulle nätverket kunna bevara den senaste giltiga.",
         "method": "translation",
@@ -1993,7 +2716,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Sälj inte dina Bitcoin i panik!\n\nOm du är orolig för Bitcoins nedgång i ljuset av ökande farhågor kring artificiell intelligens och kvantberäkning, läs detta.\n\nDet här är en av de få analytikerna som jag verkligen litar på.",
         "method": "translation",
@@ -2032,7 +2755,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Elon Musk säger att Bitcoin är säker (åtminstone för tillfället).\n\nAtt minska de växande farhågorna kring artificiell intelligens och kvantberäkning.",
         "method": "translation",
@@ -2071,7 +2794,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Elon Musk säger att Bitcoin är \"säker (för tillfället).\"",
         "method": "translation",
@@ -2139,7 +2862,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "För 30 minuter sedan har kryptovalutor till ett värde av 100 miljoner dollar sålts av investerare som hade satsat på att priset skulle stiga.",
         "method": "translation",
@@ -2272,7 +2995,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Ethereum-grundaren Vitalik Buterin uppmanar till att sluta med \"vaga formuleringar\" när det gäller kryptografiska genombrott.",
         "method": "translation",
@@ -2307,7 +3030,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin blir mindre riskfylld, inte mer!",
         "method": "translation",
@@ -2342,7 +3065,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "novogratz: Folk har tappat intresset för kryptovalutor, men Bitcoin förblir en viktig tillgång.",
         "method": "translation",
@@ -2382,7 +3105,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitgo: Gulfstaterna uppfattade tidigt Bitcoin som en reservtillgång.\n\n• Regionen inkluderar Saudiarabien, Förenade Arabemiraten, Qatar och Kuwait.\n\n• De 7 största statliga investeringsfonderna förvaltar 4,8 biljoner dollar.",
         "method": "translation",
@@ -2418,7 +3141,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "BlackRock: Antagandet av Bitcoin-börshandlade fonder (ETF:er) bland institutionella investerare fortsätter att öka.\n\n• De senaste utflödena kommer från att hedgefonder har minskat sina innehav.\n\n• Arbitragshandlar blev inte längre lönsamma.",
         "method": "translation",
@@ -2457,7 +3180,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Det japanska finansjätten SBI planerar att erbjuda yen-lån som säkerställs av Bitcoin, och detta ska börja år 2027. Beloppet är 24 miljarder dollar.",
         "method": "translation",
@@ -2492,7 +3215,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin-innehavare realiserade förluster på 8,1 miljarder dollar under en vecka – Bitfinex.\n\n• Marknaden absorberade försäljningen utan att nå en ny bottennivå.\n\n• Indikerar starkt köparintresse nära 60 000 dollar.",
         "method": "translation",
@@ -2529,7 +3252,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Frankrike: 12 % av vuxna äger nu kryptovalutor, vilket är en ökning från 9 %.\n\nFörst investering för 25 % av personerna.\n\nPersoner i åldern 18–24 år investerar över 25 % av sina besparingar.\n\nGenomsnittligt innehav: 9 650 dollar.",
         "method": "translation",
@@ -2913,7 +3636,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "40 % av försäljningen av Bitcoin-börshandlade fonder (ETF:er) utgör arbitragehandel genom hedgefonder – enligt Glassnode.\n\n• Minskning av exponeringen i neutrala positioner inom segmentet \"cash & carry\".\n• Antalet korta positioner på CME har minskat med 50 % sedan oktober.\n• För att avsluta positionen krävs det att man säljer ETF:er och köper futures.",
         "method": "translation",
@@ -2976,7 +3699,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Banksektorn uppmanar Federal Reserve att mildra restriktionerna för banker som innehar kryptovalutor i form av stabila mynt.",
         "method": "translation",
@@ -3045,7 +3768,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Efterfrågan på skydd mot nedgångar för Bitcoin-börshandlade fonder (ETF:er) når rekordhöga nivåer.\n\nSell contracts handlade 5 gånger den volym av köpoptioner som omsattes på måndagen.",
         "method": "translation",
@@ -3080,7 +3803,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Ny rapport om Bitcoin, med en prisuppskattning på 60 000 dollar:\n\n• Bara siffror i ett kalkylblad.\n• Miljontals människor är beroende av råvaror.\n• Aktier ger full kontroll och likviditet.\n\nSamma manuset, varje gång.",
         "method": "translation",
@@ -3145,7 +3868,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Fintertech blir det första registrerade långivaren i Japan som erbjuder lån i japanska yen som säkerställs av XRP.",
         "method": "translation",
@@ -3224,7 +3947,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Abu Dhabi Exchange planerar att notera den första börshandlade fonden (ETF) som investerar direkt i Bitcoin.\n\nGrayscales GBTC börjar handlas den 9 december.\n\nÖppen för privata investerare.",
         "method": "translation",
@@ -3261,7 +3984,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Putin uppmanar Ryssland att införa regler för kryptovalutor före nyår.\n\n• Vill ha lagar om skatter och marknadsansvar för kryptovalutor.\n• Vill skapa utrymme för ett bredare utbud av kryptovalutaprodukter.",
         "method": "translation",
@@ -3362,7 +4085,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "President Donald Trumps kryptovaluta, \"$trump\", har ökat med 30 % under de senaste 24 timmarna.",
         "method": "translation",
@@ -4122,7 +4845,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Rysslands största bank, Sberbank, genomför sina första pilottransaktioner med kryptovalutor på Moskvas börs.",
         "method": "translation",
@@ -4563,7 +5286,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Demokraterna förväntas inleda en utredning om Trump-familjens investering i kryptovalutan World Liberty Financial ($wlfi) efter att den sjunkit med 69% under en vecka.",
         "method": "translation",
@@ -4734,7 +5457,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Ripple's stablecoin, $RLUSD, rankar nu bland de tre främsta kryptovalutorna som är kopplade till den amerikanska dollarn globalt sett.",
         "method": "translation",
@@ -4905,7 +5628,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Spot-baserade Bitcoin-börshandlade fonder (ETFer) registrerade nettoutflöden av BTC-värde motsvarande över 5 700 000 000 dollar under november månad.",
         "method": "translation",
@@ -5875,7 +6598,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Ripple's utlåningssystem har fått tillräckligt med röster för att möjliggöra att räntor läggs till XRP Ledger.",
         "method": "translation",
@@ -6101,7 +6824,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Trump-familjens kryptoprojekt World Liberty Financial ($wlfi) fortsätter att falla, och har nu minskat med över 63% under den senaste veckan.",
         "method": "translation",
@@ -6270,7 +6993,7 @@
         "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal"
       },
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Punkterna summeras.",
         "method": "translation",
@@ -6370,7 +7093,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Kul fakta: För exakt 9 år sedan idag nådde Bitcoin för första gången i historien priset 10 000 dollar.",
         "method": "translation",
@@ -6576,7 +7299,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Min mest pessimistiska bedömning för BTC under den här nedgången ser ut att vara vid 39 000 dollar.\n\nOm vi ska få uppleva ytterligare en kraftig nedgång, är det troligt att den kommer att börja snart (inom 2-3 veckor).\n\nJag väntar inte på att nå någon magisk siffra innan jag köper, jag är redan en köpare.\n\nMen potentiella låga riktkurser är:",
         "method": "translation",
@@ -6721,7 +7444,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin-indexen för \"rädsla och girighet\" har sjunkit till 10, vilket indikerar extrem rädsla.",
         "method": "translation",
@@ -6791,7 +7514,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Binance-grundaren CZ överväger rättsliga åtgärder mot Netflix angående deras serie om kryptovalutan FTX, eftersom han anser att serien framställer honom som skurken och Sam Bankman-Fried som den \"goda\".",
         "method": "translation",
@@ -6824,7 +7547,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Trump-familjens kryptovaluta \"World Liberty Financial\" (symbol: $wlfi) har nu kraschat med över 50% under de senaste 10 timmarna.",
         "method": "translation",
@@ -7121,7 +7844,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin: En annan synvinkel!\n[Nedgång / Uppgång - 70 % / 30 %]",
         "method": "translation",
@@ -7308,7 +8031,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Enligt min forskning hittills, så gjorde $wlfi detta själva.\n\nEnligt uppgifter har de 5,1 miljarder WLFI-tokens som är pantsatta som säkerhet på Dolomite, och en potentiell likvidationspris nära 0,021 dollar.\n\nFör att försvara sin position sålde de för 20 miljoner dollar i ETH till ett pris av 1 655 dollar, efter att ha köpt det för 3 244 dollar. Det resulterade i en realiserad förlust på 19 miljoner dollar.\n\nKontanterna.",
         "method": "translation",
@@ -7406,7 +8129,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Denna nivå noterades på 1 006 dollar i juli 2022 och återigen på 1 385 dollar i april 2025.\n\nIdag testas den för tredje gången till ett pris av 1 665 dollar.\n\nOm du tror på Ethereum på lång sikt, så tror jag inte att det finns en bättre tidpunkt för att köpa än just nu, när vi handlar till dessa priser.\n\nMen om den här linjen...",
         "method": "translation",
@@ -7978,7 +8701,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Den 25 november handlades den amerikanska statsobligationen med en löptid på 13 veckor (irx), en referens för dollarfordringar med en löptid på tre månader, till en diskontränta på 4,16 %. Stretch ($STRC) hade en effektiv avkastning på 12,24 %. Vårt mål är att Stretch ska bli referensen för digitala krediter baserade på Bitcoin, med en löptid på tre månader.",
         "method": "translation",
@@ -8728,7 +9451,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin: Jag har just förlorat 10 miljoner dollar, men här är min nya handelsstrategi.\n\n(klicka)",
         "method": "translation",
@@ -8898,7 +9621,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin visar tecken på en \"W\"-formation och en potentiell \"dubbel botten\":",
         "method": "translation",
@@ -12605,7 +13328,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Stretch ($STRC) presterade bäst bland de tillgångar som jämfördes utifrån riskjusterad avkastning under det senaste året. Dess Sharpe-kvot var +0,57, vilket var bättre än S&P 500 ETF:s kvot på +0,47 och Bitcoins kvot på −0,77.",
         "method": "translation",
@@ -13836,7 +14559,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin är digital kapital. Personalen inom CFTC (Commodity Futures Trading Commission) erkänner nu att amerikanska börser och clearingcentraler för derivatinstrument kan räkna in Bitcoin i sina operativa reserver, under förutsättning att vissa avdrag görs. Nästa steg i acceptansen är att börja använda Bitcoin.",
         "method": "translation",
@@ -15169,7 +15892,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "BTC: Jag tror att dagens uppgång var en tillfällig återhämtning, och att vi kommer att återse prisnivåer runt 50 000 dollar.",
         "method": "translation",
@@ -15523,7 +16246,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Var 55 100 dollar den lägsta nivån för Bitcoin? Med @benjamincowen:",
         "method": "translation",
@@ -16108,7 +16831,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin: Är det här rätt val, eller kommer jag att bli likviderad?",
         "method": "translation",
@@ -16482,7 +17205,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Digital Equity bygger på Digital Capital. Under Bitcoin Standard-eran genererade $MSTR en årlig avkastning på 34%, vilket överträffade Bitcoin och de traditionella tillgångsreferenserna som visas.",
         "method": "translation",
@@ -16547,7 +17270,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Under \"Bitcoin Standard\"-eran överträffade Digital Capital de jämförelseindex som visades för aktier, metaller, fastigheter och obligationskapital.",
         "method": "translation",
@@ -16614,7 +17337,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Uppdatering om Bitcoin och ETH-handel, värde 12,5 miljoner dollar:",
         "method": "translation",
@@ -17037,7 +17760,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Inför helgen var inte mitt humör särskilt bra, och att se din portfölj (som för mig består till 90% av Bitcoin) minska med 25% nominellt är svårt att hantera.\n\n@saylors föredrag idag på @ITCConf påminde mig om exakt varför jag först investerade i Bitcoin, vilket ni kan...",
         "method": "translation",
@@ -17102,7 +17825,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "@saylor: \"Köp inte BTC om du inte planerar att behålla den i 4-10 år.\"",
         "method": "translation",
@@ -17132,7 +17855,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": ".@saylor: \"Vi kommer att skapa pengar \"ur tomma intet\" under börsuppgången med hjälp av $STRC och köpa Bitcoin.\"\n\n\"Vi är för närvarande den 56:e största centralbanken i världen.\"\n\nFolk klagar på att regeringar skapar pengar \"ur tomma intet\", och han nämnde att de kommer att göra samma sak, men använda sig av...",
         "method": "translation",
@@ -17534,7 +18257,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Ny Bitcoin-handel värd 11,1 miljoner dollar:\n\n460 000 dollar i vinst. (Riskabelt)",
         "method": "translation",
@@ -17989,7 +18712,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "Bitcoin är för närvarande ned 56 % från sin toppnivå.\n\nUnder den senaste cykeln korrigerade vi med 76% innan botten nåddes.\n\nDen föregående cykeln var en korrigering på 84%.\n\nI varje enskild av de där olyckorna var det \"slut\".\n\nEn nedgång till 35 000 dollar skulle innebära en nedgång på 71 %.\n\nHelt i linje med vad BTC normalt gör.\n\nGe inte upp.",
         "method": "translation",
@@ -18019,7 +18742,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "archivedAt": "2026-12-04T07:46:27.676735Z",
+      "archivedAt": "2026-12-04T16:33:58.714136Z",
       "swedish": {
         "text": "För de som har en giltighetstid på 4 år:\n\nnedgångsmarknad under 2014/2015 varade i 14 månader, istället för de 12 som var förväntat.\n\nBitcoin nådde sin lägsta punkt under första kvartalet av året efter valåret, istället för under fjärde kvartalet under själva valåret.\n\nHistorien har upprepat sig nästan perfekt.\n\nDetta mönster pekar på en återhämtning.",
         "method": "translation",
@@ -91720,7 +92443,7 @@
   "language": {
     "original": 0,
     "reviewed": 290,
-    "automatic": 2353,
-    "pending": 10
+    "automatic": 2375,
+    "pending": 14
   }
 }
