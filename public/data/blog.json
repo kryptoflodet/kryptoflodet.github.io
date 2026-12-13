@@ -1724,7 +1724,7 @@
             "En del av köpet finansierades med 22,8 miljoner dollar från nyemitterade MSTR-aktier och resten med bolagets dollarkassa. Samma rapport visar att Strategy också använde 227,1 miljoner dollar till återköp av preferensaktien STRC. Det är relevant eftersom bolagets bitcoinstrategi behöver bedömas tillsammans med aktieemissioner, utdelningar, återköp och kassareserver – inte bara antalet bitcoin."
           ],
           "sourceIds": [
-        "strategy-8k"
+            "strategy-8k"
           ]
         },
         {
@@ -1809,6 +1809,148 @@
           "id": "adx-gbtc",
           "name": "Abu Dhabi Securities Exchange – beslut om listning av GBTC",
           "url": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/6218687"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13",
+      "title": "Kryptoveckan: SEC öppnar för kryptoförvaring och Ethereum skyndar på kvantsäkerheten",
+      "dek": "Bitcoin och ether återhämtade en del av den senaste tidens nedgång, men handeln förblev ryckig. Veckans stora besked kom från amerikanska SEC, Ethereum Foundation och en europeisk bankgrupp som börjat rulla ut en reglerad eurotoken.",
+      "publishedAt": "2026-12-13T20:06:41+01:00",
+      "period": "7–13 december 2026",
+      "readingMinutes": 5,
+      "takeaways": [
+        "Bitcoin steg cirka 3,4 procent under veckan, trots stora rörelser mellan ungefär 45 600 och 51 100 dollar.",
+        "SEC föreslog särskilda regler som skulle låta amerikanska mäklarfirmor förvara kryptotillgångar som inte är värdepapper.",
+        "Ethereum Foundation gjorde postkvant- och AI-säkerhet till sin högsta prioritet, medan bankägda Qivalis började ge ut sin eurotoken till utvalda partner."
+      ],
+      "sections": [
+        {
+          "heading": "Veckan i korthet",
+          "paragraphs": [
+            "Kryptomarknaden fick en försiktig återhämtning efter föregående veckas kraftiga fall. Samtidigt handlade flera av de viktigaste nyheterna om infrastruktur: hur reglerade företag ska kunna förvara krypto, hur blockkedjor ska möta framtida kryptografiska hot och hur banker kan föra ut euro på publika nätverk. Det här är långsiktiga förändringar snarare än besked som ensamma förklarar veckans priser."
+          ],
+          "sourceIds": [
+            "coinbase-btc",
+            "coinbase-eth",
+            "sec-custody",
+            "ethereum-pqai",
+            "qivalis-eurqi"
+          ]
+        },
+        {
+          "heading": "Bitcoin återhämtade sig, men svängningarna var stora",
+          "paragraphs": [
+            "På Coinbase öppnade bitcoin veckan kring 46 391 dollar och handlades omkring 47 956 dollar på söndagskvällen. Det motsvarar en uppgång på cirka 3,4 procent. Veckans lägsta notering var ungefär 45 617 dollar och den högsta cirka 51 134 dollar, vilket visar att återhämtningen inte var jämn. Ether steg samtidigt från omkring 1 431 till 1 476 dollar, cirka 3,2 procent, och rörde sig mellan ungefär 1 401 och 1 541 dollar.",
+            "Prisuppgifterna är handelsdata från en enskild börs och kan skilja sig något från andra marknadsplatser. De visar ändå att både bitcoin och ether avslutade perioden högre än de började, utan att ha tagit tillbaka hela föregående veckas nedgång. Det är därför mer rättvisande att beskriva veckan som en volatil återhämtning än som ett tydligt trendskifte."
+          ],
+          "sourceIds": [
+            "coinbase-btc",
+            "coinbase-eth"
+          ]
+        },
+        {
+          "heading": "SEC föreslog en väg för mäklarfirmor att förvara krypto",
+          "paragraphs": [
+            "USA:s finansinspektion SEC lade den 8 december fram ett regelpaket för mäklarfirmor som arbetar med tokeniserade värdepapper och kryptotillgångar som inte klassas som värdepapper. Förslaget omfattar bland annat kapitalkrav, kundskydd, bokföring och rapportering. En ny regel skulle ange hur kunders krypto och tillhörande pengar ska hållas och kontrolleras när en registrerad mäklarfirma erbjuder förvaring.",
+            "Förslaget skulle även göra det möjligt för samma registrerade företag att hantera traditionella värdepapper, tokeniserade värdepapper och annan krypto. Det kan sänka ett praktiskt hinder för etablerade finansbolag som vill erbjuda kryptotjänster inom sin befintliga verksamhet. Men reglerna är ännu inte beslutade: de ska först genom en offentlig remissperiod, och kryptotillgångar som inte är värdepapper skulle fortfarande sakna det amerikanska investerarskydd som gäller för vanliga värdepapper enligt SIPA."
+          ],
+          "sourceIds": [
+            "sec-custody",
+            "sec-fact-sheet"
+          ]
+        },
+        {
+          "heading": "Ethereum Foundation gör postkvantsäkerhet till högsta prioritet",
+          "paragraphs": [
+            "Ethereum Foundation meddelade den 8 december att arbetet med postkvant- och post-AI-säkerhet, förkortat PQAI, nu är organisationens högsta prioritet. Postkvantkryptografi är kryptografiska metoder som ska stå emot framtida kraftfulla kvantdatorer. Stiftelsen vill sikta på att föra upp uppgraderingen Hegotá på Ethereums huvudnät under första kvartalet 2027 för att stärka exekveringslagret, där användarnas transaktioner behandlas.",
+            "För konsensuslagret, som gör att validerare kan enas om blockkedjans tillstånd, utreds fortfarande olika vägar. Testnät med nya signaturmetoder är redan igång, men ett mål i en utvecklingsplan är inte samma sak som en färdig eller riskfri uppgradering. Beskedet är viktigt eftersom byten av grundläggande kryptografi kräver samordning mellan klienter, plånböcker och applikationer. Det beskriver inte en bekräftad attack mot Ethereum, utan en skärpt prioritering inför hot som stiftelsen bedömer behöver mötas snabbare."
+          ],
+          "sourceIds": [
+            "ethereum-pqai"
+          ]
+        },
+        {
+          "heading": "37 europeiska banker börjar testa eurotoken på Ethereum",
+          "paragraphs": [
+            "Qivalis, som ägs gemensamt av 37 banker i 15 europeiska länder, började den 8 december ge ut eurotokenen EURqi till utvalda partner på Ethereum. Bolaget är godkänt som institut för elektroniska pengar av nederländska centralbanken och har publicerat ett faktablad enligt EU:s kryptoregler MiCA. I den första fasen är aktiviteten begränsad till utgivning och inlösen tillsammans med anslutna partner; bredare tillgång och börsnoteringar planeras först till början av 2027.",
+            "En eurotoken är en så kallad stablecoin vars värde ska följa euron. Enligt Qivalis bygger EURqi på full reserv och innehavare har rätt att lösa in tokenen till nominellt värde, med de villkor och identitetskontroller som anges i dokumentationen. Nyheten är relevant eftersom banker här inte bara provar intern blockkedjeteknik utan börjar använda en publik kedja. Samtidigt är detta en kontrollerad lansering från emittenten själv, inte belägg för att tokenen redan har bred användning eller stor handelsvolym."
+          ],
+          "sourceIds": [
+            "qivalis-eurqi",
+            "qivalis-white-paper"
+          ]
+        },
+        {
+          "heading": "Två bolag valde motsatta vägar för sina bitcoininnehav",
+          "paragraphs": [
+            "Strategy uppgav den 7 december att bolaget köpt ytterligare 500 bitcoin för 24,1 miljoner dollar, i genomsnitt 48 270 dollar per bitcoin. Efter köpet hade Strategy 853 000 bitcoin med ett sammanlagt anskaffningsvärde på 64,32 miljarder dollar. Samma dag meddelade gruv- och datacenterbolaget Ionic Digital att det sålt hela det innehav som byggts upp till den dagen: 2 991 bitcoin för 175 miljoner dollar netto sedan slutet av september.",
+            "Ionic sade att pengarna ska användas till datacenterutbyggnad och att bolaget på sikt inte räknar med att bryta eller hålla betydande mängder bitcoin när de berörda anläggningarna har byggts om. De två beskeden visar hur olika företag kan agera i samma marknad: Strategy fortsätter sin uttalade reservstrategi, medan Ionic frigör kapital för en annan verksamhet. Det går inte att dra slutsatsen att institutioner som grupp köper eller säljer utifrån två enskilda bolag."
+          ],
+          "sourceIds": [
+            "strategy-8k",
+            "ionic-8k"
+          ]
+        },
+        {
+          "heading": "Det här är värt att följa",
+          "paragraphs": [
+            "Nästa steg för SEC-förslaget är remissbehandlingen, där detaljer om kapitalkrav och kundskydd kan ändras innan ett slutligt beslut. För Ethereum blir det viktigt att se om utvecklarna kan presentera en konkret plan även för konsensuslagret och om Hegotá-tidsmålet håller efter testerna.",
+            "På marknaden är det värt att följa om bitcoin kan behålla återhämtningen efter en vecka med ovanligt stort spann mellan högsta och lägsta pris. För EURqi är den avgörande frågan inte bara att tokenen har getts ut, utan om partnerintegreringarna leder till faktisk användning när Qivalis öppnar bredare under 2027."
+          ],
+          "sourceIds": [
+            "sec-custody",
+            "ethereum-pqai",
+            "coinbase-btc",
+            "qivalis-eurqi"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "coinbase-btc",
+          "name": "Coinbase Exchange – dagliga BTC-USD-priser 7–13 december 2026",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-12-07T00%3A00%3A00Z&end=2026-12-14T00%3A00%3A00Z"
+        },
+        {
+          "id": "coinbase-eth",
+          "name": "Coinbase Exchange – dagliga ETH-USD-priser 7–13 december 2026",
+          "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=86400&start=2026-12-07T00%3A00%3A00Z&end=2026-12-14T00%3A00%3A00Z"
+        },
+        {
+          "id": "sec-custody",
+          "name": "SEC – förslag om mäklarfirmors ansvar för kryptotillgångar, 8 december 2026",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+        },
+        {
+          "id": "sec-fact-sheet",
+          "name": "SEC – regelärende S7-2026-41",
+          "url": "https://www.sec.gov/rules-regulations/2026/12/s7-2026-41"
+        },
+        {
+          "id": "ethereum-pqai",
+          "name": "Ethereum Foundation – PQAI #2: Cryptographic War Mode, 8 december 2026",
+          "url": "https://blog.ethereum.org/2026/12/08/pqai-2"
+        },
+        {
+          "id": "qivalis-eurqi",
+          "name": "Qivalis – stegvis lansering av EURqi, 8 december 2026",
+          "url": "https://qivalis.eu/press/news/qivalis-begins-phased-rollout-of-its-euro-denominated-e-money-token"
+        },
+        {
+          "id": "qivalis-white-paper",
+          "name": "Qivalis – EURqi-dokumentation enligt MiCA, 8 december 2026",
+          "url": "https://qivalis.eu/trust-center/white-paper"
+        },
+        {
+          "id": "strategy-8k",
+          "name": "SEC – Strategys Form 8-K om 500 bitcoin, 7 december 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+        },
+        {
+          "id": "ionic-8k",
+          "name": "SEC – Ionic Digitals pressmeddelande i Form 8-K, 7 december 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/2007691/000200769126000030/a1272026pressrelease.htm"
         }
       ]
     }
