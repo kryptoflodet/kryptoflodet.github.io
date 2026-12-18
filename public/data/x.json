@@ -1,6 +1,143 @@
 {
-  "generatedAt": "2026-12-17T22:23:01.477843Z",
+  "generatedAt": "2026-12-18T01:36:50.713112Z",
   "posts": [
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2133730743809650759",
+      "handle": "WatcherGuru",
+      "author": "Watcher Guru",
+      "sourceId": "watcher-x",
+      "url": "https://x.com/WatcherGuru/status/2133730743809650759",
+      "publishedAt": "2026-12-18T01:07:06Z",
+      "text": "JUST IN: Binance founder CZ says \"don't fall for narratives, they want your crypto.\"",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Binance grundare CZ säger: \"Låt er inte luras av berättelser, de vill ha er kryptovaluta.\"",
+        "method": "translation",
+        "sourceHash": "0f1b3f3c4a70efc990991cd48fc17f407e294547cf09adc9e8e2efc137ac407c",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZyDlwKWMAA8rLA.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2133725213535973811",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2133725213535973811",
+      "publishedAt": "2026-12-18T00:45:08Z",
+      "text": "2011 WHALE MOVES 500 BITCOIN WORTH $22.6M\n\n• Originally valued at just $4,100\n\n• Sent to a fresh single-key wallet https://t.co/90uPUPjhgM",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "2011: En stor investerare flyttade 500 Bitcoin, vilket motsvarade ett värde av 22,6 miljoner dollar.\n\n• Ursprungligen värderad till endast 4 100 dollar.\n\n• Skickas till en ny, separat digital plånbok med en unik nyckel.",
+        "method": "translation",
+        "sourceHash": "983ecd8800086d9a8d5c62b034f2bbf9af08c86940ea876e79ea03140af0fee0",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZxoMfwW0AABBzW.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZxoO9fWEAAoEUL.png",
+          "alt": ""
+        }
+      ],
+      "id": "2133694970368295296",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2133694970368295296",
+      "publishedAt": "2026-12-17T22:44:57Z",
+      "text": "NEW BITCOIN WAYSTONE UPGRADE DROPS TRIPWIRE FOR EASIER ADOPTION\n\n• Backups no longer mandatory https://t.co/TnvnK5kCmC",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Den nya uppdateringen för Bitcoin-protokollet, \"Waystone,\" introducerar en funktion som underlättar användningen och ökar sannolikheten för att fler ska börja använda Bitcoin.\n\n• Säkerhetskopior är inte längre obligatoriska.",
+        "method": "translation",
+        "sourceHash": "ad441c850bef507d0354d9b9c3a594a4b78cdc3456b514c8db9ae2687665a3b9",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZxlF_0XgAAcr_h.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZxlF_zWwAE6QRt.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2133691482439819432",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2133691482439819432",
+      "publishedAt": "2026-12-17T22:31:06Z",
+      "text": "💥BREAKING: Bitcoin developers unveil “Waystone,” a revised proposal to strengthen $BTC security against future quantum attacks.\n\nTime to put an end to the quantum FUD! 🚀 https://t.co/CVkCed5GDy",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Bitcoin-utvecklare presenterar \"Waystone\", ett reviderat förslag för att stärka BTC:s säkerhet mot framtida attacker med hjälp av kvantdatorer.\n\nDet är dags att lägga stopp för alla de missvisande påståendena om kvantmekanik!",
+        "method": "translation",
+        "sourceHash": "88162a2d06b084940ffddca373a91f1a8dd80d0d96526f1af4e4713c7dd7aa57",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
     {
       "sourceTruncated": false,
       "media": [
@@ -2522,40 +2659,6 @@
       "sourceTruncated": false,
       "media": [
         {
-          "url": "https://pbs.twimg.com/media/HZpPchMXsAA9eyp.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2133219346734542954",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2133219346734542954",
-      "publishedAt": "2026-12-16T15:15:00Z",
-      "text": "BITCOIN HAS NEVER SEEN ACCUMULATION THIS AGGRESSIVE IN ITS ENTIRE HISTORY 🚨 🤯 https://t.co/ZqNfQSTQKR",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Bitcoin har aldrig tidigare sett en så aggressiv köpaktivitet under hela sin historia.",
-        "method": "translation",
-        "sourceHash": "44a94e99f9e305df361e839d3c6754092b2ef320a3b3e5d631a7da4ba44bce43",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
           "url": "https://pbs.twimg.com/media/HZqxR86XEAAvc8S.png",
           "alt": ""
         },
@@ -3062,7 +3165,7 @@
         "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
         "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings"
       },
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Dots, oroa er inte.",
         "method": "translation",
@@ -3092,7 +3195,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Mina Bitcoin-kanaler. A$$ har fått färre visningar än min populära kanal om hälsa!\n(Bevis på den maximala smärtan inom kryptovaluta).",
         "method": "translation",
@@ -3125,7 +3228,7 @@
         "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
         "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings"
       },
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Bitcoins elliptiska kurvkryptografi är säker. Att säkerheten fortsätter att vara hög är en rimlig förväntning: ett brott skulle kräva en extraordinär förbättring av kapaciteten. Arvet från \"kvanträdslan\" kommer att vara nya kryptografiska alternativ, bättre säkerhetspraxis och ett starkare Bitcoin-nätverk.",
         "method": "translation",
@@ -3213,7 +3316,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Vi spenderar hela våra liv på att försöka tjäna pengar.\n\nMen väldigt få stannar upp för att ifrågasätta det som vi lägger mest av vår tid på.\nDe som granskar saken noggrant inser snart att vårt ekonomiska system är en genomtänkt bluff.\n\nJag insåg det när jag var 14 år och började arbeta med Bitcoin, inte med amerikanska dollar.\n\nSe hela.",
         "method": "translation",
@@ -3373,7 +3476,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Bitcoin är säkert. Oroa dig för allt annat.",
         "method": "translation",
@@ -3403,7 +3506,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "För två dagar sedan, på min kanal, sade @benjamincowen att Bitcoins uppgång skulle nå sin topp och sedan vända ner:\n\n\"Jag tror att det troligen kommer att bildas en lägre topp någon gång under den kommande veckan.\"\n\nDet är vad som hände. Bitcoin sjönk igår och gick under 47 000 dollar.\n\nHur lågt kan det bli härifrån? Ben.",
         "method": "translation",
@@ -3460,7 +3563,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "CPI-utskriften kommer att publiceras om 40 minuter.\n\nPrognosen är -0,1 % månad-för-månad och 3,7 % år-för-år, och resultatet för september var 3,7 %.\n\nOm situationen blir ännu mer spänd, med ytterligare räntehöjningar från Federal Reserve och en hårdare ton från Warshs tal, är det troligt att Bitcoin skulle sjunka i värde.\n\nOm marknaden blir lugnare, förväntar jag mig att Bitcoin kommer att stiga i värde.",
         "method": "translation",
@@ -3490,7 +3593,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Var försiktiga där ute, Bitcoin-användare.",
         "method": "translation",
@@ -3638,7 +3741,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Artificiell intelligens kommer att ta ditt jobb långt innan den påverkar din Bitcoin.",
         "method": "translation",
@@ -3697,39 +3800,11 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Bitcoins mest precisa analytiker, Benjamin Cowen, sade att: \"processen för att nå botten har börjat\", och att det är dags att börja investera regelbundet (dca) eftersom riskfaktorerna som påverkar transaktionerna på blockkedjan har återställts.",
         "method": "translation",
         "sourceHash": "da8d30c54f93305aabe494279eff3b0bd2618b56fc97cc254db239a4bc5a9234",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [],
-      "id": "2130386233222406387",
-      "handle": "WatcherGuru",
-      "author": "Watcher Guru",
-      "sourceId": "watcher-x",
-      "url": "https://x.com/WatcherGuru/status/2130386233222406387",
-      "publishedAt": "2026-12-08T19:37:13Z",
-      "text": "JUST IN: 🇬🇧 Bank of England and FCA approve USDC and EURC to begin testing settlement of tokenized securities.",
-      "coins": [],
-      "categories": [
-        "Reglering"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "originalCheckedAt": "2026-12-10T08:00:07.004036Z",
-      "swedish": {
-        "text": "Englands centralbank och FCA (Financial Conduct Authority) har godkänt USDC och EURC för att påbörja tester av avveckling av digitala värdepapper.",
-        "method": "translation",
-        "sourceHash": "722c4bf86e67434b6d18c740aeded232c235fb78cce72c11068abdfe09287cca",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -3785,7 +3860,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Jag har tänkt och forskat länge om den potentiella risken för Bitcoin som kvantdatorer utgör. Nu när alla skriker om det, vill jag också höja rösten och informera allmänheten:\n\nBitcoin måste bli resistent mot kvantdatorer utan att kompromissa med de grundläggande principerna som gör Bitcoin till Bitcoin. Anledningen till att jag...",
         "method": "translation",
@@ -3815,7 +3890,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Bitcoin: Äntligen visar den grönt!",
         "method": "translation",
@@ -3905,7 +3980,7 @@
       "verified": false,
       "discoveredVia": "x-embed",
       "contextSource": null,
-      "originalCheckedAt": "2026-12-17T22:23:01.477843Z",
+      "originalCheckedAt": "2026-12-18T01:36:50.713112Z",
       "swedish": {
         "text": "Jag var här år 2017 och kämpade för Bitcoins arv.\n\n& Jag måste erkänna att det är ganska ironiskt just nu.",
         "method": "translation",
@@ -3984,10 +4059,10 @@
       "name": "Watcher.Guru – X",
       "handle": "WatcherGuru",
       "url": "https://x.com/WatcherGuru",
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "lastSuccessAt": "2026-12-18T01:36:50.713112Z",
       "lastIndividualSuccessAt": "2026-12-10T08:00:07.004036Z",
       "attempts": [
         {
@@ -3996,46 +4071,58 @@
           "eligiblePosts": 3
         }
       ],
-      "newestAvailableAt": "2026-12-17T22:02:54+00:00",
-      "lastProfileSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "newestAvailableAt": "2026-12-18T01:07:06+00:00",
+      "lastProfileSuccessAt": "2026-12-18T01:36:50.713112Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-12-17T17:11:44Z"
+      "newestPostAt": "2026-12-18T01:07:06Z"
     },
     {
       "id": "rover-x",
       "name": "Crypto Rover – X",
       "handle": "cryptorover",
       "url": "https://x.com/cryptorover",
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "lastSuccessAt": "2026-12-18T01:36:50.713112Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
           "eligiblePosts": 17
+        },
+        {
+          "method": "x-public-profile-reference",
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
+        },
+        {
+          "method": "public-profile-reference",
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
         }
       ],
-      "newestAvailableAt": "2026-12-17T21:45:00+00:00",
-      "lastProfileSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "newestAvailableAt": "2026-12-17T22:31:06+00:00",
+      "lastProfileSuccessAt": "2026-12-18T01:36:50.713112Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-12-17T21:45:00Z"
+      "newestPostAt": "2026-12-17T22:31:06Z"
     },
     {
       "id": "moon-x",
       "name": "The Moon Show – X",
       "handle": "TheMoonShow",
       "url": "https://x.com/TheMoonShow",
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "lastSuccessAt": "2026-12-18T01:36:50.713112Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
@@ -4057,7 +4144,7 @@
         }
       ],
       "newestAvailableAt": "2026-12-17T20:00:00+00:00",
-      "lastProfileSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "lastProfileSuccessAt": "2026-12-18T01:36:50.713112Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
@@ -4068,11 +4155,11 @@
       "name": "Michael Saylor – X",
       "handle": "saylor",
       "url": "https://x.com/saylor",
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-17T22:23:01.477843Z",
-      "lastIndividualSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "lastSuccessAt": "2026-12-18T01:36:50.713112Z",
+      "lastIndividualSuccessAt": "2026-12-18T01:36:50.713112Z",
       "attempts": [
         {
           "method": "user-id",
@@ -4081,10 +4168,8 @@
         },
         {
           "method": "screen-name",
-          "result": "error",
-          "error": "HTTPError",
-          "httpStatus": 429,
-          "retryAfterAt": "2026-12-17T22:53:01.477843Z"
+          "result": "empty",
+          "eligiblePosts": 0
         },
         {
           "method": "x-public-profile-reference",
@@ -4130,9 +4215,7 @@
         }
       ],
       "newestAvailableAt": "2026-04-04T14:37:46+00:00",
-      "lastProfileSuccessAt": "2026-12-17T22:23:01.477843Z",
-      "errorType": "HTTPError",
-      "httpStatus": 429,
+      "lastProfileSuccessAt": "2026-12-18T01:36:50.713112Z",
       "profileConnection": "limited",
       "message": "Enskilda aktuella originalposter har verifierats hos X. Profilflödet är begränsat; alla nya inlägg kan inte garanteras.",
       "method": "individual-post",
@@ -4144,10 +4227,10 @@
       "name": "Bitcoin Archive – X",
       "handle": "BitcoinArchive",
       "url": "https://x.com/BitcoinArchive",
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "lastSuccessAt": "2026-12-18T01:36:50.713112Z",
       "lastIndividualSuccessAt": "2026-10-26T16:03:04.261845Z",
       "attempts": [
         {
@@ -4186,23 +4269,23 @@
           "result": "rejected"
         }
       ],
-      "newestAvailableAt": "2026-12-17T21:30:16+00:00",
-      "lastProfileSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "newestAvailableAt": "2026-12-18T00:45:08+00:00",
+      "lastProfileSuccessAt": "2026-12-18T01:36:50.713112Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-12-17T21:30:16Z"
+      "newestPostAt": "2026-12-18T00:45:08Z"
     },
     {
       "id": "mmcrypto-x",
       "name": "MMCrypto – X",
       "handle": "MMCrypto",
       "url": "https://x.com/MMCrypto",
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-17T22:23:01.477843Z",
-      "lastIndividualSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "lastSuccessAt": "2026-12-18T01:36:50.713112Z",
+      "lastIndividualSuccessAt": "2026-12-18T01:36:50.713112Z",
       "attempts": [
         {
           "method": "user-id",
@@ -4211,10 +4294,8 @@
         },
         {
           "method": "screen-name",
-          "result": "error",
-          "error": "HTTPError",
-          "httpStatus": 429,
-          "retryAfterAt": "2026-12-17T22:53:01.477843Z"
+          "result": "empty",
+          "eligiblePosts": 0
         },
         {
           "method": "x-public-profile-reference",
@@ -4260,9 +4341,7 @@
         }
       ],
       "newestAvailableAt": "2025-08-24T03:57:06+00:00",
-      "lastProfileSuccessAt": "2026-12-17T22:23:01.477843Z",
-      "errorType": "HTTPError",
-      "httpStatus": 429,
+      "lastProfileSuccessAt": "2026-12-18T01:36:50.713112Z",
       "profileConnection": "limited",
       "message": "Enskilda aktuella originalposter har verifierats hos X. Profilflödet är begränsat; alla nya inlägg kan inte garanteras.",
       "method": "individual-post",
@@ -4274,11 +4353,11 @@
       "name": "Crypto Kid – X",
       "handle": "CryptoKid",
       "url": "https://x.com/CryptoKid",
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-17T22:23:01.477843Z",
-      "lastIndividualSuccessAt": "2026-12-17T22:23:01.477843Z",
+      "lastSuccessAt": "2026-12-18T01:36:50.713112Z",
+      "lastIndividualSuccessAt": "2026-12-18T01:36:50.713112Z",
       "attempts": [
         {
           "method": "user-id",
@@ -4287,10 +4366,8 @@
         },
         {
           "method": "screen-name",
-          "result": "error",
-          "error": "HTTPError",
-          "httpStatus": 429,
-          "retryAfterAt": "2026-12-17T22:53:01.477843Z"
+          "result": "empty",
+          "eligiblePosts": 0
         },
         {
           "method": "x-public-profile-reference",
@@ -4336,9 +4413,7 @@
         }
       ],
       "newestAvailableAt": "2025-11-04T21:36:38+00:00",
-      "lastProfileSuccessAt": "2026-12-17T22:23:01.477843Z",
-      "errorType": "HTTPError",
-      "httpStatus": 429,
+      "lastProfileSuccessAt": "2026-12-18T01:36:50.713112Z",
       "profileConnection": "limited",
       "message": "Enskilda aktuella originalposter har verifierats hos X. Profilflödet är begränsat; alla nya inlägg kan inte garanteras.",
       "method": "individual-post",
@@ -4363,19 +4438,19 @@
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/saylor": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/MMCrypto": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/CryptoKid": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
@@ -4387,7 +4462,7 @@
       "error": "HTTPError"
     },
     "x-public-profile:cryptokid": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": [
         [
           "CryptoKid",
@@ -4415,7 +4490,7 @@
       "error": "HTTPError"
     },
     "x-public-profile:mmcrypto": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": [
         [
           "MMCrypto",
@@ -4451,7 +4526,7 @@
       "error": "HTTPError"
     },
     "x-public-profile:saylor": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": [
         [
           "saylor",
@@ -4507,7 +4582,7 @@
       "error": "HTTPError"
     },
     "x-public-profile:themoonshow": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": [
         [
           "TheMoonShow",
@@ -4535,13 +4610,13 @@
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/TheMoonShow": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "x-public-profile:cryptorover": {
-      "checkedAt": "2026-12-17T00:20:05.605011Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": [
         [
           "cryptorover",
@@ -4597,7 +4672,7 @@
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/cryptorover": {
-      "checkedAt": "2026-12-17T00:20:05.605011Z",
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
@@ -5288,21 +5363,46 @@
     "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
       "checkedAt": "2026-12-17T22:23:01.477843Z",
       "links": []
+    },
+    "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/": {
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
+      "links": [
+        [
+          "LowBeta",
+          "2133568059579281481"
+        ]
+      ]
+    },
+    "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/": {
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
+      "links": []
+    },
+    "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": {
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
+      "links": []
+    },
+    "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/": {
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
+      "links": []
+    },
+    "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin": {
+      "checkedAt": "2026-12-18T01:36:50.713112Z",
+      "links": []
     }
   },
   "language": {
     "version": "x-sv-rules-v1",
-    "checkedAt": "2026-12-17T22:24:37.126001+00:00",
+    "checkedAt": "2026-12-18T01:38:19.782281+00:00",
     "original": 0,
     "reviewed": 0,
     "automatic": 78,
-    "pending": 17,
+    "pending": 15,
     "machine": {
       "engine": "translategemma-12b-sv-v1",
       "cached": 0,
-      "local": 9,
+      "local": 4,
       "freeFallback": 0,
-      "pending": 17
+      "pending": 15
     }
   }
 }
