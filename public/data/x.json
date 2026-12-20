@@ -1,6 +1,145 @@
 {
-  "generatedAt": "2026-12-20T19:03:30.710453Z",
+  "generatedAt": "2026-12-20T21:39:38.222276Z",
   "posts": [
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HZ_tcr-WYAA4J3C.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2134741376168526144",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2134741376168526144",
+      "publishedAt": "2026-12-20T20:03:00Z",
+      "text": "HUGE BITCOIN BREAKOUT INCOMING! https://t.co/Y5J6BQWp98",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Enorm Bitcoin-uppgång är på väg!",
+        "method": "translation",
+        "sourceHash": "c804081dca531739f83a507f098f46f546f8e9b46744c983ce1f4f7ef6a9053e",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaAV0ZtWoAAgc4I.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaAV0ZmXkAEBFoI.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2134730221047763097",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2134730221047763097",
+      "publishedAt": "2026-12-20T19:18:40Z",
+      "text": "💥BREAKING: Bitcoin pioneer Adam Back believes Satoshi Nakamoto will move his $BTC to protect it from quantum attacks.\n\nImagine Satoshi returning after 16 years! 👀 https://t.co/ww5QVMya6h",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Bitcoin-pionjären Adam Back tror att Satoshi Nakamoto kommer att flytta sina BTC för att skydda dem från kvantattacker.\n\nFöreställ dig att Satoshi återvänder efter 16 år!",
+        "method": "translation",
+        "sourceHash": "433cde14cc41ca22c1fbdc1fb9b1aec96ae9c84ccc64e349fc1916ed9c9a2ac9",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaAUpsAXcAAkx2i.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaAUpsNWUAATJsw.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2134728934449451023",
+      "handle": "WatcherGuru",
+      "author": "Watcher Guru",
+      "sourceId": "watcher-x",
+      "url": "https://x.com/WatcherGuru/status/2134728934449451023",
+      "publishedAt": "2026-12-20T19:13:33Z",
+      "text": "JUST IN: Early Bitcoin contributor Adam Back says he thinks Satoshi Nakamoto will move his $BTC following quantum threats.\n\n\"The idea that he's dead or burned his keys, because lots of old coins didn't move - pure speculation.\" https://t.co/aGerI7XV1N",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Den tidiga Bitcoin-bidragsgivaren Adam Back säger att han tror att Satoshi Nakamoto kommer att flytta sina BTC som en följd av hot från kvantdatorer.\n\n\"Idén om att han är död eller att han har tappat bort sina nycklar, eftersom många gamla mynt inte har omsatts – det är ren spekulation.\"",
+        "method": "translation",
+        "sourceHash": "1755c88035c0418e80de1ab9a7ef039dc389e8db34244fadb8c49b071609cc17",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2134726779931595104",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2134726779931595104",
+      "publishedAt": "2026-12-20T19:05:00Z",
+      "text": "Are you expecting Bitcoin to drop below $40K?",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Förväntar du dig att Bitcoin ska falla under 40 000 dollar?",
+        "method": "translation",
+        "sourceHash": "b84709d1490c4fbe517178de7a1d28186af5cb573cb0ed6fe1ac84655d7a2fc4",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
     {
       "sourceTruncated": false,
       "media": [
@@ -978,71 +1117,6 @@
         "text": "Finansinspektionen upphäver en regel som varit i kraft i 21 år, vilket gör det enklare att handla amerikanska aktier via blockkedjeteknik.\n\nDet här är enormt!",
         "method": "translation",
         "sourceHash": "4d1dc1af3ee88336b3061bfca895c58ab08aeca6c023d207a9ecad9711d5ca29",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HZ2uA22WAAAJrZn.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://pbs.twimg.com/media/HZ2uA2wW4AE54r0.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2134053133550829979",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2134053133550829979",
-      "publishedAt": "2026-12-18T22:28:10Z",
-      "text": "💥MASSIVE: Ethereum developers proposed protecting $ETH wallets against quantum attacks WITHOUT users having to move their funds.\n\nEthereum 3.0 is getting closer! 🚀 https://t.co/Yj1TDsIh08",
-      "coins": [
-        "ETH"
-      ],
-      "categories": [
-        "Ethereum"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "massiv: Ethereum-utvecklare har föreslagit att skydda ETH-plånböcker mot kvantattacker utan att användarna behöver flytta sina medel.\n\nEthereum 3,0 närmar sig!",
-        "method": "translation",
-        "sourceHash": "827afc59b17f88b6a35e11bb67a26ddcbd2b9a6b7d9aeaaa9d08ce1c24a8fd57",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [],
-      "id": "2134034720082038872",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2134034720082038872",
-      "publishedAt": "2026-12-18T21:15:00Z",
-      "text": "5 years of pain for NO gains. \n\nRIP crypto holders.",
-      "coins": [],
-      "categories": [
-        "Marknaden"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "5 års smärta utan någon som helst vinst.\n\nFölj med mig, kryptoinnehavare.",
-        "method": "translation",
-        "sourceHash": "f2064e90d53fef59310f5b11bdf3105af296beef24f6242b0ef2c177191b7feb",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -3647,33 +3721,6 @@
     {
       "sourceTruncated": false,
       "media": [],
-      "id": "2131471930662563888",
-      "handle": "WatcherGuru",
-      "author": "Watcher Guru",
-      "sourceId": "watcher-x",
-      "url": "https://x.com/WatcherGuru/status/2131471930662563888",
-      "publishedAt": "2026-12-11T19:31:23Z",
-      "text": "JUST IN: 🇺🇸 Fed Governor Christopher Waller says the goal of \"crypto bros\" building a trustless system outside of central institutions is \"long gone.\"",
-      "coins": [],
-      "categories": [
-        "Institutionellt"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Företrädaren för den amerikanska centralbanken, Christopher Waller, säger att målet för de så kallade \"kryptoentusiasterna\" som försöker bygga ett system utanför traditionella institutioner är \"för länge sedan förbi.\"",
-        "method": "translation",
-        "sourceHash": "6d3af334114b08e5ef0678188760bea56e435ea634ad3197332edbe0f9721699",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [],
       "id": "2131387588422291860",
       "handle": "saylor",
       "author": "Michael Saylor",
@@ -3978,58 +4025,58 @@
       "name": "Watcher.Guru – X",
       "handle": "WatcherGuru",
       "url": "https://x.com/WatcherGuru",
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "lastSuccessAt": "2026-12-20T21:39:38.222276Z",
       "lastIndividualSuccessAt": "2026-12-10T08:00:07.004036Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 3
+          "eligiblePosts": 2
         }
       ],
-      "newestAvailableAt": "2026-12-20T18:55:15+00:00",
-      "lastProfileSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "newestAvailableAt": "2026-12-20T20:42:47+00:00",
+      "lastProfileSuccessAt": "2026-12-20T21:39:38.222276Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-12-19T01:38:12Z"
+      "newestPostAt": "2026-12-20T19:13:33Z"
     },
     {
       "id": "rover-x",
       "name": "Crypto Rover – X",
       "handle": "cryptorover",
       "url": "https://x.com/cryptorover",
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "lastSuccessAt": "2026-12-20T21:39:38.222276Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 16
+          "eligiblePosts": 17
         }
       ],
-      "newestAvailableAt": "2026-12-20T18:33:00+00:00",
-      "lastProfileSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "newestAvailableAt": "2026-12-20T21:00:01+00:00",
+      "lastProfileSuccessAt": "2026-12-20T21:39:38.222276Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-12-20T18:33:00Z"
+      "newestPostAt": "2026-12-20T20:03:00Z"
     },
     {
       "id": "moon-x",
       "name": "The Moon Show – X",
       "handle": "TheMoonShow",
       "url": "https://x.com/TheMoonShow",
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "lastSuccessAt": "2026-12-20T21:39:38.222276Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
@@ -4039,8 +4086,9 @@
         },
         {
           "method": "x-public-profile-reference",
-          "result": "ok",
-          "candidateIds": 0
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
         },
         {
           "method": "public-profile-reference",
@@ -4050,7 +4098,7 @@
         }
       ],
       "newestAvailableAt": "2026-12-20T16:34:33+00:00",
-      "lastProfileSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "lastProfileSuccessAt": "2026-12-20T21:39:38.222276Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
@@ -4061,7 +4109,7 @@
       "name": "Michael Saylor – X",
       "handle": "saylor",
       "url": "https://x.com/saylor",
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
       "lastSuccessAt": "2026-12-18T18:30:44.795748Z",
@@ -4077,12 +4125,13 @@
           "result": "error",
           "error": "HTTPError",
           "httpStatus": 429,
-          "retryAfterAt": "2026-12-20T19:33:30.710453Z"
+          "retryAfterAt": "2026-12-20T22:09:38.222276Z"
         },
         {
           "method": "x-public-profile-reference",
-          "result": "ok",
-          "candidateIds": 0
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
         },
         {
           "method": "public-profile-reference",
@@ -4134,7 +4183,7 @@
         }
       ],
       "newestAvailableAt": "2026-04-04T14:37:46+00:00",
-      "lastProfileSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "lastProfileSuccessAt": "2026-12-20T21:39:38.222276Z",
       "errorType": "HTTPError",
       "httpStatus": 429,
       "profileConnection": "limited",
@@ -4148,10 +4197,10 @@
       "name": "Bitcoin Archive – X",
       "handle": "BitcoinArchive",
       "url": "https://x.com/BitcoinArchive",
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "lastSuccessAt": "2026-12-20T21:39:38.222276Z",
       "lastIndividualSuccessAt": "2026-10-26T16:03:04.261845Z",
       "attempts": [
         {
@@ -4161,8 +4210,9 @@
         },
         {
           "method": "x-public-profile-reference",
-          "result": "ok",
-          "candidateIds": 0
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
         },
         {
           "method": "public-profile-reference",
@@ -4214,7 +4264,7 @@
         }
       ],
       "newestAvailableAt": "2026-12-20T16:23:16+00:00",
-      "lastProfileSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "lastProfileSuccessAt": "2026-12-20T21:39:38.222276Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
@@ -4225,7 +4275,7 @@
       "name": "MMCrypto – X",
       "handle": "MMCrypto",
       "url": "https://x.com/MMCrypto",
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
       "lastSuccessAt": "2026-12-18T18:30:44.795748Z",
@@ -4241,12 +4291,13 @@
           "result": "error",
           "error": "HTTPError",
           "httpStatus": 429,
-          "retryAfterAt": "2026-12-20T19:33:30.710453Z"
+          "retryAfterAt": "2026-12-20T22:09:38.222276Z"
         },
         {
           "method": "x-public-profile-reference",
-          "result": "ok",
-          "candidateIds": 0
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
         },
         {
           "method": "public-profile-reference",
@@ -4298,7 +4349,7 @@
         }
       ],
       "newestAvailableAt": "2025-08-24T03:57:06+00:00",
-      "lastProfileSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "lastProfileSuccessAt": "2026-12-20T21:39:38.222276Z",
       "errorType": "HTTPError",
       "httpStatus": 429,
       "profileConnection": "limited",
@@ -4312,7 +4363,7 @@
       "name": "Crypto Kid – X",
       "handle": "CryptoKid",
       "url": "https://x.com/CryptoKid",
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
       "lastSuccessAt": "2026-12-18T18:30:44.795748Z",
@@ -4328,12 +4379,13 @@
           "result": "error",
           "error": "HTTPError",
           "httpStatus": 429,
-          "retryAfterAt": "2026-12-20T19:33:30.710453Z"
+          "retryAfterAt": "2026-12-20T22:09:38.222276Z"
         },
         {
           "method": "x-public-profile-reference",
-          "result": "ok",
-          "candidateIds": 0
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
         },
         {
           "method": "public-profile-reference",
@@ -4385,7 +4437,7 @@
         }
       ],
       "newestAvailableAt": "2025-11-04T21:36:38+00:00",
-      "lastProfileSuccessAt": "2026-12-20T19:03:30.710453Z",
+      "lastProfileSuccessAt": "2026-12-20T21:39:38.222276Z",
       "errorType": "HTTPError",
       "httpStatus": 429,
       "profileConnection": "limited",
@@ -4414,25 +4466,25 @@
       ]
     },
     "https://www6.twstalker.com/BitcoinArchive": {
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/saylor": {
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/MMCrypto": {
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/CryptoKid": {
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
@@ -4444,19 +4496,25 @@
       "error": "HTTPError"
     },
     "x-public-profile:cryptokid": {
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": [],
-      "method": "x-public-profile"
+      "method": "x-public-profile",
+      "httpStatus": 403,
+      "error": "HTTPError"
     },
     "x-public-profile:mmcrypto": {
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": [],
-      "method": "x-public-profile"
+      "method": "x-public-profile",
+      "httpStatus": 403,
+      "error": "HTTPError"
     },
     "x-public-profile:saylor": {
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": [],
-      "method": "x-public-profile"
+      "method": "x-public-profile",
+      "httpStatus": 403,
+      "error": "HTTPError"
     },
     "x-public-profile:watcherguru": {
       "checkedAt": "2026-12-20T18:13:13.097010Z",
@@ -4466,12 +4524,14 @@
       "error": "HTTPError"
     },
     "x-public-profile:themoonshow": {
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": [],
-      "method": "x-public-profile"
+      "method": "x-public-profile",
+      "httpStatus": 403,
+      "error": "HTTPError"
     },
     "https://www6.twstalker.com/TheMoonShow": {
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
@@ -4505,56 +4565,17 @@
       "error": "HTTPError"
     },
     "x-public-profile:bitcoinarchive": {
-      "checkedAt": "2026-12-20T19:03:30.710453Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": [],
-      "method": "x-public-profile"
+      "method": "x-public-profile",
+      "httpStatus": 403,
+      "error": "HTTPError"
     },
     "https://www6.twstalker.com/cryptorover": {
       "checkedAt": "2026-12-20T01:59:13.822085Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
-    },
-    "https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/": {
-      "checkedAt": "2026-12-06T19:17:49.629116Z",
-      "links": []
-    },
-    "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/": {
-      "checkedAt": "2026-12-06T19:17:49.629116Z",
-      "links": []
-    },
-    "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai": {
-      "checkedAt": "2026-12-06T19:17:49.629116Z",
-      "links": [
-        [
-          "theRealKiyosaki",
-          "2123656781482295529"
-        ],
-        [
-          "theRealKiyosaki",
-          "2129544255400186269"
-        ],
-        [
-          "theRealKiyosaki",
-          "2128035904753451111"
-        ],
-        [
-          "theRealKiyosaki",
-          "2129444979441598888"
-        ],
-        [
-          "theRealKiyosaki",
-          "2129390152586002925"
-        ],
-        [
-          "theRealKiyosaki",
-          "2124710863236206856"
-        ]
-      ]
-    },
-    "https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/": {
-      "checkedAt": "2026-12-06T19:17:49.629116Z",
-      "links": []
     },
     "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
       "checkedAt": "2026-12-07T01:08:24.485682Z",
@@ -5227,7 +5248,7 @@
       ]
     },
     "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum": {
-      "checkedAt": "2026-12-19T17:22:20.643263Z",
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
       "links": []
     },
     "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/": {
@@ -5323,21 +5344,34 @@
     "https://cryptoslate.com/kraken-plans-24-7-trading-for-private-stock-tokens-what-if-nobody-bids/": {
       "checkedAt": "2026-12-20T19:03:30.710453Z",
       "links": []
+    },
+    "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+      "checkedAt": "2026-12-20T21:39:38.222276Z",
+      "links": [
+        [
+          "Axel_bitblaze69",
+          "2132530095059611827"
+        ],
+        [
+          "KobeissiLetter",
+          "2133227144968884731"
+        ]
+      ]
     }
   },
   "language": {
     "version": "x-sv-rules-v1",
-    "checkedAt": "2026-12-20T19:04:47.731212+00:00",
+    "checkedAt": "2026-12-20T21:41:05.117871+00:00",
     "original": 0,
     "reviewed": 0,
     "automatic": 92,
-    "pending": 17,
+    "pending": 16,
     "machine": {
       "engine": "translategemma-12b-sv-v1",
       "cached": 0,
-      "local": 0,
+      "local": 4,
       "freeFallback": 0,
-      "pending": 17
+      "pending": 16
     }
   }
 }
