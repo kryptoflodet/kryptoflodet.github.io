@@ -1953,6 +1953,155 @@
           "url": "https://www.sec.gov/Archives/edgar/data/2007691/000200769126000030/a1272026pressrelease.htm"
         }
       ]
+    },
+    {
+      "id": "2026-12-20",
+      "title": "Kryptoveckan: SEC ger besked om DeFi-lån och Ethereum tar Glamsterdam vidare",
+      "dek": "Bitcoin avslutade en svängig vecka något lägre, medan ether steg. Samtidigt klargjorde amerikanska SEC sin syn på vissa decentraliserade lånepooler och tokeniserade ETF-andelar, och Ethereum tog Glamsterdam vidare efter Hoodi-testet.",
+      "publishedAt": "2026-12-20T20:00:56+01:00",
+      "period": "14–20 december 2026",
+      "readingMinutes": 5,
+      "takeaways": [
+        "Bitcoin tappade cirka 1,5 procent under veckan, medan ether steg omkring 5,6 procent på Coinbase.",
+        "SEC-personal bedömer att vissa tydligt avgränsade, automatiska lånepooler inte innebär erbjudanden av värdepapper.",
+        "Storbritannien fastställde reservregler för systemviktiga pundstablecoins, samtidigt som U.S. Bank genomförde en fondteckning med USDC."
+      ],
+      "sections": [
+        {
+          "heading": "Veckan i korthet",
+          "paragraphs": [
+            "Veckan gav ingen gemensam riktning för de två största kryptotillgångarna: bitcoin slutade något lägre medan ether återhämtade sig. De viktigaste strukturhändelserna kom i stället från myndigheter och finansiell infrastruktur. Amerikanska SEC gav två avgränsade besked om decentraliserad utlåning och tokeniserade fondandelar, Bank of England fastställde regler för systemviktiga stablecoins och U.S. Bank visade hur USDC kan användas i en traditionell fondprocess."
+          ],
+          "sourceIds": [
+            "coinbase-btc",
+            "coinbase-eth",
+            "sec-lending",
+            "sec-wisdomtree",
+            "boe-stablecoins",
+            "usbank-usdc"
+          ]
+        },
+        {
+          "heading": "Bitcoin föll något medan ether steg",
+          "paragraphs": [
+            "På Coinbase öppnade bitcoin veckan kring 47 568 dollar och handlades omkring 46 843 dollar på söndagskvällen. Det motsvarar en nedgång på cirka 1,5 procent. Rörelserna var betydligt större än veckoförändringen antyder: bitcoin handlades som lägst kring 42 450 dollar och som högst strax över 48 000 dollar.",
+            "Ether gick åt andra hållet och steg från cirka 1 469 till 1 552 dollar, ungefär 5,6 procent. Veckans intervall låg mellan cirka 1 303 och 1 589 dollar. Uppgifterna kommer från en enda börs och söndagens dygn var inte avslutat vid publicering, men de visar att ether utvecklades starkare än bitcoin under perioden. Det är en observation om veckan, inte ett bevis på ett varaktigt trendskifte."
+          ],
+          "sourceIds": [
+            "coinbase-btc",
+            "coinbase-eth"
+          ]
+        },
+        {
+          "heading": "Glamsterdam gick vidare efter Hoodi-testet",
+          "paragraphs": [
+            "Ethereums uppgradering Glamsterdam nådde testnätet Hoodi den 15 december vid den planerade epoken 143 616. Glamsterdam innehåller bland annat inbyggd separation mellan blockbyggare och blockföreslagare samt blockvisa åtkomstlistor, som ska göra det lättare för klienter att behandla och kontrollera delar av ett block parallellt. Testet höjde också Hoodis gasgräns till 200 miljoner.",
+            "Efter Hoodi låg ett möjligt huvudnätsdatum den 26 januari 2027 på dagordningen för kärnutvecklarnas möte den 17 december, och tekniska ändringar för att schemalägga uppgraderingen började föras in. Det visar att processen gått vidare, men användare bör vänta på ett uttryckligt huvudnätsbesked och kompatibla klientversioner. Hoodi är ett testnät; veckans aktivering innebar därför ingen omedelbar förändring för vanliga etherinnehavare eller Ethereum-applikationer på huvudnätet."
+          ],
+          "sourceIds": [
+            "ethereum-hoodi",
+            "ethereum-acde251"
+          ]
+        },
+        {
+          "heading": "SEC-personal gav ett avgränsat besked om DeFi-lån",
+          "paragraphs": [
+            "SEC:s avdelning för bolagsfinansiering publicerade den 16 december sin syn på vissa lånepooler på blockkedjor. Beskedet gäller permissionless, alltså öppna, smarta kontrakt där användare lånar ut eller lånar kryptotillgångar som i sig inte är värdepapper. För de modeller som uppfyller alla beskrivna villkor bedömer avdelningen att aktiviteterna inte innebär erbjudande och försäljning av värdepapper och därför inte behöver registreras enligt den amerikanska värdepapperslagen.",
+            "Avgränsningen är central. Uttalandet omfattar exempelvis oföränderliga kontrakt eller kontrakt där administratörer saknar befogenhet att göra ändringar som väsentligt påverkar avkastningen. Det omfattar inte tokeniserade värdepapper eller varje projekt som kallar sig decentraliserat. Det är dessutom personalens tolkning, inte en ny lag eller ett beslut från hela kommissionen. Beskedet minskar ändå en del rättslig osäkerhet för låneprotokoll som faktiskt passar in i den beskrivna modellen."
+          ],
+          "sourceIds": [
+            "sec-lending"
+          ]
+        },
+        {
+          "heading": "WisdomTree fick grönt ljus för tokeniserade ETF-andelar i en viss modell",
+          "paragraphs": [
+            "SEC:s investeringsavdelning lämnade den 15 december ett så kallat no-action-besked till WisdomTree. Personalen uppgav att den inte skulle rekommendera en tillsynsåtgärd om en fond ger ut vissa ETF-andelar som digitala token på en stödd blockkedja och handeln sker enligt villkoren i ansökan. ETF står för börshandlad fond.",
+            "I modellen representerar tokenen en fondandel och är i ekonomisk mening samma andelsklass som den traditionellt registrerade fondandelen, men med ett annat sätt att föra register och överföra ägandet. Beskedet är specifikt för de fakta och skyddsräcken WisdomTree beskrivit. SEC-personalen betonade att brevet inte är en regel, inte har egen rättskraft och inte innebär att kommissionen generellt har godkänt tokeniserade ETF:er. Det är ändå ett konkret steg för att koppla reglerade fondandelar till blockkedjebaserad handel."
+          ],
+          "sourceIds": [
+            "sec-wisdomtree"
+          ]
+        },
+        {
+          "heading": "Bank of England fastställde reservregler för systemviktiga stablecoins",
+          "paragraphs": [
+            "Bank of England publicerade den 15 december sitt slutliga regelverk för systemviktiga stablecoins i brittiska pund. En emittent får hålla upp till 70 procent av reservtillgångarna i korta brittiska statsskuldväxlar med högst sex månaders återstående löptid. Minst 30 procent ska ligga som insättningar hos centralbanken, och de insättningarna ska inte ge ränta.",
+            "Reglerna är utformade för stablecoins som används i sådan omfattning att de kan bli viktiga för betalningssystemet, inte för varje kryptotoken eller varje mindre stablecoin. Kravet på en stor likvid centralbanksreserv ska göra inlösen möjlig även under stress, medan stats­skuldväxlar ger emittenten ett begränsat sätt att förvalta resten av reserven. Det slutliga beskedet ger marknaden tydligare villkor, men säger inte att någon särskild emittent redan är godkänd som systemviktig."
+          ],
+          "sourceIds": [
+            "boe-stablecoins"
+          ]
+        },
+        {
+          "heading": "U.S. Bank genomförde sin första fondteckning med USDC",
+          "paragraphs": [
+            "U.S. Bank meddelade den 17 december att en institutionell investerare använt USDC för att teckna andelar i Victory Park Capitals tokeniserade feederfond VALTS. Banken växlade stablecoinen till dollar och behandlade investeringen genom fondens vanliga process. Fondens bokföring och underliggande investeringar fortsätter alltså att vara denominerade i dollar.",
+            "För godkända investerare kan även fondutdelningar hanteras i USDC till kontrollerade plånboksadresser. Händelsen visar ett praktiskt sätt att använda en stablecoin som betalningsräls in i en traditionellt administrerad fond, utan att hela fondstrukturen flyttas över till krypto. Det var en första transaktion hos banken och säger därför mer om teknisk och operativ möjlighet än om hur stor efterfrågan eller volymen kommer att bli."
+          ],
+          "sourceIds": [
+            "usbank-usdc"
+          ]
+        },
+        {
+          "heading": "Det här är värt att följa",
+          "paragraphs": [
+            "För Ethereum blir nästa viktiga besked ett definitivt datum och färdiga klientversioner för Glamsterdam på huvudnätet. I USA är det värt att följa hur marknaden tillämpar SEC-personalens snäva villkor för lånepooler och om fler fondbolag söker liknande besked för tokeniserade andelar.",
+            "På stablecoinområdet blir genomförandet viktigare än själva regeltexterna: vilka brittiska emittenter som söker en systemviktig roll, och om fler banker går från pilotprojekt till återkommande fondbetalningar med stablecoins. På marknaden återstår frågan om ethers relativa styrka håller i sig efter en vecka då bitcoin fortfarande rörde sig inom ett brett intervall."
+          ],
+          "sourceIds": [
+            "ethereum-acde251",
+            "sec-lending",
+            "sec-wisdomtree",
+            "boe-stablecoins",
+            "usbank-usdc",
+            "coinbase-btc",
+            "coinbase-eth"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "coinbase-btc",
+          "name": "Coinbase Exchange – dagliga BTC-USD-priser 14–20 december 2026",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-12-14T00%3A00%3A00Z&end=2026-12-21T00%3A00%3A00Z"
+        },
+        {
+          "id": "coinbase-eth",
+          "name": "Coinbase Exchange – dagliga ETH-USD-priser 14–20 december 2026",
+          "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=86400&start=2026-12-14T00%3A00%3A00Z&end=2026-12-21T00%3A00%3A00Z"
+        },
+        {
+          "id": "ethereum-hoodi",
+          "name": "Ethereum Foundation – Glamsterdam på Hoodi, aktivering 15 december 2026",
+          "url": "https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule"
+        },
+        {
+          "id": "ethereum-acde251",
+          "name": "Ethereum core developers – ACDE 251, 17 december 2026",
+          "url": "https://github.com/ethereum/pm/issues/2336"
+        },
+        {
+          "id": "sec-lending",
+          "name": "SEC Division of Corporation Finance – uttalande om lånepooler, 16 december 2026",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626"
+        },
+        {
+          "id": "sec-wisdomtree",
+          "name": "SEC Division of Investment Management – WisdomTree och tokeniserade ETF-andelar, 15 december 2026",
+          "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526"
+        },
+        {
+          "id": "boe-stablecoins",
+          "name": "Bank of England – slutligt regelverk för systemviktiga pundstablecoins, 15 december 2026",
+          "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
+        },
+        {
+          "id": "usbank-usdc",
+          "name": "U.S. Bank – första stablecoinfinansierade fondteckningen, 17 december 2026",
+          "url": "https://www.victoryparkcapital.com/article/u-s-bank-completes-its-first-stablecoin-enabled-fund-subscription/"
+        }
+      ]
     }
   ]
 }
