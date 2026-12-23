@@ -1,6 +1,880 @@
 {
-  "generatedAt": "2026-12-23T09:14:42.147701Z",
+  "generatedAt": "2026-12-23T16:41:59.899727Z",
   "posts": [
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2135775627307254204",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2135775627307254204",
+      "publishedAt": "2026-12-23T16:32:44Z",
+      "text": "NEW MODEL: The impact of Quantum & AI (QAI) Bitcoin theft is already fully priced in - @DSBatten",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Ny modell: Effekten av de stölder som involverar Bitcoin och teknologierna Quantum & AI (QAI) är redan fullt inräknad i priset – @DSBatten.",
+        "method": "translation",
+        "sourceHash": "aad8472d9e0e46ff4558e7949d4713c52bca5e149e3f09e14b0ed60eeed2b31c",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaPJW45XkAAVINz.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaPJW46WoAAUAtN.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135772206093234513",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2135772206093234513",
+      "publishedAt": "2026-12-23T16:19:09Z",
+      "text": "💥BREAKING: Ripple aims to make $XRP quantum-resistant by 2027, a year earlier than planned.\n\nThe upgrade is expected to be ready for a validator vote by the end of March.\n\nBULLISH FOR $XRP! 🚀 https://t.co/dRsTsue7Bd",
+      "coins": [
+        "XRP"
+      ],
+      "categories": [
+        "Altcoins"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Ripple har som mål att göra XRP motståndskraftigt mot kvantdatorer senast år 2027, vilket är ett år tidigare än planerat.\n\nUppgraderingen förväntas vara redo för en omröstning bland validerarna senast i slutet av mars.\n\nPositiv inställning till XRP!",
+        "method": "translation",
+        "sourceHash": "c211eca97f5f395bea3e40c19493267054a87cd9c94f85e2821a7a60a91b7de2",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaPEDlMXYAAiZVz.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaPEDlFX0AAR4zX.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135766220045713777",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2135766220045713777",
+      "publishedAt": "2026-12-23T15:55:22Z",
+      "text": "💥BREAKING: Ethereum Foundation launches EthBench to test how AI can build future $ETH upgrades.\n\nThey also plan to use AI to help protect Ethereum against quantum attacks.\n\nEthereum 3.0 is coming! 🚀 https://t.co/3fKIP30kDN",
+      "coins": [
+        "ETH"
+      ],
+      "categories": [
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Ethereum Foundation lanserar EthBench för att testa hur AI kan användas för att utveckla framtida uppgraderingar av Ethereum.\n\nDe planerar också att använda AI för att hjälpa till att skydda Ethereum mot attacker från kvantdatorer.\n\nEthereum 3,0 är på väg!",
+        "method": "translation",
+        "sourceHash": "67ccaa59559741046c4cffdd6b4e363acd955858c91f45b0b252a43d479bbab6",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaPD9KSWQAApsJX.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135766109664244163",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2135766109664244163",
+      "publishedAt": "2026-12-23T15:54:55Z",
+      "text": "The entire anthropic-driven Bitcoin pump is being erased.\n\nWeakness. https://t.co/Kv4eyaxrxj",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Hela den ökning av Bitcoin-priset som drivs av mänsklig aktivitet (antropogen påverkan) upphävs nu.\n\nSvaghet.",
+        "method": "translation",
+        "sourceHash": "a41a52912c3b8b85e51cb0311a4564fffb3d378d190b39b76cbfd3cd322f0934",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135765348305809408/img/xUHuBvcjIHYIqQn6.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135765408183632351",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135765408183632351",
+      "publishedAt": "2026-12-23T15:52:08Z",
+      "text": "$XRP is approaching the 0.786 Fib just below $0.75.\n\nA quick sweep and reclaim here could be the perfect setup for a reversal.\n\nThose equal highs at $0.80 are still calling. https://t.co/pu2gTEB3wH",
+      "coins": [
+        "XRP"
+      ],
+      "categories": [
+        "Altcoins"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "XRP närmar sig nivån 0,786 på Fibonacci-retureringen, strax under 0,75 dollar.\n\nEn snabb uppgång och återhämtning här kan vara den perfekta förutsättningen för en omvänd trend.\n\nDe där toppnoteringarna på 0,80 dollar är fortfarande relevanta.",
+        "method": "translation",
+        "sourceHash": "c1b9906d5dc36331353a7be2abe4821392cbcb174f084e7780ff78238fb10afd",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaO3Fx9X0AAMTW3.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaO3FyKXsAArTDE.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135751966378905711",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2135751966378905711",
+      "publishedAt": "2026-12-23T14:58:43Z",
+      "text": "💥BREAKING: 🇨🇳 China plans to expand its Bitcoin mining ban to include the production and sale of mining equipment.\n\nHow many times can you ban the same thing? 😂 https://t.co/dtxJ9rCmMT",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Kina planerar att utvidga sitt förbud mot Bitcoin-utvinning för att inkludera tillverkning och försäljning av utrustning som används för utvinningen.\n\nHur många gånger kan man förbjuda samma sak?",
+        "method": "translation",
+        "sourceHash": "89b1cab7c767a267820fe2806bc88ac75eccf59d4f92f4fafbfa7aa08086a79e",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2135740963813515559",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135740963813515559",
+      "publishedAt": "2026-12-23T14:15:00Z",
+      "text": "Dear Santa,\n\nOur crypto portfolios need a Christmas miracle. 😂",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Kära jultomten,\n\nVåra kryptovaluta-portföljer behöver ett julmirakel.",
+        "method": "translation",
+        "sourceHash": "3e63cf1cb7d5018acd710477629dc62e45d65c3dd9333f612b766cfe36f53dc6",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaObnkiWcAEzHVf.png",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaObo7cXwAEeSth.png",
+          "alt": ""
+        }
+      ],
+      "id": "2135737500786122763",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135737500786122763",
+      "publishedAt": "2026-12-23T14:01:14Z",
+      "text": "JUST IN: The more centralized the world becomes, the more valuable decentralization could be.\n\nARK Invest's Chief Futurist Brett Winton believes the rise of AI superintelligence will make Bitcoin increasingly valuable. https://t.co/MTmhIwMkoP",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Ju mer centraliserad världen blir, desto värdefullare kan decentralisering vara.\n\nBrett Winton, chefsfuturisten på Ark Invest, anser att framväxten av artificiell superintelligens kommer att göra Bitcoin alltmer värdefull.",
+        "method": "translation",
+        "sourceHash": "86334d997f66fa3df59d3357ec090539e1aa8ffb7284f58f1b220b5c7ef365e8",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOoOGWW8AE0CKe.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaOoOGTXAAAtUqK.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135735852622119180",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2135735852622119180",
+      "publishedAt": "2026-12-23T13:54:41Z",
+      "text": "$BTC dropped below $47,000 as core PCE inflation hit a 3-year high.\n\n$ETH dropped to $1,500 again.\n\nSanta rally cancelled? https://t.co/hyO0xQAUHX",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "categories": [
+        "Bitcoin",
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "BTC sjönk under 47 000 dollar när den underliggande inflationen, mätt med PCE-index, nådde en 3-årig topp.\n\nETH sjönk återigen till 1 500 dollar.\n\nJultävlingen inställd?",
+        "method": "translation",
+        "sourceHash": "12d0609aa343b475f3e33321b52a6f30f9123a13c34e79e7f849290a033ea836",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOnXOxWYAA5WTn.png",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaOnjSUXgAA9H7q.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135735010384613527",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2135735010384613527",
+      "publishedAt": "2026-12-23T13:51:21Z",
+      "text": "COINBASE: QUANTUM AI FEARS TEST BITCOIN FOUR-YEAR CYCLE\n\n• Risk sold off before any real threat.\n\n• Long-term bullish, short-term defensive. https://t.co/fR0d91dE6b",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Coinbase: Rädslan för kvantberäkning testar Bitcoins fyrårscykel.\n\n• Risken såldes bort innan det uppstod någon verklig hotbild.\n\n• Långsiktigt positiv, kortsiktigt defensiv.",
+        "method": "translation",
+        "sourceHash": "7c299de7443e275922e276209048fe228b2a8fb44b8b6f0fa27005dc84669069",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOjT4MaQAArjen.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135734922757198311",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135734922757198311",
+      "publishedAt": "2026-12-23T13:51:00Z",
+      "text": "JUST IN: Galaxy Digital has deposited $10.1 million worth of $HYPE into Binance and Bybit over the past 24 hours.\n\nThe latest deposit involved 51,850 HYPE worth $3.44 million. https://t.co/ZGg5bsVwoh",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Galaxy Digital har under de senaste 24 timmarna deponerat $10,1 miljoner dollar i kryptovalutan $HYPE hos börserna Binance och Bybit.\n\nDen senaste insättningen omfattade 51 850 \"hype\"-enheter, motsvarande 3,44 miljoner dollar.",
+        "method": "translation",
+        "sourceHash": "7ec38db8535bc51c2e47dd907f14f989d549d9d5517dfa2c6583c2fd5f4b1dd6",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOjq-HWkAAB3hX.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135730701442093128",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2135730701442093128",
+      "publishedAt": "2026-12-23T13:34:13Z",
+      "text": "🇺🇸 U.S. HOUSE LEADERS URGE IMMEDIATE POST-QUANTUM UPGRADE \n\n• Bipartisan letter sent to bank, payment, and crypto groups.\n\n👉 Bitcoin will move first. https://t.co/PZ3xHWlL8G",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Amerikanska ledare för lagstiftningen uppmanar till en omedelbar uppgradering efter den kvantdatorkan.\n\n• Ett brev, undertecknat av representanter från båda partierna, har skickats till banker, betalningsföretag och kryptovalutagrupper.\n\nBitcoin kommer att röra sig först.",
+        "method": "translation",
+        "sourceHash": "5148f405cdcab939a88a345f6942e03685633856a604bfe08b5f66372d6f7f3a",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2135728001614483533",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135728001614483533",
+      "publishedAt": "2026-12-23T13:23:30Z",
+      "text": "Daily Crypto LIVE with Crypto Kid! https://t.co/Yto0XiaZjr",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "\"Daily Crypto\" livesändning med Crypto Kid!",
+        "method": "translation",
+        "sourceHash": "65d3fa212f3e730d1434e0f3044bfa5d9e5dcc5ce836fe1eb8058763ebeaaf2e",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOcsU0aQAAWJyg.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135723970028839416",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135723970028839416",
+      "publishedAt": "2026-12-23T13:07:28Z",
+      "text": "JUST IN: BlackRock moves $86.73 million worth of Bitcoin and Ethereum.\n\n• 1,141.492 $BTC ($53.8M) transferred to multiple wallets.\n• 21,707 $ETH ($32.93M) deposited into Coinbase Prime.\n\nNo confirmed sales yet. https://t.co/dz251GfByn",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "categories": [
+        "Bitcoin",
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "BlackRock flyttar Bitcoin och Ethereum till ett värde av 86,73 miljoner dollar.\n\n• 1 141,492 BTC (53,8 miljoner dollar) överfördes till flera plånböcker.\n• 21 707 ETH (32,93 miljoner dollar) deponerades hos Coinbase Prime.\n\nInga bekräftade försäljningar ännu.",
+        "method": "translation",
+        "sourceHash": "2b2be91a4d58d19961a76abfce0b99077206d1535ba383aa67101a4dcddf3890",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOb6TZW0AEiKvI.png",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaOb-l_WIAA4l49.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135722173423837241",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2135722173423837241",
+      "publishedAt": "2026-12-23T13:00:20Z",
+      "text": "MORGAN STANLEY: QUANTUM RISK DOESN'T INVALIDATE BITCOIN\n\n• Decentralization slows down upgrades\n\n• Market is already pricing in the delay https://t.co/yIKmPCjEM9",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Morgan Stanley: \"Kvantrisk eliminerar inte Bitcoin.\"\n\n• Decentralisering fördröjer uppgraderingar.\n\n• Marknaden har redan tagit hänsyn till förseningen i priset.",
+        "method": "translation",
+        "sourceHash": "1ba9972d7f6f9c824b2b826ec0b2f5a90997a7b488d9103171740829026d6ce4",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaN_E24WYAAOrPa.png",
+          "alt": ""
+        }
+      ],
+      "id": "2135720829669552415",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2135720829669552415",
+      "publishedAt": "2026-12-23T12:55:00Z",
+      "text": "This is the absolutely insane. \n\nThe longest streak of peak FEAR in Crypto history. \n\nEveryone is scared. \n\nYou know what to do. https://t.co/HL7Rt4bVnr",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Det här är helt otroligt.\n\nDen längsta perioden av extrem oro i kryptovalutornas historia.\n\nAlla är rädda.\n\nDu vet vad du ska göra.",
+        "method": "translation",
+        "sourceHash": "70cf58fb4b2db4b875538f329f8f27fc1eb0baca100b5c936af649e97ba07321",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOYiycXcAAUF8Y.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaOYj3oXwAA7K7u.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135718572806598926",
+      "handle": "BitcoinArchive",
+      "author": "Bitcoin Archive",
+      "sourceId": "bitcoin-archive-x",
+      "url": "https://x.com/BitcoinArchive/status/2135718572806598926",
+      "publishedAt": "2026-12-23T12:46:02Z",
+      "text": "UKRAINE LEGALIZES CRYPTO, SETS 23% TAX\n\n• Matches EU MiCA; starts July 2027\n\n• 10% tax if bought pre-law https://t.co/sXo8ap294R",
+      "coins": [],
+      "categories": [
+        "Reglering"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Ukraina legaliserar kryptovalutor och inför en skatt på 23 %.\n\n• Uppfyller EU:s MiCA-regler; börjar gälla från och med juli 2027.\n\n• 10 % skatt om produkten köps innan den nya lagen träder i kraft.",
+        "method": "translation",
+        "sourceHash": "31ebcd0a2ec577f8b282afb17430d3a0712383fa81c82650b2de2bbec7634776",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOXL2ZWoAAJmrE.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135716909756608576",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135716909756608576",
+      "publishedAt": "2026-12-23T12:39:25Z",
+      "text": "🚨 $9 BILLION in Bitcoin options expire on Christmas Day.\n\nThat's 41% of Deribit's open interest.\n\nWith Wall Street closed and potentially thinner holiday liquidity, Bitcoin could face significant volatility. https://t.co/cijtN7tqGe",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Optioner på Bitcoin till ett värde av 9 miljarder dollar löper ut på julafton.\n\nDet motsvarar 41 % av Deribits totala utestående volym.\n\nMed Wall Street stängd och potentiellt minskad likviditet under helgdagarna, kan Bitcoin möta betydande volatilitet.",
+        "method": "translation",
+        "sourceHash": "beb873e70166f365d81ab7e806988165070ff0e3738b4420ffac6da01f8cd664",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2135714130828857780",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2135714130828857780",
+      "publishedAt": "2026-12-23T12:28:23Z",
+      "text": "💥BREAKING: 🇺🇦 President Zelenskyy signs law legalizing Bitcoin & crypto markets in Ukraine.\n\nMore countries are embracing crypto! 🚀",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin",
+        "Reglering"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "President Zelenskyj undertecknar lag som legaliserar Bitcoin och kryptomarknader i Ukraina.\n\nFler och fler länder anammar kryptovalutor!",
+        "method": "translation",
+        "sourceHash": "2aece34cd15927cfd143520339c121dbc6082a80df96c211ac82f86e59cfff2b",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2135711240836309024",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135711240836309024",
+      "publishedAt": "2026-12-23T12:16:54Z",
+      "text": "Wall Street expects inflation to cool today.\n\nNearly 20 major financial institutions forecast US monthly core PCE inflation at 0.2%, down from 0.3%.\n\nA softer-than-expected reading could give crypto some much-needed relief.",
+      "coins": [],
+      "categories": [
+        "Institutionellt"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Wall Street förväntar sig att inflationen ska avta idag.\n\nNästan 20 stora finansiella institutioner förutspår att den amerikanska månatliga kärninflationen (mätt som PCE) kommer att vara 0,2 %, vilket är en nedgång från 0,3 %.\n\nEn lägre inflationssiffra än förväntat kan ge kryptovalutor en välbehövlig lättnad.",
+        "method": "translation",
+        "sourceHash": "af4547f937e6198b6d62441e6efbe4207ad66718f3da30bc3266a331f886d65d",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2135710764941877507",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2135710764941877507",
+      "publishedAt": "2026-12-23T12:15:00Z",
+      "text": "🚨 ME AND MY TRADERS SHARE BITCOIN/ALTCOIN TRADES DAILY IN MY VIP COMMUNITY.\n\nMake sure to join now before the bull market is heating up.\n\nJoin HERE: https://t.co/MovIDuHnDL (it's 100% free).",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin",
+        "Altcoins"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Jag och mina handlare delar dagligen Bitcoin/altcoin-transaktioner i min VIP-grupp.\n\nSe till att anmäla dig nu, innan börsuppgången accelererar.\n\nAnmäl dig här: (det är 100% gratis).",
+        "method": "translation",
+        "sourceHash": "bfba3439506a70932d718e467bcbd5155cc69ec968cceebf44720f54e107631d",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOH-DYWYAASa1k.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135704198432047126",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135704198432047126",
+      "publishedAt": "2026-12-23T11:48:55Z",
+      "text": "🚨 Thousands of altcoins competing for liquidity.\n\nNow they have to compete with stocks too.\n\nBitcoin remains in a league of its own. https://t.co/wDiBlF1dst",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin",
+        "Altcoins"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Tusentals alternativa kryptovalutor konkurrerar om likviditet.\n\nNu måste de också konkurrera med aktier.\n\nBitcoin fortsätter att vara unik i sin kategori.",
+        "method": "translation",
+        "sourceHash": "54552ea1870408155e3f261f07f6902196fabb83538b4a5be30e24efae36a2bf",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaM_lG9XcAAYyTT.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135703214779412862",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2135703214779412862",
+      "publishedAt": "2026-12-23T11:45:00Z",
+      "text": "BITCOIN BULLISH CROSSOVER! https://t.co/vrXgvt7pOe",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Bitcoin visar tecken på en positiv trend!",
+        "method": "translation",
+        "sourceHash": "c52c2c417d767da7073e69a4c248ace261e5083644dcd8ae3481883e31840833",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaOHMpfXYAAISg9.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135700680560263434",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135700680560263434",
+      "publishedAt": "2026-12-23T11:34:56Z",
+      "text": "BULLISH: While the market panics, Adam Back is buying more Bitcoin.\n\nThe Blockstream CEO says he has been buying the dip over the past few weeks and sees no reason to panic-sell over potential future cryptographic threats. https://t.co/ijIGUvTn3j",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "\"Positiv syn: Medan marknaden är i panik, köper Adam Back mer Bitcoin.\"\n\nBlockstreams VD säger att han har köpt aktier när priset har sjunkit under de senaste veckorna, och att han inte ser någon anledning att sälja i panik på grund av potentiella framtida säkerhetshot inom kryptovaluta.",
+        "method": "translation",
+        "sourceHash": "40329e9295c05992f03c2243baeda4f9f0fb2fb82725eeb224dc3046668bb073",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/HaN1Rm2XYAAhezJ.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2135695859736064291",
+      "handle": "TheMoonShow",
+      "author": "The Moon Show",
+      "sourceId": "moon-x",
+      "url": "https://x.com/TheMoonShow/status/2135695859736064291",
+      "publishedAt": "2026-12-23T11:15:46Z",
+      "text": "UPDATE: Turkish crypto exchange Paribu suffered a $13.6 million hot wallet exploit.\n\nCEO Yasin Oral confirms:\n\n• Paribu will cover the entire loss.\n• User assets will remain unaffected.\n• $9.9M remains traceable across 17 Ethereum wallets.\n• Withdrawals are gradually",
+      "coins": [
+        "ETH"
+      ],
+      "categories": [
+        "Ethereum"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Den turkiska kryptobörsen Paribu drabbades av en säkerhetsbrist som resulterade i en förlust på 13,6 miljoner dollar från en \"varm\" digital plånbok.\n\nVD Yasin Oral bekräftar:\n\n• Paribu kommer att täcka hela förlusten.\n• Användarnas tillgångar kommer att förbli opåverkade.\n• 9,9 miljoner dollar kan fortfarande spåras till 17 Ethereum-plånböcker.\n• Uttag sker gradvis.",
+        "method": "translation",
+        "sourceHash": "fa99c80516114f38eea8585fbfddf48887a799875b6a70c8163f3dacb9de4fdc",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
+    {
+      "sourceTruncated": false,
+      "media": [],
+      "id": "2135676813531660450",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2135676813531660450",
+      "publishedAt": "2026-12-23T10:00:05Z",
+      "text": "Anyone who’s still in Crypto at this point genuinely deserves to get rich",
+      "coins": [],
+      "categories": [
+        "Marknaden"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Alla som fortfarande är investerade i kryptovalutor just nu förtjänar verkligen att bli rika.",
+        "method": "translation",
+        "sourceHash": "9875d9e566a76ebb67e34616618e08eaee2b9dba9ec70cdb30f64b8fc7ab2b61",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
     {
       "sourceTruncated": false,
       "media": [
@@ -1520,82 +2394,6 @@
       "sourceTruncated": false,
       "media": [
         {
-          "url": "https://pbs.twimg.com/media/HaJD2IRWgAAB8a0.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2135343872444088415",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2135343872444088415",
-      "publishedAt": "2026-12-22T11:57:06Z",
-      "text": "LATEST: Lost $1.26 million in four trades today and still isn't done.\n\nA Hyperliquid whale has now opened a $32.53 million Bitcoin long with 15x leverage.\n\n• Entry: $45,247\n• Unrealized profit: $176K\n\nIt's currently the second-largest $BTC long on Hyperliquid. https://t.co/aRUDQ68FOZ",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Senaste nytt: Förlorade 1,26 miljoner dollar på fyra affärer idag, och det är fortfarande inte över.\n\nEn stor investerare hos Hyperliquid har nu öppnat en position som innefattar köp av Bitcoin för 32,53 miljoner dollar, med en hävstång på 15 gånger.\n\n• Inkomster: 45 247 dollar\n• Realiserad vinst: 176 000 dollar\n\nJust nu är det den näst största långa positionen i BTC på Hyperliquid.",
-        "method": "translation",
-        "sourceHash": "f06919e4d3b8f22df7ce0e26fa10fc53485567d8c8d741b85658f2bf731440c5",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaJB7HBXQAApsSc.png",
-          "alt": ""
-        },
-        {
-          "url": "https://pbs.twimg.com/media/HaJCF7KXoAAVh7U.png",
-          "alt": ""
-        },
-        {
-          "url": "https://pbs.twimg.com/media/HaJCLqjW0AAB1S6.png",
-          "alt": ""
-        }
-      ],
-      "id": "2135342003441574268",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2135342003441574268",
-      "publishedAt": "2026-12-22T11:49:41Z",
-      "text": "Bitcoin is flashing extreme oversold signals.\n\nAccording to CoinShares:\n\n• 30-day RSI has fallen to 13, the lowest since 2018.\n• MVRV is approaching historical cycle lows.\n• BTC is down approximately 48% this year.\n\nAre we getting closer to the bottom? https://t.co/OZAuUbmIPw",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Bitcoin visar tydliga tecken på att vara kraftigt överförsälj.\n\nEnligt CoinShares:\n\n• Den 30-dagars RSI-indikatorn har sjunkit till 13, vilket är den lägsta nivån sedan 2018.\n• MVRV-värdet närmar sig historiskt låga nivåer.\n• BTC har minskat i värde med ungefär 48% i år.\n\nÄr vi på väg att nå botten?",
-        "method": "translation",
-        "sourceHash": "38870fec81e9114cf96791f0a9420e3403266f1ebfdb04a2398e4f4af0387535",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
           "url": "https://pbs.twimg.com/media/HaHwBYTWEAABRxY.jpg",
           "alt": ""
         }
@@ -1620,38 +2418,6 @@
         "text": "Dominansen för alternativa kryptovalutor (altcoins) ökar just nu i en exponentiell takt!",
         "method": "translation",
         "sourceHash": "fc360cc0513181186315bac31f7a0642017cb9fd72be286ccc3bcd727f86d31c",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaIph4TXwAA8Hf0.png",
-          "alt": ""
-        }
-      ],
-      "id": "2135314875798942064",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2135314875798942064",
-      "publishedAt": "2026-12-22T10:01:53Z",
-      "text": "JUST IN: 🇷🇺 Russian crypto exchange Rapira founder Vladislav Abramov could face up to 10 years in prison.\n\nAuthorities allege the exchange handled $28.8 million in illegal crypto exchange operations.\n\nAbramov denies the allegations. https://t.co/9ab9iEfQR0",
-      "coins": [],
-      "categories": [
-        "Marknaden"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Grundaren av den ryska kryptobörsen Rapira, Vladislav Abramov, kan ställas inför upp till 10 års fängelse.\n\nMyndigheterna hävdar att börsen hanterade 28,8 miljoner dollar i olagliga kryptovaluta-transaktioner.\n\nAbramov förnekar anklagelserna.",
-        "method": "translation",
-        "sourceHash": "285a73c8302a737b268b0d38d9bf675a0d60b696877a66d9c051bbf9d511e314",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -1686,201 +2452,6 @@
         "text": "Efterfrågan på Bitcoin på spotmarknaden har precis stigit till sin högsta nivå någonsin!",
         "method": "translation",
         "sourceHash": "85534749ebc1c09a1b0055fbcf3bcf9535bf80502b6e631c2697cc4afa99cfae",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaFH1cvW0AAuUHB.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2135290307289752052",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2135290307289752052",
-      "publishedAt": "2026-12-22T08:24:15Z",
-      "text": "UPDATE: Binance traders love to trade. Hyperliquid traders seem to love holding.\n\nBoth have around $4B in TradFi open interest, yet Binance's daily trading volume is nearly 7x higher. https://t.co/h1MRmpMHo8",
-      "coins": [],
-      "categories": [
-        "Marknaden"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Binance-användare älskar att handla. Hyperliquid-användare verkar föredra att behålla sina tillgångar.\n\nBåda har ett öppet intresse på cirka 4 miljarder dollar inom traditionell finans (TradFi), men Binance har en daglig handelsvolym som är nästan 7 gånger högre.",
-        "method": "translation",
-        "sourceHash": "b73b9ac8b5f3ee261d6ed22442e214ade28983c3b6cb1ac2ef821d7e71f936c7",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaIP7PDWQAkNFr6.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2135286850223054881",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2135286850223054881",
-      "publishedAt": "2026-12-22T08:10:31Z",
-      "text": "🚨 Bitcoin spot selling pressure persists across major exchanges.\n\n30-day average spot net volume delta:\n\n🔴 Binance: -$43.95M\n🔴 Coinbase: -$40.71M\n\nSelling pressure has eased from its recent peak, but sellers remain in control. https://t.co/QzVJCHFyzw",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Trycket på att sälja Bitcoin till spotpriset kvarstår på de flesta större börser.\n\nGenomsnittlig förändring i nettolängd för spotmarknaden under de senaste 30 dagarna:\n\nBinance: -43,95 miljoner dollar.\nCoinbase: -40,71 miljoner dollar.\n\nSäljtrycket har minskat från sin senaste topp, men säljarna har fortfarande kontrollen.",
-        "method": "translation",
-        "sourceHash": "d45498a354bcff625e4d30acf90700b966070677659b4f9eac2c3ce11b001445",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaHvrFcWcAAf8DJ.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2135286719150756283",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2135286719150756283",
-      "publishedAt": "2026-12-22T08:10:00Z",
-      "text": "SHOCKING…\n\n11 of the last 13 weekly Bitcoin candles have closed RED. https://t.co/QfVMW1MIb1",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "chockerande…\n\n11 av de senaste 13 veckovisa Bitcoin-diagrammen har slutat med en nedgång.",
-        "method": "translation",
-        "sourceHash": "2d7e7f49a64f8c2e85df5aa4dc49d6080b91f7203b80ef285720da58017cd27c",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaIN2yWW8AAWfCf.png",
-          "alt": ""
-        }
-      ],
-      "id": "2135284504436826163",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2135284504436826163",
-      "publishedAt": "2026-12-22T08:01:12Z",
-      "text": "Bitcoin appears to be forming a symmetrical triangle on the daily chart.\n\nPrice action is tightening.\n\nBullish breakout or another leg down? https://t.co/BmXpZecP2m",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Bitcoin verkar bilda en symmetrisk triangel på det dagliga diagrammet.\n\nPrisrörelsen blir mer begränsad.\n\nEn positiv vändning eller ytterligare en nedgång?",
-        "method": "translation",
-        "sourceHash": "6d3cf1e72d47c663369462664c05267ba1910627dad2c9900e351a05b4ae6a04",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [],
-      "id": "2135282030070104235",
-      "handle": "TheMoonShow",
-      "author": "The Moon Show",
-      "sourceId": "moon-x",
-      "url": "https://x.com/TheMoonShow/status/2135282030070104235",
-      "publishedAt": "2026-12-22T07:51:22Z",
-      "text": "South Korea is taking a major step toward bringing stablecoins into its financial system.\n\nWith cross-border payment reforms planned for 2027, the move could reshape how businesses move money internationally. Here’s what the proposed changes mean 👇\nhttps://t.co/hcSDBHjffd",
-      "coins": [],
-      "categories": [
-        "Marknaden"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Sydkorea tar ett stort steg mot att integrera stablecoins i sitt finansiella system.\n\nMed planerade reformer för gränsöverskridande betalningar som ska införas år 2027, kan detta initiativ förändra hur företag överför pengar internationellt. Här är vad de föreslagna förändringarna innebär.",
-        "method": "translation",
-        "sourceHash": "40ea1406a9d140e52407fcad33904ca9cec6e7c807a6384afe7a690422d0d6f6",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaHvdQnXQAAs10F.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2135270361990332727",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2135270361990332727",
-      "publishedAt": "2026-12-22T07:05:00Z",
-      "text": "BITCOIN SANTA RALLY OR CRASH? https://t.co/DunUbw0CA0",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Bitcoin: Kommer det en \"jultomte-uppgång\" eller en \"krasch\"?",
-        "method": "translation",
-        "sourceHash": "e9d879e1bd9590ef5887082d804bccd0fe866bfcb80b60fd160a74f5eeab8b41",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -1993,74 +2564,6 @@
     },
     {
       "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaEmDoVW8AAi_td.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2135118121908269362",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2135118121908269362",
-      "publishedAt": "2026-12-21T21:00:03Z",
-      "text": "💥 BREAKING: $9.6 BILLION in Bitcoin options are set to expire on Christmas Day.\n\nThat's 43.5% of Deribit's entire Bitcoin options open interest expiring on a single day.\n\nExpect potential fireworks in just four days. https://t.co/MZa8AtSjvI",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Optioner på Bitcoin till ett värde av 9,6 miljarder dollar kommer att löpa ut på julafton.\n\nDet motsvarar 43,5 % av hela Deribits volym av öppna Bitcoin-optioner som löper ut på en enda dag.\n\nFörvänta er potentiella överraskningar om bara fyra dagar.",
-        "method": "translation",
-        "sourceHash": "7e88637fe888e33b0f2ea580bc28d04f854096dbcf87230c49d454b3b59be05f",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaEnV_wWwAAnu1i.png",
-          "alt": ""
-        }
-      ],
-      "id": "2135103014247805106",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2135103014247805106",
-      "publishedAt": "2026-12-21T20:00:01Z",
-      "text": "🚨 SATOSHI NAKAMOTO ANTICIPATED THIS 16 YEARS AGO.\n\nBack in 2010, Satoshi already outlined how Bitcoin could transition to stronger signature algorithms in response to the threat of quantum computing.\n\nHe even explained how users could secure their existing Bitcoin through a https://t.co/4ZEYEBD7Dz",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Satoshi Nakamoto förutsåg detta för 16 år sedan.\n\nRedan år 2010 beskrev Satoshi hur Bitcoin kunde övergå till starkare signaturalgoritmer som svar på hotet från kvantdatorer.\n\nHan förklarade till och med hur användare kunde skydda sina befintliga Bitcoin genom en...",
-        "method": "translation",
-        "sourceHash": "e02bd43364e44f958b9f37c4fba928d6e3211b6b172ba75bf3b7c8a13970c26e",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
       "media": [],
       "id": "2135093519249457530",
       "handle": "WatcherGuru",
@@ -2082,40 +2585,6 @@
         "text": "JPMorgan kommer att ge japanska banker tillgång till sin blockkedjeplattform, vilket möjliggör snabba gränsöverskridande betalningar för företag.",
         "method": "translation",
         "sourceHash": "16daa9b5f6dd6bf9936cc46cc64bcef622d779ea4bb05d328a2cd881f3e3e0bf",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaFPSS5W4AAZEhs.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2135088412742844791",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2135088412742844791",
-      "publishedAt": "2026-12-21T19:02:00Z",
-      "text": "If Satoshi moves his coins... bitcoin will crash so hard.\n\nIt's over! https://t.co/X6d3RKFIY7",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Om Satoshi flyttar sina mynt... kommer bitcoin att rasa kraftigt.\n\nDet är över!",
-        "method": "translation",
-        "sourceHash": "7ee0b71912b1c409778ad249af47bb4ab77e9edd40b1bd8f508c19284c41fd97",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -2187,35 +2656,6 @@
     },
     {
       "sourceTruncated": false,
-      "media": [],
-      "id": "2135071551422607364",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2135071551422607364",
-      "publishedAt": "2026-12-21T17:55:00Z",
-      "text": "💥MASSIVE: The odds of Satoshi Nakamoto moving any of his Bitcoin before the end of 2027 have surged to 25%. 🤯",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "massive: Sannolikheten att Satoshi Nakamoto flyttar någon av sina Bitcoin innan slutet av 2027 har ökat till 25%.",
-        "method": "translation",
-        "sourceHash": "e960ff29200a3967a2e17bb8b36fb45343c710462601269a0da703055222a82b",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
       "media": [
         {
           "url": "https://pbs.twimg.com/media/HaFC-PdXcAAj1t-.png",
@@ -2244,40 +2684,6 @@
         "text": "Bitcoin blir mindre riskfylld med tiden, inte mer.",
         "method": "translation",
         "sourceHash": "8857fa52f390d059dc372a63c13d37f56efb7098aecdc776c14bf28ced035176",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaD5I4GWgAEJgxx.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2135058969085255891",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2135058969085255891",
-      "publishedAt": "2026-12-21T17:05:00Z",
-      "text": "Bitcoin: Prepare Accordingly. https://t.co/rtpxVztRLq",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Bitcoin: Förbered er i enlighet med detta.",
-        "method": "translation",
-        "sourceHash": "df81fc652947d0920c31e1de3f8db5c0fac8298363543316a47be9fd70f5d7ed",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -2544,75 +2950,6 @@
     },
     {
       "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaEQBWAXsAA2sF5.png",
-          "alt": ""
-        }
-      ],
-      "id": "2135005831489880212",
-      "handle": "BitcoinArchive",
-      "author": "Bitcoin Archive",
-      "sourceId": "bitcoin-archive-x",
-      "url": "https://x.com/BitcoinArchive/status/2135005831489880212",
-      "publishedAt": "2026-12-21T13:33:51Z",
-      "text": "BITCOIN ETFs SOLD $902M LAST WEEK\n\nWIPING OUT $570M IN PRIOR INFLOWS\n\nSELLING CONTINUES DESPITE QUANTUM EFFORTS https://t.co/GDO89Bg8oN",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin",
-        "Institutionellt"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Bitcoin-börshandlade fonder såldes för 902 miljoner dollar förra veckan.\n\nvilket utplånade tidigare inflöden på 570 miljoner dollar.\n\nFörsäljningen fortsätter trots ansträngningarna inom kvantteknologi.",
-        "method": "translation",
-        "sourceHash": "e0a2c3fd9e42582e7584eafe886030639a5db4561ef2305d50e82ae6d50571d6",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaEMPhBX0AA-oca.png",
-          "alt": ""
-        }
-      ],
-      "id": "2135001215717023836",
-      "handle": "BitcoinArchive",
-      "author": "Bitcoin Archive",
-      "sourceId": "bitcoin-archive-x",
-      "url": "https://x.com/BitcoinArchive/status/2135001215717023836",
-      "publishedAt": "2026-12-21T13:15:30Z",
-      "text": "SAYLOR'S STRATEGY BOUGHT 1,500 BITCOIN FOR $68M\n\n• Now holds 855,000 BTC worth $38.5B\n\n• Sold $630M of $MSTR stock to raise cash\n\n• Bought back $328M of STRC pref. shares\n\n• Total cash reserves stood at $4.7B https://t.co/kT8KqqJWVh",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Saylor's Strategy köpte 1 500 Bitcoin för 68 miljoner dollar.\n\n• Innehar nu 855 000 BTC, vilket motsvarar 38,5 miljarder dollar.\n\n• Sålde aktier för 630 miljoner dollar i bolaget MSTR för att få in kapital.\n\n• Återköpte preferensaktier i STRC för 328 miljoner dollar.\n\n• De totala likvida tillgångarna uppgick till 4,7 miljarder dollar.",
-        "method": "translation",
-        "sourceHash": "65789e8c75bdd1590c6edee1567ff128126e6d9518877d24c59c92c5676c2e60",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
       "media": [],
       "id": "2134998173160739022",
       "handle": "WatcherGuru",
@@ -2637,44 +2974,6 @@
         "method": "translation",
         "sourceHash": "1af8837d2dfaf89df0277ca3f498a2a1d8a45d5d36df28ad0cfa0a7ba03a71cc",
         "engine": "x-sv-rules-v1"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaECxJjXgAA0P7b.png",
-          "alt": ""
-        },
-        {
-          "url": "https://pbs.twimg.com/media/HaEDcNbWcAA1pXV.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2134991543811641651",
-      "handle": "BitcoinArchive",
-      "author": "Bitcoin Archive",
-      "sourceId": "bitcoin-archive-x",
-      "url": "https://x.com/BitcoinArchive/status/2134991543811641651",
-      "publishedAt": "2026-12-21T12:37:04Z",
-      "text": "87% OF SATOSHI-ERA MINING REWARDS HAVE ALREADY MOVED — KAIROS RESEARCH\n\n• Excluding 1.1M Satoshi-linked BTC https://t.co/vHEbYjHESi",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "87 % av belöningarna från Satoshi-eran för gruvdrift har redan flyttats – enligt Kairos Research.\n\n• Exklusive 1,1 miljoner Satoshi-relaterade BTC.",
-        "method": "translation",
-        "sourceHash": "223a3c93b74ae877a35adfd49a7434d9a68635ac02fad2e97ccc74a329f8b8b0",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
       }
     },
     {
@@ -2711,112 +3010,6 @@
         "text": "Den tidiga Bitcoin-bidragsgivaren Adam Back säger att han tror att Satoshi Nakamoto kommer att flytta sina BTC som en följd av hot från kvantdatorer.\n\n\"Idén om att han är död eller att han har tappat bort sina nycklar, eftersom många gamla mynt inte har omsatts – det är ren spekulation.\"",
         "method": "translation",
         "sourceHash": "1755c88035c0418e80de1ab9a7ef039dc389e8db34244fadb8c49b071609cc17",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HZ8pVqzWYAAiGhS.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2134470239094255818",
-      "handle": "BitcoinArchive",
-      "author": "Bitcoin Archive",
-      "sourceId": "bitcoin-archive-x",
-      "url": "https://x.com/BitcoinArchive/status/2134470239094255818",
-      "publishedAt": "2026-12-20T02:05:36Z",
-      "text": "PROPOSED HASHTONE BITCOIN SOFT-FORK ADDS QUANTUM-SAFE BACKUP\n\n• Completely optional, unlike stricter plans\n\n• Normal signatures stay usable with no limit\n\n• Built-in backup unlocks coins if ECC breaks https://t.co/27IQN4irta",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Det föreslagna \"hashtone\"-uppdateringen för Bitcoin-protokollet, som är en \"mjuk gaffel\", lägger till en säkerhetskopia som är skyddad mot kvantdatorer.\n\n• Helt valfritt, till skillnad från striktare program.\n\n• Vanliga signaturer fortsätter att vara användbara utan någon begränsning.\n\n• Den inbyggda säkerhetskopieringen återställer mynt om ECC-funktionen slutar fungera.",
-        "method": "translation",
-        "sourceHash": "eeab68037d5349b828a081424d3f02299c1f81db9a36bf670222e0a3eba0519e",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HZ2SNi7X0AARp1i.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://pbs.twimg.com/media/HZ2SRW6XEAAKS6k.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2134022647671570838",
-      "handle": "BitcoinArchive",
-      "author": "Bitcoin Archive",
-      "sourceId": "bitcoin-archive-x",
-      "url": "https://x.com/BitcoinArchive/status/2134022647671570838",
-      "publishedAt": "2026-12-18T20:27:02Z",
-      "text": "CASH APP ADDS ZERO-FEE BILL PAY USING BITCOIN\n\nAuto-sells BTC to cash for 60M U.S. users https://t.co/L3utKa4KMX",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Cash App inför en tjänst för betalning av fakturor utan avgift, som använder Bitcoin.\n\nAutomatiska försäljningar av BTC till kontanter för 60 miljoner användare i USA.",
-        "method": "translation",
-        "sourceHash": "d5c633daa476343c60bc45b9d9ee7607b0e41d8f59ba810380e52ae94bfa0ac5",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HZ2Mo18W8AAzIBx.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2134016455654191214",
-      "handle": "BitcoinArchive",
-      "author": "Bitcoin Archive",
-      "sourceId": "bitcoin-archive-x",
-      "url": "https://x.com/BitcoinArchive/status/2134016455654191214",
-      "publishedAt": "2026-12-18T20:02:25Z",
-      "text": "REMINDER: 🇪🇺 E.U. to ban cash payments above €10,000 starting July 2027.\n\nAbove €3,000? Mandatory ID.\n\n👉 Or... you can just use Bitcoin. https://t.co/pnpYwB9BXE",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Påminnelse: EU kommer att förbjuda kontantbetalningar över 10 000 euro från och med juli 2027.\n\nÖver 3 000 euro? Identifikationshandling är obligatorisk.\n\nEller... så kan du helt enkelt använda Bitcoin.",
-        "method": "translation",
-        "sourceHash": "94e63fd464b8d7e951a482b8a38c9daa74dde80e79895748511128af2e4149d0",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -2882,42 +3075,6 @@
         "text": "För 13 år sedan, idag, sade Michael Saylor att Bitcoins dagar var \"räknade\" och att den skulle drabbas av \"samma öde som online-spel.\"\n\nIdag är hans företag, Strategy, det största företaget i världen som innehar Bitcoin.",
         "method": "translation",
         "sourceHash": "55d80a554e155630e78b3f80d05be441dceb4bbb100ec8c311c470415e978cbb",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HZ147TNW4AA51r5.png",
-          "alt": ""
-        },
-        {
-          "url": "https://pbs.twimg.com/media/HZ1494RWgAEjQNE.png",
-          "alt": ""
-        }
-      ],
-      "id": "2133994853847425250",
-      "handle": "BitcoinArchive",
-      "author": "Bitcoin Archive",
-      "sourceId": "bitcoin-archive-x",
-      "url": "https://x.com/BitcoinArchive/status/2133994853847425250",
-      "publishedAt": "2026-12-18T18:36:35Z",
-      "text": "COINBASE CONFIRMS LIMITED CUSTOMER IDENTITY DATA EXPOSED AT AU10TIX\n\n• Israeli ID firm also used by X, Saxo Bank, Payoneer https://t.co/Cg5w6YjgGx",
-      "coins": [],
-      "categories": [
-        "Marknaden"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Coinbase bekräftar att en begränsad mängd kunddata rörande identiteten har exponerats hos AU10TIX.\n\n• Det israeliska ID-företaget används även av X, Saxo Bank och Payoneer.",
-        "method": "translation",
-        "sourceHash": "2f88b0b9f28362e0611e444dbbba3c56ec5664a5bfea10f424844c306230774e",
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
@@ -3786,36 +3943,6 @@
         "engine": "translategemma-12b-sv-v1",
         "qualityVersion": "x-swedish-v5"
       }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [],
-      "id": "2130676081732788502",
-      "handle": "saylor",
-      "author": "Michael Saylor",
-      "sourceId": "saylor-x",
-      "url": "https://x.com/saylor/status/2130676081732788502",
-      "publishedAt": "2026-12-09T14:48:58Z",
-      "text": "AI will take your job long before it takes your Bitcoin.",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "originalCheckedAt": "2026-12-18T13:52:14.204965Z",
-      "swedish": {
-        "text": "Artificiell intelligens kommer att ta ditt jobb långt innan den påverkar din Bitcoin.",
-        "method": "translation",
-        "sourceHash": "825570d8587fd10c197e50f5684f9a34352128c54c62151945e97a848e91e765",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
     }
   ],
   "sources": [
@@ -3824,32 +3951,20 @@
       "name": "Watcher.Guru – X",
       "handle": "WatcherGuru",
       "url": "https://x.com/WatcherGuru",
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-23T09:14:42.147701Z",
+      "lastSuccessAt": "2026-12-23T16:41:59.899727Z",
       "lastIndividualSuccessAt": "2026-12-10T08:00:07.004036Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 5
-        },
-        {
-          "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
-        },
-        {
-          "method": "public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "eligiblePosts": 4
         }
       ],
-      "newestAvailableAt": "2026-12-23T04:48:18+00:00",
-      "lastProfileSuccessAt": "2026-12-23T09:14:42.147701Z",
+      "newestAvailableAt": "2026-12-23T15:13:01+00:00",
+      "lastProfileSuccessAt": "2026-12-23T16:41:59.899727Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
@@ -3860,55 +3975,55 @@
       "name": "Crypto Rover – X",
       "handle": "cryptorover",
       "url": "https://x.com/cryptorover",
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-23T09:14:42.147701Z",
+      "lastSuccessAt": "2026-12-23T16:41:59.899727Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 18
+          "eligiblePosts": 15
         }
       ],
-      "newestAvailableAt": "2026-12-23T09:01:00+00:00",
-      "lastProfileSuccessAt": "2026-12-23T09:14:42.147701Z",
+      "newestAvailableAt": "2026-12-23T16:19:09+00:00",
+      "lastProfileSuccessAt": "2026-12-23T16:41:59.899727Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-12-23T09:01:00Z"
+      "newestPostAt": "2026-12-23T16:19:09Z"
     },
     {
       "id": "moon-x",
       "name": "The Moon Show – X",
       "handle": "TheMoonShow",
       "url": "https://x.com/TheMoonShow",
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-23T09:14:42.147701Z",
+      "lastSuccessAt": "2026-12-23T16:41:59.899727Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 12
+          "eligiblePosts": 13
         }
       ],
-      "newestAvailableAt": "2026-12-23T09:03:34+00:00",
-      "lastProfileSuccessAt": "2026-12-23T09:14:42.147701Z",
+      "newestAvailableAt": "2026-12-23T16:41:38+00:00",
+      "lastProfileSuccessAt": "2026-12-23T16:41:59.899727Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-12-23T09:03:34Z"
+      "newestPostAt": "2026-12-23T16:41:22Z"
     },
     {
       "id": "saylor-x",
       "name": "Michael Saylor – X",
       "handle": "saylor",
       "url": "https://x.com/saylor",
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
       "lastSuccessAt": "2026-12-18T18:30:44.795748Z",
@@ -3921,10 +4036,8 @@
         },
         {
           "method": "screen-name",
-          "result": "error",
-          "error": "HTTPError",
-          "httpStatus": 429,
-          "retryAfterAt": "2026-12-23T09:44:42.147701Z"
+          "result": "empty",
+          "eligiblePosts": 0
         },
         {
           "method": "x-public-profile-reference",
@@ -3982,13 +4095,11 @@
         }
       ],
       "newestAvailableAt": "2026-04-04T14:37:46+00:00",
-      "lastProfileSuccessAt": "2026-12-23T09:14:42.147701Z",
-      "errorType": "HTTPError",
-      "httpStatus": 429,
+      "lastProfileSuccessAt": "2026-12-23T16:41:59.899727Z",
       "profileConnection": "limited",
       "message": "Sparade originalposter från den enskilda X-endpointen visas. Profilflödet är begränsat.",
       "method": "cached-individual-post",
-      "count": 4,
+      "count": 3,
       "newestPostAt": "2026-12-13T13:12:32Z"
     },
     {
@@ -3996,28 +4107,16 @@
       "name": "Bitcoin Archive – X",
       "handle": "BitcoinArchive",
       "url": "https://x.com/BitcoinArchive",
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-23T09:14:42.147701Z",
+      "lastSuccessAt": "2026-12-23T16:41:59.899727Z",
       "lastIndividualSuccessAt": "2026-10-26T16:03:04.261845Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 13
-        },
-        {
-          "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
-        },
-        {
-          "method": "public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "eligiblePosts": 12
         },
         {
           "method": "individual-post",
@@ -4062,19 +4161,19 @@
           "error": "HTTPError"
         }
       ],
-      "newestAvailableAt": "2026-12-22T23:06:11+00:00",
-      "lastProfileSuccessAt": "2026-12-23T09:14:42.147701Z",
+      "newestAvailableAt": "2026-12-23T16:32:44+00:00",
+      "lastProfileSuccessAt": "2026-12-23T16:41:59.899727Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-12-22T23:06:11Z"
+      "newestPostAt": "2026-12-23T16:32:44Z"
     },
     {
       "id": "mmcrypto-x",
       "name": "MMCrypto – X",
       "handle": "MMCrypto",
       "url": "https://x.com/MMCrypto",
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
       "lastSuccessAt": "2026-12-18T18:30:44.795748Z",
@@ -4087,10 +4186,8 @@
         },
         {
           "method": "screen-name",
-          "result": "error",
-          "error": "HTTPError",
-          "httpStatus": 429,
-          "retryAfterAt": "2026-12-23T09:44:42.147701Z"
+          "result": "empty",
+          "eligiblePosts": 0
         },
         {
           "method": "x-public-profile-reference",
@@ -4134,9 +4231,7 @@
         }
       ],
       "newestAvailableAt": "2025-08-24T03:57:06+00:00",
-      "lastProfileSuccessAt": "2026-12-23T09:14:42.147701Z",
-      "errorType": "HTTPError",
-      "httpStatus": 429,
+      "lastProfileSuccessAt": "2026-12-23T16:41:59.899727Z",
       "profileConnection": "limited",
       "message": "Sparade originalposter från den enskilda X-endpointen visas. Profilflödet är begränsat.",
       "method": "cached-individual-post",
@@ -4148,7 +4243,7 @@
       "name": "Crypto Kid – X",
       "handle": "CryptoKid",
       "url": "https://x.com/CryptoKid",
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
       "lastSuccessAt": "2026-12-18T18:30:44.795748Z",
@@ -4161,10 +4256,8 @@
         },
         {
           "method": "screen-name",
-          "result": "error",
-          "error": "HTTPError",
-          "httpStatus": 429,
-          "retryAfterAt": "2026-12-23T09:44:42.147701Z"
+          "result": "empty",
+          "eligiblePosts": 0
         },
         {
           "method": "x-public-profile-reference",
@@ -4222,9 +4315,7 @@
         }
       ],
       "newestAvailableAt": "2025-11-04T21:36:38+00:00",
-      "lastProfileSuccessAt": "2026-12-23T09:14:42.147701Z",
-      "errorType": "HTTPError",
-      "httpStatus": 429,
+      "lastProfileSuccessAt": "2026-12-23T16:41:59.899727Z",
       "profileConnection": "limited",
       "message": "Sparade originalposter från den enskilda X-endpointen visas. Profilflödet är begränsat.",
       "method": "cached-individual-post",
@@ -4249,19 +4340,19 @@
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/saylor": {
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/MMCrypto": {
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/CryptoKid": {
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
@@ -4273,21 +4364,21 @@
       "error": "HTTPError"
     },
     "x-public-profile:cryptokid": {
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "links": [],
       "method": "x-public-profile",
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "x-public-profile:mmcrypto": {
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "links": [],
       "method": "x-public-profile",
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "x-public-profile:saylor": {
-      "checkedAt": "2026-12-23T09:14:42.147701Z",
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
       "links": [],
       "method": "x-public-profile",
       "httpStatus": 403,
@@ -5216,21 +5307,60 @@
     "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621": {
       "checkedAt": "2026-12-23T09:14:42.147701Z",
       "links": []
+    },
+    "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining": {
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
+      "links": [
+        [
+          "BitcoinMagazine",
+          "2135737530289103260"
+        ]
+      ]
+    },
+    "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin": {
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
+      "links": []
+    },
+    "https://cryptoslate.com/ten-wallets-held-97-2-of-solanas-tokenized-treasuries-as-the-market-nearly-tripled/": {
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
+      "links": []
+    },
+    "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize": {
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
+      "links": [
+        [
+          "BitcoinMagazine",
+          "2135721528453165073"
+        ]
+      ]
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647": {
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
+      "links": [
+        [
+          "ethereumfndn",
+          "2135705290615996871"
+        ]
+      ]
+    },
+    "https://cryptoslate.com/bitcoins-january-futures-premium-was-just-71-before-borrowing-costs/": {
+      "checkedAt": "2026-12-23T16:41:59.899727Z",
+      "links": []
     }
   },
   "language": {
     "version": "x-sv-rules-v1",
-    "checkedAt": "2026-12-23T09:16:11.221594+00:00",
+    "checkedAt": "2026-12-23T16:43:38.956293+00:00",
     "original": 0,
     "reviewed": 0,
-    "automatic": 85,
-    "pending": 18,
+    "automatic": 88,
+    "pending": 13,
     "machine": {
       "engine": "translategemma-12b-sv-v1",
       "cached": 0,
-      "local": 8,
+      "local": 26,
       "freeFallback": 0,
-      "pending": 18
+      "pending": 13
     }
   }
 }
