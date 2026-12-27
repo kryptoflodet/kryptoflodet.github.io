@@ -2102,6 +2102,157 @@
           "url": "https://www.victoryparkcapital.com/article/u-s-bank-completes-its-first-stablecoin-enabled-fund-subscription/"
         }
       ]
+    },
+    {
+      "id": "2026-12-27",
+      "title": "Kryptoveckan: bitcoin åter över 50 000 dollar och USA klargör stablecoinregler",
+      "dek": "Bitcoin steg under julveckan och Aptos aktiverade stöd för en ny typ av kvantresistent signatur. Samtidigt kom nya amerikanska stablecoinregler och två företagssamarbeten som kan föra mer traditionell finans till blockkedjor.",
+      "publishedAt": "2026-12-27T20:02:23+01:00",
+      "period": "21–27 december 2026",
+      "readingMinutes": 5,
+      "takeaways": [
+        "Bitcoin handlades kring 50 200 dollar på söndagskvällen, cirka 8 procent högre än vid måndagens öppning på Coinbase.",
+        "USA:s finansdepartement fastställde hur delstatliga regelverk för stablecoinutgivare ska bedömas.",
+        "Aptos aktiverade stöd för frivilliga kvantresistenta kontosignaturer, medan Ondo och Circle presenterade nya samarbeten."
+      ],
+      "sections": [
+        {
+          "heading": "Bitcoin återhämtade sig under julveckan",
+          "paragraphs": [
+            "Bitcoin inledde veckan på cirka 46 403 dollar på Coinbase och föll under måndagen till omkring 44 425 dollar. På juldagen nådde priset ungefär 50 681 dollar, veckans högsta notering. På söndagskvällen låg bitcoin kring 50 167 dollar, en uppgång på omkring 8,1 procent från måndagens öppning.",
+            "Ether steg samtidigt från cirka 1 540 till 1 607 dollar, motsvarande drygt 4,3 procent. Som lägst handlades ether runt 1 444 dollar under tisdagen. Mot slutet av veckan hade båda valutorna alltså återhämtat sig från de tidigare bottnarna. Uppgifterna bygger på Coinbases dygnsdata i UTC, med ett ännu pågående söndagsdygn. Handelsvolymen för bitcoin på samma börs var lägre på juldagen och lördagen än på julafton. Det gör det särskilt intressant att se hur priset utvecklas när den ordinarie handeln återgår till sitt vanliga mönster efter helgerna. En enskild veckouppgång visar inte att den längre nedgången har vänt."
+          ],
+          "sourceIds": [
+            "coinbase-btc",
+            "coinbase-eth"
+          ]
+        },
+        {
+          "heading": "USA klargör reglerna för stablecoinutgivare",
+          "paragraphs": [
+            "Den 23 december publicerade USA:s finansdepartement en slutlig regel inom ramen för stablecoinlagen GENIUS Act. Den beskriver hur en delstats regelverk ska bedömas för att kunna räknas som i huvudsak likvärdigt med det federala regelverket. Utgivare av betalningsstablecoins med en sammanlagd utestående utgivning på högst 10 miljarder dollar kan under dessa förutsättningar välja tillsyn på delstatsnivå. Befintliga delstatslicensierade utgivare kan få en övergångsperiod på upp till tolv månader medan certifieringen pågår.",
+            "Dagen före meddelade den amerikanska banktillsynsmyndigheten OCC att den överväger ändringar i kravet på en separat driftsbuffert motsvarande tolv månaders utgifter. Myndigheten kommer även att pröva önskemål om anpassningar från sökande utgivare. Bufferten ska täcka driftsstörningar och är något annat än de tillgångar som backar själva stablecoinen. Kravet har inte avskaffats. Beskeden är viktiga för konkurrensen mellan olika utgivare, men de innebär inte att alla amerikanska stablecoins nu har godkänts."
+          ],
+          "sourceIds": [
+            "treasury-genius",
+            "occ-backstop"
+          ]
+        },
+        {
+          "heading": "Ondo och japansk fondjätte undersöker tokeniserade ETF:er",
+          "paragraphs": [
+            "Den 23 december offentliggjorde Asset Management One och Ondo Finance en avsiktsförklaring om att undersöka hur japanska börshandlade fonder och andra investeringsprodukter kan tokeniseras på publika blockkedjor. Tokenisering innebär här att en traditionell investering representeras av en digital token som kan hanteras med blockkedjeteknik. Initiativet riktar sig enligt den japanska fondförvaltaren till behöriga investerare utanför USA och Japan.",
+            "Asset Management One förvaltade enligt Ondo omkring 500 miljarder dollar i mars 2026. Det ger en bild av samarbetspartnerns storlek, men är inte ett mått på hur mycket kapital som ska flyttas till blockkedjor. Ingen konkret fondlansering, tidpunkt eller investerad summa tillkännagavs i veckans besked. Det som gör samarbetet intressant är möjligheten att erbjuda exponering mot fler geografiska marknader genom tokeniserade produkter. Vilka rättigheter investerarna faktiskt får och hur inlösen fungerar kan bedömas först när produktvillkoren finns."
+          ],
+          "sourceIds": [
+            "ondo-japan",
+            "amone-japan"
+          ]
+        },
+        {
+          "heading": "Circle satsar på derivathandel med USDC på Arc",
+          "paragraphs": [
+            "Circle och Variational Research presenterade den 22 december ett strategiskt samarbete för att föra handelsplattformen Omni till Circles blockkedja Arc. Circle har åtagit sig en satsning på 300 miljoner dollar, där en investering på 100 miljoner dollar i Variational ingår. Affärerna förutsätter att sedvanliga villkor för slutförande uppfylls. Nya konton ska enligt planen börja avveckla affärer på Arc under de kommande veckorna; befintliga användare ska kunna flytta sina positioner senare.",
+            "Omni erbjuder handel med derivat, alltså avtal vars värde följer exempelvis en kryptovaluta, aktie eller råvara. Handeln använder USDC för säkerheter och avveckling. Företagen räknar med att flytten ska föra med sig över 200 miljoner dollar i USDC-insättningar och likviditet, men det är en förväntan och inte ett redan uppmätt inflöde. Samarbetet visar hur stablecoins kan användas i finansiell infrastruktur även för andra marknader än krypto. Derivathandel med hävstång innebär samtidigt betydande risk för förluster."
+          ],
+          "sourceIds": [
+            "circle-arc"
+          ]
+        },
+        {
+          "heading": "Aptos aktiverade en ny kvantresistent signaturmetod",
+          "paragraphs": [
+            "Aptos genomförde den 21 december styrningsförslag AIP-137 på huvudnätet. Omröstningen fick cirka 309,9 miljoner APT i röster för och inga emot. Det innebär att nätverket nu stöder kontosignaturer med metoden SLH-DSA-SHA2-128s, som standardiserats av amerikanska NIST. Digitala signaturer används för att verifiera att en transaktion godkänts av rätt kontoinnehavare.",
+            "Den nya metoden bygger på hashfunktioner och är utformad för att motstå även framtida kvantdatorer. Skyddet är frivilligt; ett aktiverat stöd betyder inte att alla befintliga konton redan har bytt nycklar. Metoden ger dessutom större signaturer än de vanliga, vilket ökar datamängden. Veckans besked är ett konkret exempel på hur utvecklingen går från forskning till fungerande nätverksstöd, och varför plånböckernas stöd och praktiska kostnader blir viktiga framöver."
+          ],
+          "sourceIds": [
+            "aptos-vote",
+            "aptos-aip"
+          ]
+        },
+        {
+          "heading": "BitGo tillerkänns 100 miljoner dollar i tvisten med Galaxy",
+          "paragraphs": [
+            "En domstol i Delaware kom den 21 december fram till att Galaxy Digital felaktigt hade frånträtt avtalet om ett samgående med kryptoförvaringsbolaget BitGo. Domstolen tillerkände BitGo 100 miljoner dollar i skadestånd. Beloppet motsvarar den avtalsersättning som domstolen bedömde att BitGo annars hade fått när affären inte slutfördes.",
+            "Galaxy uppgav dagen därpå i en rapport till SEC att bolaget inte håller med om beslutet och avser att överklaga efter att den slutliga domen meddelats. Enligt rapporten tillkommer även ränta på skadeståndsbeloppet. Fallet visar vilka ekonomiska följder ett avbrutet förvärv kan få för stora aktörer inom kryptobranschen. Det innebär däremot ingen direkt förändring av reglerna för kunders kryptoförvaring."
+          ],
+          "sourceIds": [
+            "delaware-bitgo",
+            "galaxy-sec"
+          ]
+        },
+        {
+          "heading": "Det här är värt att följa",
+          "paragraphs": [
+            "Inför årsskiftet är en viktig marknadsfråga om bitcoins återhämtning håller när handelsaktiviteten normaliseras. För stablecoins blir nästa steg hur USA:s certifieringsprocess och eventuella anpassningar av driftsbufferten genomförs. För Ondo och Circle är konkreta lanseringar och faktisk användning mer informativa än samarbetenas annonserade ambitioner. Aptos är dessutom värt att följa som exempel på hur blockkedjor i praktiken inför nya säkerhetsmetoder."
+          ],
+          "sourceIds": [
+            "coinbase-btc",
+            "treasury-genius",
+            "occ-backstop",
+            "ondo-japan",
+            "circle-arc",
+            "aptos-vote"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "coinbase-btc",
+          "name": "Coinbase Exchange – BTC-USD, dygnsdata 21–27 december 2026",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-12-21T00%3A00%3A00Z&end=2026-12-28T00%3A00%3A00Z"
+        },
+        {
+          "id": "coinbase-eth",
+          "name": "Coinbase Exchange – ETH-USD, dygnsdata 21–27 december 2026",
+          "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=86400&start=2026-12-21T00%3A00%3A00Z&end=2026-12-28T00%3A00%3A00Z"
+        },
+        {
+          "id": "treasury-genius",
+          "name": "USA:s finansdepartement – slutlig regel om delstatlig stablecointillsyn, 23 december",
+          "url": "https://home.treasury.gov/news/press-releases/sb0721/"
+        },
+        {
+          "id": "occ-backstop",
+          "name": "OCC – Bulletin 2026-67 om driftsbuffert, 22 december",
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html"
+        },
+        {
+          "id": "ondo-japan",
+          "name": "Ondo Finance – samarbete med Asset Management One, 23 december",
+          "url": "https://ondo.finance/blog/ondo-finance-and-asset-management-one"
+        },
+        {
+          "id": "amone-japan",
+          "name": "Asset Management One – pressmeddelande om avsiktsförklaringen, 23 december",
+          "url": "https://www.am-one.co.jp/pdf/english/197/20261223_AMOne_newsrelease.pdf"
+        },
+        {
+          "id": "circle-arc",
+          "name": "Circle – pressmeddelande om samarbetet med Variational, 22 december",
+          "url": "https://investor.circle.com/news/news-details/2026/Variational-and-Circle-Announce-Strategic-Partnership-to-Bring-Derivatives-Trading-to-Arc/default.aspx"
+        },
+        {
+          "id": "aptos-vote",
+          "name": "Aptos Governance – förslag 208, genomfört 21 december",
+          "url": "https://governance.aptosfoundation.org/proposal/208?votesPage=0"
+        },
+        {
+          "id": "aptos-aip",
+          "name": "Aptos Foundation – teknisk specifikation AIP-137",
+          "url": "https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-137-post-quantum-aptos-accounts-via-slh-dsa-sha2-128s.md"
+        },
+        {
+          "id": "delaware-bitgo",
+          "name": "Delawares Court of Chancery – beslut i BitGo mot Galaxy Digital, 21 december",
+          "url": "https://courts.delaware.gov/opinions/download.aspx?id=405340"
+        },
+        {
+          "id": "galaxy-sec",
+          "name": "SEC – Galaxy Digitals Form 8-K, 22 december",
+          "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000122/glxy-20261222.htm"
+        }
+      ]
     }
   ]
 }
