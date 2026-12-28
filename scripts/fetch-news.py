@@ -5,6 +5,8 @@ from crypto_scope import crypto_only
 from reader_content import PlainText,feed_excerpt
 from editorial import canonical_url,deduplicate,enrich,readable,select_important
 from x_sources import sources as x_sources
+from publisher_feeds import FeedError,blog_entries,blog_index,download,recent_entries
+from urllib.error import HTTPError
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 TARGET=ROOT/'public/data/news.json'
 ARCHIVE=ROOT/'public/data/archive.json'
@@ -60,14 +62,39 @@ def youtube_feed_url(handle,fetch=getattr(urllib.request,'urlopen',None)):
  if len(channel_ids)!=1:raise ValueError('Could not resolve one YouTube channel ID')
  return 'https://www.youtube.com/feeds/videos.xml?channel_id='+channel_ids.pop()
 
-def parse_feed(payload,source,now):
+def fetch_rows(spec,source,now):
+ url=youtube_feed_url(spec['youtubeHandle']) if spec.get('youtubeHandle') else spec['url']
+ blog_url=spec.get('blogUrl')
+ if blog_url:
+  page=blog_index(blog_url)
+  try:
+   payload=download(url,strict=True)
+  except OSError as exc:
+   reason=f'HTTP {exc.code}' if isinstance(exc,HTTPError) else type(exc).__name__
+   source.update(url=blog_url,coverage='Reservhämtning direkt från bloggen. Högst tre inlägg. RSS-index: '+reason+'.')
+   return parse_records(recent_entries(blog_url,page,now),source,now)
+  return parse_feed(payload,source,now,blog=(blog_url,page))
+ payload=download(url,strict=bool(spec.get('articlePrefix')))
+ return parse_feed(payload,source,now,article_prefix=spec.get('articlePrefix'),indirect=spec.get('indirect',False))
+
+def parse_feed(payload,source,now,*,blog=None,article_prefix=None,indirect=False):
  if b'<!DOCTYPE' in (payload if isinstance(payload,bytes) else payload.encode()).upper():raise ValueError('DTD is not permitted')
- root=ET.fromstring(payload);entries=root.findall('./channel/item') or root.findall('{http://www.w3.org/2005/Atom}entry');result=[]
+ root=ET.fromstring(payload);entries=root.findall('./channel/item') or root.findall('{http://www.w3.org/2005/Atom}entry')
  if not entries:
   if root.tag in ('rss','{http://www.w3.org/2005/Atom}feed'):return []
-  raise ValueError('Not RSS/Atom')
- for entry in entries[:25]:
-  fields={el.tag.split('}')[-1]:''.join(el.itertext()) for el in entry}
+  raise FeedError('Inte RSS/Atom')
+ if blog:
+  records=blog_entries(entries[:25],*blog)
+ else:
+  records=[(entry,{el.tag.split('}')[-1]:''.join(el.itertext()) for el in entry}) for entry in entries[:25]]
+ if article_prefix:
+  records=[(entry,f) for entry,f in records if re.fullmatch(re.escape(article_prefix)+r'[a-zA-Z0-9_-]+/?',f.get('link','').strip())]
+  if not records:raise FeedError('Inga matchande artikellänkar')
+ return parse_records(records,source,now,indirect)
+
+def parse_records(records,source,now,indirect=False):
+ result=[]
+ for entry,fields in records:
   title=clean(fields.get('title',''));link=fields.get('link','').strip()
   if not link:link=next((e.attrib.get('href','') for e in entry if e.tag.endswith('link') and e.attrib.get('rel','alternate')=='alternate'),'')
   try:key=canonical_url(link)
@@ -88,7 +115,7 @@ def parse_feed(payload,source,now):
   coins=[c for c,words in COINS.items() if any(re.search(r'\b'+re.escape(w)+r'\b',title,re.I) for w in words)]
   category='Reglering' if source['id']=='sec' else 'ETF' if re.search(r'\bETF',title,re.I) else 'Bitcoin' if coins==['BTC'] else 'Ethereum' if coins==['ETH'] else 'Altcoins' if coins else 'Institutioner'
   uid=hashlib.sha256(key.encode()).hexdigest()[:20]
-  result.append(dict(sourceText=source_text,id=uid,eventKey=key,originalTitle=title,originalText=title,originalLanguage=source.get('language','en'),title=title,translation='',summary='',why='',author=source['name'],publishedAt=published,importedAt=now,category=category,coins=coins,topics=coins or [category],sourceId=source['id'],channel=source.get('channel','RSS'),originalUrl=link,sourceType=source['type'],evidence=[dict(sourceId=source['id'],url=link,originId=key,direct=True,verified=False)],status='unconfirmed',confidence=0,sentiment='Neutral',importance=2,breaking=False,demo=False,analysisMethod='automated'))
+  result.append(dict(sourceText=source_text,id=uid,eventKey=key,originalTitle=title,originalText=title,originalLanguage=source.get('language','en'),title=title,translation='',summary='',why='',author=source['name'],publishedAt=published,importedAt=now,category=category,coins=coins,topics=coins or [category],sourceId=source['id'],channel=source.get('channel','RSS'),originalUrl=link,sourceType=source['type'],evidence=[dict(sourceId=source['id'],url=link,originId=key,direct=not indirect,verified=False)],status='unconfirmed',confidence=0,sentiment='Neutral',importance=2,breaking=False,demo=False,analysisMethod='automated'))
  return result
 
 def read_json(path,default):
@@ -113,17 +140,18 @@ def main():
  def fetch(spec):
   sid=spec['id'];public_url='https://x.com/'+spec['handle'] if spec.get('channel')=='X' else spec['url']
   s=dict(id=sid,name=spec['name'],type=spec['type'],channel=spec.get('channel','RSS'),url=public_url,trust=0,enabled=True,connection='planned',independenceGroup=sid,checkedAt=now,language=spec.get('language','en'),coverage=spec.get('coverage','Direkt RSS från utgivaren'))
-  if spec.get('disabledReason'):s.update(enabled=False,error=spec['disabledReason']);return s,[]
+  prior=next((v for v in old['sources'] if v['id']==sid),{})
+  if spec.get('disabledReason'):
+   s.update(enabled=False,error=spec['disabledReason'],lastSuccessAt=prior.get('lastSuccessAt'))
+   return s,[]
   try:
-   feed_url=youtube_feed_url(spec['youtubeHandle']) if spec.get('youtubeHandle') else spec['url']
-   req=urllib.request.Request(feed_url,headers={'User-Agent':'Kryptopuls/2.0 (+https://kryptopuls.se)','Accept':'application/rss+xml, application/atom+xml, application/xml'})
-   with urllib.request.urlopen(req,timeout=12) as r:payload=r.read(3_000_001)
-   if len(payload)>3_000_000:raise ValueError('Feed too large')
-   rows=parse_feed(payload,s,now);s.update(connection='connected',lastSuccessAt=now,count=len(rows));print(f'{sid}: {len(rows)} kandidater',flush=True);return s,rows
+   rows=fetch_rows(spec,s,now)
+   s.update(connection='connected',lastSuccessAt=now,count=len(rows));print(f'{sid}: {len(rows)} kandidater',flush=True);return s,rows
   except Exception as exc:
-   prior=next((v for v in old['sources'] if v['id']==sid),{})
+   reason=f'HTTP {exc.code}' if isinstance(exc,HTTPError) else type(exc).__name__
+   if isinstance(exc,FeedError):reason=str(exc)
    # Never print URLs/errors that could contain a private RSSHub access token.
-   s.update(error='Källan kunde inte hämtas ('+type(exc).__name__+'). Tidigare publicerade nyheter behålls.',lastSuccessAt=prior.get('lastSuccessAt'));print(f'{sid}: {type(exc).__name__}',flush=True);return s,[]
+   s.update(connection='error',error='Källan kunde inte hämtas ('+reason+'). Tidigare publicerade nyheter behålls.',lastSuccessAt=prior.get('lastSuccessAt'));print(f'{sid}: {reason}',flush=True);return s,[]
  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:results=list(pool.map(fetch,FEEDS+x_sources(ROOT)))
  registry=[s for s,_ in results]
  candidates=prioritize_candidates(deduplicate([n for _,rows in results for n in rows]))

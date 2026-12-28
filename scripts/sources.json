@@ -35,9 +35,11 @@
     "id": "watcher",
     "name": "Watcher.Guru",
     "type": "MEDIA",
-    "url": "https://watcher.guru/news/feed",
+    "url": "https://watcherguru.com/",
     "language": "en",
-    "category": null
+    "category": null,
+    "coverage": "Direktflödet är inaktivt. Se Watcher.Guru – mediebevakning.",
+    "disabledReason": "Den tidigare RSS-adressen leder till en webbsida. Inget fungerande kostnadsfritt direktflöde har verifierats."
   },
   {
     "id": "ethereum",
@@ -67,25 +69,31 @@
     "id": "solana",
     "name": "Solana",
     "type": "OFFICIELL",
-    "url": "https://solana.com/news/rss.xml",
+    "url": "https://solana-com-media.vercel.app/news/rss.xml",
     "language": "en",
-    "category": null
+    "category": null,
+    "articlePrefix": "https://solana.com/news/",
+    "coverage": "Solana News via Solanas medieserver. Endast artiklar på solana.com/news."
   },
   {
     "id": "ondo",
     "name": "Ondo Finance",
     "type": "OFFICIELL",
-    "url": "https://blog.ondo.finance/rss/",
+    "url": "https://news.google.com/rss/search?q=site%3Aondo.finance%2Fblog+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
     "language": "en",
-    "category": null
+    "category": null,
+    "blogUrl": "https://ondo.finance/blog",
+    "coverage": "Rubriker och datum via Google Nyheter. Endast rubriker med en entydig länk på utgivarens blogg tas med."
   },
   {
     "id": "chainlink",
     "name": "Chainlink",
     "type": "OFFICIELL",
-    "url": "https://blog.chain.link/rss/",
+    "url": "https://news.google.com/rss/search?q=site%3Achain.link%2Fblog+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
     "language": "en",
-    "category": null
+    "category": null,
+    "blogUrl": "https://chain.link/blog",
+    "coverage": "Rubriker och datum via Google Nyheter. Endast rubriker med en entydig länk på utgivarens blogg tas med."
   },
   {
     "id": "cryptonews",
@@ -145,7 +153,8 @@
     "url": "https://news.google.com/rss/search?q=%22Watcher.Guru%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
     "language": "en",
     "category": null,
-    "coverage": "Mediebevakning via Google Nyheter. Inte ett komplett X-flöde."
+    "coverage": "Mediebevakning via Google Nyheter. Träffarna är inte direktinlägg från Watcher.Guru.",
+    "indirect": true
   },
   {
     "id": "bitcoin-watch",
