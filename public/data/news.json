@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T10:23:48.582361Z",
+  "generatedAt": "2026-12-28T14:18:36.345861Z",
   "items": [
     {
       "id": "e0d8099509764f8cd530",
@@ -1542,10 +1542,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "coindesk",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Direkt RSS från utgivaren",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 13
     },
     {
@@ -1558,11 +1558,11 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "cointelegraph",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Direkt RSS från utgivaren",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
-      "count": 22
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 23
     },
     {
       "id": "decrypt",
@@ -1574,10 +1574,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "decrypt",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Direkt RSS från utgivaren",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 17
     },
     {
@@ -1590,26 +1590,26 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "bitcoinmag",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Direkt RSS från utgivaren",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
-      "count": 8
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 9
     },
     {
       "id": "watcher",
       "name": "Watcher.Guru",
       "type": "MEDIA",
       "channel": "RSS",
-      "url": "https://watcher.guru/news/feed",
+      "url": "https://watcherguru.com/",
       "trust": 0,
-      "enabled": true,
+      "enabled": false,
       "connection": "planned",
       "independenceGroup": "watcher",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
-      "coverage": "Direkt RSS från utgivaren",
-      "error": "Källan kunde inte hämtas (ValueError). Tidigare publicerade nyheter behålls.",
+      "coverage": "Direktflödet är inaktivt. Se Watcher.Guru – mediebevakning.",
+      "error": "Den tidigare RSS-adressen leder till en webbsida. Inget fungerande kostnadsfritt direktflöde har verifierats.",
       "lastSuccessAt": "2026-11-17T03:11:54.992392Z"
     },
     {
@@ -1622,10 +1622,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "ethereum",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Direkt RSS från utgivaren",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 1
     },
     {
@@ -1638,10 +1638,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "sui",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Direkt RSS från utgivaren",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 0
     },
     {
@@ -1654,10 +1654,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "sec",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Direkt RSS från utgivaren",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 0
     },
     {
@@ -1665,48 +1665,48 @@
       "name": "Solana",
       "type": "OFFICIELL",
       "channel": "RSS",
-      "url": "https://solana.com/news/rss.xml",
+      "url": "https://solana-com-media.vercel.app/news/rss.xml",
       "trust": 0,
       "enabled": true,
-      "connection": "planned",
+      "connection": "connected",
       "independenceGroup": "solana",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
-      "coverage": "Direkt RSS från utgivaren",
-      "error": "Källan kunde inte hämtas (HTTPError). Tidigare publicerade nyheter behålls.",
-      "lastSuccessAt": "2026-10-28T13:22:29.876794Z"
+      "coverage": "Solana News via Solanas medieserver. Endast artiklar på solana.com/news.",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 1
     },
     {
       "id": "ondo",
       "name": "Ondo Finance",
       "type": "OFFICIELL",
       "channel": "RSS",
-      "url": "https://blog.ondo.finance/rss/",
+      "url": "https://news.google.com/rss/search?q=site%3Aondo.finance%2Fblog+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
       "trust": 0,
       "enabled": true,
-      "connection": "planned",
+      "connection": "connected",
       "independenceGroup": "ondo",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
-      "coverage": "Direkt RSS från utgivaren",
-      "error": "Källan kunde inte hämtas (HTTPError). Tidigare publicerade nyheter behålls.",
-      "lastSuccessAt": null
+      "coverage": "Rubriker och datum via Google Nyheter. Endast rubriker med en entydig länk på utgivarens blogg tas med.",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 1
     },
     {
       "id": "chainlink",
       "name": "Chainlink",
       "type": "OFFICIELL",
       "channel": "RSS",
-      "url": "https://blog.chain.link/rss/",
+      "url": "https://news.google.com/rss/search?q=site%3Achain.link%2Fblog+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
       "trust": 0,
       "enabled": true,
-      "connection": "planned",
+      "connection": "connected",
       "independenceGroup": "chainlink",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
-      "coverage": "Direkt RSS från utgivaren",
-      "error": "Källan kunde inte hämtas (ValueError). Tidigare publicerade nyheter behålls.",
-      "lastSuccessAt": null
+      "coverage": "Rubriker och datum via Google Nyheter. Endast rubriker med en entydig länk på utgivarens blogg tas med.",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 1
     },
     {
       "id": "cryptonews",
@@ -1718,10 +1718,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "cryptonews",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Direkt RSS från utgivaren",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 16
     },
     {
@@ -1734,10 +1734,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "theblock",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Direkt RSS från utgivaren",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 17
     },
     {
@@ -1750,11 +1750,11 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "cryptoslate",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Direkt RSS från utgivaren",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
-      "count": 7
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 6
     },
     {
       "id": "saylor-watch",
@@ -1766,10 +1766,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "saylor-watch",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Mediebevakning via Google Nyheter. Inte ett komplett X-flöde.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 23
     },
     {
@@ -1782,11 +1782,11 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "rover-watch",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Mediebevakning via Google Nyheter. Inte ett komplett X-flöde.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
-      "count": 8
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 7
     },
     {
       "id": "moon-watch",
@@ -1798,11 +1798,11 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "moon-watch",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Mediebevakning via Google Nyheter. Inte ett komplett X-flöde.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
-      "count": 4
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 5
     },
     {
       "id": "watcher-watch",
@@ -1814,11 +1814,11 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "watcher-watch",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
-      "coverage": "Mediebevakning via Google Nyheter. Inte ett komplett X-flöde.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
-      "count": 5
+      "coverage": "Mediebevakning via Google Nyheter. Träffarna är inte direktinlägg från Watcher.Guru.",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 4
     },
     {
       "id": "bitcoin-watch",
@@ -1830,10 +1830,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "bitcoin-watch",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Mediebevakning via Google Nyheter. Inte ett komplett X-flöde.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 0
     },
     {
@@ -1846,11 +1846,11 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "moon-video",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Videor från den egna YouTube-kanalen. Inte X-inlägg.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
-      "count": 12
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 11
     },
     {
       "id": "rover-video",
@@ -1862,10 +1862,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "rover-video",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Videor från den egna YouTube-kanalen. Inte X-inlägg.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 15
     },
     {
@@ -1878,11 +1878,11 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "coinmarketcap",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Offentligt indexerade Community-artiklar via Google Nyheter. Inläggen är inte automatiskt verifierade av CoinMarketCap.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
-      "count": 4
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
+      "count": 2
     },
     {
       "id": "coinglass",
@@ -1894,10 +1894,11 @@
       "enabled": false,
       "connection": "planned",
       "independenceGroup": "coinglass",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Inte ansluten: nyhets-API kräver separat åtkomst.",
-      "error": "Direkt nyhetsflöde kräver CoinGlass API-åtkomst. Datadiagram räknas inte som nyhetsartiklar."
+      "error": "Direkt nyhetsflöde kräver CoinGlass API-åtkomst. Datadiagram räknas inte som nyhetsartiklar.",
+      "lastSuccessAt": null
     },
     {
       "id": "altcoin-daily-video",
@@ -1909,10 +1910,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "altcoin-daily-video",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Videor från Altcoin Dailys egen YouTube-kanal. Kryptorelaterade rubriker översätts till svenska; videon visas på originalspråket.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 11
     },
     {
@@ -1925,10 +1926,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "felix-video",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "sv",
       "coverage": "Direkt från Felix Nordqvists YouTube-kanal. Endast videor med ett uttryckligt kryptoämne i rubriken tas med. Allmän börs och privatekonomi sorteras bort.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 0
     },
     {
@@ -1941,10 +1942,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "mmcrypto-video",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Videor från MMCryptos YouTube-kanal. Videon visas på originalspråket och nyheten sammanfattas på svenska.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 6
     },
     {
@@ -1957,10 +1958,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "diary-video",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Kryptorelaterade intervjuer från The Diary of a CEO. Endast videor med tydlig koppling till krypto tas med.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 0
     },
     {
@@ -1973,10 +1974,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "pbd-video",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Kryptorelaterade intervjuer och samtal från PBD Podcast. Endast videor med tydlig koppling till krypto tas med.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 0
     },
     {
@@ -1989,10 +1990,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "cryptokid-video",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Kryptorelaterade videor från CryptoKid.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 15
     },
     {
@@ -2005,10 +2006,10 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "cryptocurrently-video",
-      "checkedAt": "2026-12-28T10:23:48.582361Z",
+      "checkedAt": "2026-12-28T14:18:36.345861Z",
       "language": "en",
       "coverage": "Kryptorelaterade videor från CryptoCurrently.",
-      "lastSuccessAt": "2026-12-28T10:23:48.582361Z",
+      "lastSuccessAt": "2026-12-28T14:18:36.345861Z",
       "count": 0
     },
     {
@@ -2021,7 +2022,7 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "watcher-x",
-      "checkedAt": "2026-12-28T10:23:50.202167Z",
+      "checkedAt": "2026-12-28T14:18:39.562497Z",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning. ",
       "count": 30
     },
@@ -2035,7 +2036,7 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "rover-x",
-      "checkedAt": "2026-12-28T10:23:50.202167Z",
+      "checkedAt": "2026-12-28T14:18:39.562497Z",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning. ",
       "count": 30
     },
@@ -2049,7 +2050,7 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "moon-x",
-      "checkedAt": "2026-12-28T10:23:50.202167Z",
+      "checkedAt": "2026-12-28T14:18:39.562497Z",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning. ",
       "count": 30
     },
@@ -2063,7 +2064,7 @@
       "enabled": true,
       "connection": "limited",
       "independenceGroup": "saylor-x",
-      "checkedAt": "2026-12-28T10:23:50.202167Z",
+      "checkedAt": "2026-12-28T14:18:39.562497Z",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning. Profilflödet gav bara äldre eller irrelevanta poster. Inga aktuella originalposter kunde verifieras i reservvägen.",
       "count": 0
     },
@@ -2077,7 +2078,7 @@
       "enabled": true,
       "connection": "connected",
       "independenceGroup": "bitcoin-archive-x",
-      "checkedAt": "2026-12-28T10:23:50.202167Z",
+      "checkedAt": "2026-12-28T14:18:39.562497Z",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning. ",
       "count": 30
     },
@@ -2091,7 +2092,7 @@
       "enabled": true,
       "connection": "limited",
       "independenceGroup": "mmcrypto-x",
-      "checkedAt": "2026-12-28T10:23:50.202167Z",
+      "checkedAt": "2026-12-28T14:18:39.562497Z",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning. Sparade originalposter från den enskilda X-endpointen visas. Profilflödet är begränsat.",
       "count": 1
     },
@@ -2105,7 +2106,7 @@
       "enabled": true,
       "connection": "limited",
       "independenceGroup": "kid-x",
-      "checkedAt": "2026-12-28T10:23:50.202167Z",
+      "checkedAt": "2026-12-28T14:18:39.562497Z",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning. Sparade originalposter från den enskilda X-endpointen visas. Profilflödet är begränsat.",
       "count": 3
     }
@@ -2113,15 +2114,15 @@
   "intervalMinutes": 5,
   "importantIds": [],
   "health": {
-    "checkedAt": "2026-12-28T10:23:48.582361Z",
-    "sourcesConnected": 25,
-    "sourcesTotal": 29,
+    "checkedAt": "2026-12-28T14:18:36.345861Z",
+    "sourcesConnected": 28,
+    "sourcesTotal": 28,
     "candidates": 204,
     "published": 28,
     "held": 204,
     "heldReasons": {
-      "awaiting_editorial_review": 33,
-      "insufficient_source": 171
+      "insufficient_source": 171,
+      "awaiting_editorial_review": 33
     },
     "editorAttempts": 0,
     "paidApis": false,
