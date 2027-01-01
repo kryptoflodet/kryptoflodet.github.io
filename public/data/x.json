@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-12-31T22:18:26.833708Z",
+  "generatedAt": "2027-01-01T02:54:37.985330Z",
   "posts": [
+    {
+      "sourceTruncated": false,
+      "media": [
+        {
+          "url": "https://pbs.twimg.com/media/Ha5__sqWQAAkd61.jpg",
+          "alt": ""
+        }
+      ],
+      "id": "2138787631878033702",
+      "handle": "cryptorover",
+      "author": "Crypto Rover",
+      "sourceId": "rover-x",
+      "url": "https://x.com/cryptorover/status/2138787631878033702",
+      "publishedAt": "2027-01-01T00:01:22Z",
+      "text": "💥BREAKING: Bitcoin just closed two consecutive years in the red for the first time EVER!\n\nWill 2027 finally be green? https://t.co/gyZeK17xB4",
+      "coins": [
+        "BTC"
+      ],
+      "categories": [
+        "Bitcoin"
+      ],
+      "originalLanguage": "en",
+      "kind": "original-x-post",
+      "verified": false,
+      "discoveredVia": "x-embed",
+      "contextSource": null,
+      "swedish": {
+        "text": "Bitcoin har nu för första gången någonsin avslutat två på varandra följande år med förluster!\n\nKommer 2027 äntligen att vara ett \"grönt\" år?",
+        "method": "translation",
+        "sourceHash": "cae6b84910192dabdc55230748fc4619da8d7ca0b4091ac919bb52fdbf1ce399",
+        "engine": "translategemma-12b-sv-v1",
+        "qualityVersion": "x-swedish-v5"
+      }
+    },
     {
       "sourceTruncated": false,
       "media": [],
@@ -2361,42 +2395,6 @@
       "sourceTruncated": false,
       "media": [
         {
-          "url": "https://pbs.twimg.com/media/HaxMblPXIAE7keM.jpg",
-          "alt": ""
-        },
-        {
-          "url": "https://pbs.twimg.com/media/HaxMblVWYAAPj4D.jpg",
-          "alt": ""
-        }
-      ],
-      "id": "2138167965153669235",
-      "handle": "cryptorover",
-      "author": "Crypto Rover",
-      "sourceId": "rover-x",
-      "url": "https://x.com/cryptorover/status/2138167965153669235",
-      "publishedAt": "2026-12-30T06:59:02Z",
-      "text": "💥BREAKING: Another major Crypto exploit is happening right now. \n\nBittensor ($TAO) appears to have been exploited. \n\nOver the past 2 hours $12.36M worth of $TAO has been stolen.\n\nThe selling triggered a 9.6% drop in $TAO and a massive 77% crash in $WTAO. https://t.co/ZRViqDHZSz",
-      "coins": [],
-      "categories": [
-        "Marknaden"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "En annan allvarlig säkerhetsbrist inom kryptovaluta inträffar just nu.\n\nBittensor ($tao) verkar ha utsatts för ett utnyttjande.\n\nUnder de senaste 2 timmarna har för 12,36 miljoner dollar i värde av kryptovalutan $tao stulits.\n\nFörsäljningen utlöste en nedgång på 9,6 % för $tao och en enorm nedgång på 77 % för $wtao.",
-        "method": "translation",
-        "sourceHash": "308839ef8c1006c3386d78a25f25b0f804d1b5df65c84ba09427aad03827c127",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
-      "media": [
-        {
           "url": "https://pbs.twimg.com/media/Haup8rOXEAAatTj.png",
           "alt": ""
         },
@@ -2919,40 +2917,6 @@
     },
     {
       "sourceTruncated": false,
-      "media": [
-        {
-          "url": "https://pbs.twimg.com/media/HaasytYWAAAfxBD.png",
-          "alt": ""
-        }
-      ],
-      "id": "2136585103333589460",
-      "handle": "BitcoinArchive",
-      "author": "Bitcoin Archive",
-      "sourceId": "bitcoin-archive-x",
-      "url": "https://x.com/BitcoinArchive/status/2136585103333589460",
-      "publishedAt": "2026-12-25T22:09:19Z",
-      "text": "BITCOIN IS BACK ABOVE $1 TRILLION https://t.co/uxrolxjPl0",
-      "coins": [
-        "BTC"
-      ],
-      "categories": [
-        "Bitcoin"
-      ],
-      "originalLanguage": "en",
-      "kind": "original-x-post",
-      "verified": false,
-      "discoveredVia": "x-embed",
-      "contextSource": null,
-      "swedish": {
-        "text": "Bitcoin är återigen värd mer än 1 biljon dollar.",
-        "method": "translation",
-        "sourceHash": "80f6cbb6698d69498e42b6d41430fd4d880cf03e693e6ebf028de4547a834347",
-        "engine": "translategemma-12b-sv-v1",
-        "qualityVersion": "x-swedish-v5"
-      }
-    },
-    {
-      "sourceTruncated": false,
       "media": [],
       "id": "2136448541086331070",
       "handle": "WatcherGuru",
@@ -3460,20 +3424,31 @@
       "name": "Watcher.Guru – X",
       "handle": "WatcherGuru",
       "url": "https://x.com/WatcherGuru",
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "lastSuccessAt": "2027-01-01T02:54:37.985330Z",
       "lastIndividualSuccessAt": "2026-12-10T08:00:07.004036Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
           "eligiblePosts": 5
+        },
+        {
+          "method": "x-public-profile-reference",
+          "result": "ok",
+          "candidateIds": 0
+        },
+        {
+          "method": "public-profile-reference",
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
         }
       ],
       "newestAvailableAt": "2026-12-31T21:58:01+00:00",
-      "lastProfileSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "lastProfileSuccessAt": "2027-01-01T02:54:37.985330Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
@@ -3484,10 +3459,10 @@
       "name": "Crypto Rover – X",
       "handle": "cryptorover",
       "url": "https://x.com/cryptorover",
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "lastSuccessAt": "2027-01-01T02:54:37.985330Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
@@ -3497,9 +3472,8 @@
         },
         {
           "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "result": "ok",
+          "candidateIds": 0
         },
         {
           "method": "public-profile-reference",
@@ -3508,32 +3482,43 @@
           "error": "HTTPError"
         }
       ],
-      "newestAvailableAt": "2026-12-31T19:58:00+00:00",
-      "lastProfileSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "newestAvailableAt": "2027-01-01T00:01:22+00:00",
+      "lastProfileSuccessAt": "2027-01-01T02:54:37.985330Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-12-31T19:58:00Z"
+      "newestPostAt": "2027-01-01T00:01:22Z"
     },
     {
       "id": "moon-x",
       "name": "The Moon Show – X",
       "handle": "TheMoonShow",
       "url": "https://x.com/TheMoonShow",
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "lastSuccessAt": "2027-01-01T02:54:37.985330Z",
       "lastIndividualSuccessAt": "2026-10-20T21:38:01.422164Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
           "eligiblePosts": 9
+        },
+        {
+          "method": "x-public-profile-reference",
+          "result": "ok",
+          "candidateIds": 0
+        },
+        {
+          "method": "public-profile-reference",
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
         }
       ],
       "newestAvailableAt": "2026-12-31T21:15:00+00:00",
-      "lastProfileSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "lastProfileSuccessAt": "2027-01-01T02:54:37.985330Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
@@ -3544,7 +3529,7 @@
       "name": "Michael Saylor – X",
       "handle": "saylor",
       "url": "https://x.com/saylor",
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
       "lastSuccessAt": "2026-12-18T18:30:44.795748Z",
@@ -3560,13 +3545,12 @@
           "result": "error",
           "error": "HTTPError",
           "httpStatus": 429,
-          "retryAfterAt": "2026-12-31T22:48:26.833708Z"
+          "retryAfterAt": "2027-01-01T03:24:37.985330Z"
         },
         {
           "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "result": "ok",
+          "candidateIds": 0
         },
         {
           "method": "public-profile-reference",
@@ -3590,7 +3574,7 @@
         }
       ],
       "newestAvailableAt": "2026-04-04T14:37:46+00:00",
-      "lastProfileSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "lastProfileSuccessAt": "2027-01-01T02:54:37.985330Z",
       "errorType": "HTTPError",
       "httpStatus": 429,
       "profileConnection": "limited",
@@ -3603,16 +3587,27 @@
       "name": "Bitcoin Archive – X",
       "handle": "BitcoinArchive",
       "url": "https://x.com/BitcoinArchive",
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "connection": "connected",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
-      "lastSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "lastSuccessAt": "2027-01-01T02:54:37.985330Z",
       "lastIndividualSuccessAt": "2026-10-26T16:03:04.261845Z",
       "attempts": [
         {
           "method": "user-id",
           "result": "ok",
-          "eligiblePosts": 15
+          "eligiblePosts": 14
+        },
+        {
+          "method": "x-public-profile-reference",
+          "result": "ok",
+          "candidateIds": 0
+        },
+        {
+          "method": "public-profile-reference",
+          "result": "error",
+          "httpStatus": 403,
+          "error": "HTTPError"
         },
         {
           "method": "individual-post",
@@ -3657,19 +3652,19 @@
           "error": "HTTPError"
         }
       ],
-      "newestAvailableAt": "2026-12-31T21:23:58+00:00",
-      "lastProfileSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "newestAvailableAt": "2026-12-31T22:36:01+00:00",
+      "lastProfileSuccessAt": "2027-01-01T02:54:37.985330Z",
       "profileConnection": "connected",
       "method": "user-id",
       "count": 30,
-      "newestPostAt": "2026-12-31T21:09:22Z"
+      "newestPostAt": "2026-12-31T22:24:40Z"
     },
     {
       "id": "mmcrypto-x",
       "name": "MMCrypto – X",
       "handle": "MMCrypto",
       "url": "https://x.com/MMCrypto",
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
       "lastSuccessAt": "2026-12-18T18:30:44.795748Z",
@@ -3685,13 +3680,12 @@
           "result": "error",
           "error": "HTTPError",
           "httpStatus": 429,
-          "retryAfterAt": "2026-12-31T22:48:26.833708Z"
+          "retryAfterAt": "2027-01-01T03:24:37.985330Z"
         },
         {
           "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "result": "ok",
+          "candidateIds": 0
         },
         {
           "method": "public-profile-reference",
@@ -3708,7 +3702,7 @@
         }
       ],
       "newestAvailableAt": "2025-08-24T03:57:06+00:00",
-      "lastProfileSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "lastProfileSuccessAt": "2027-01-01T02:54:37.985330Z",
       "errorType": "HTTPError",
       "httpStatus": 429,
       "profileConnection": "limited",
@@ -3721,7 +3715,7 @@
       "name": "Crypto Kid – X",
       "handle": "CryptoKid",
       "url": "https://x.com/CryptoKid",
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "connection": "limited",
       "coverage": "Begränsat offentligt urval från X; inte fullständig bevakning.",
       "lastSuccessAt": "2026-12-18T18:30:44.795748Z",
@@ -3737,13 +3731,12 @@
           "result": "error",
           "error": "HTTPError",
           "httpStatus": 429,
-          "retryAfterAt": "2026-12-31T22:48:26.833708Z"
+          "retryAfterAt": "2027-01-01T03:24:37.985330Z"
         },
         {
           "method": "x-public-profile-reference",
-          "result": "error",
-          "httpStatus": 403,
-          "error": "HTTPError"
+          "result": "ok",
+          "candidateIds": 0
         },
         {
           "method": "public-profile-reference",
@@ -3767,7 +3760,7 @@
         }
       ],
       "newestAvailableAt": "2025-11-04T21:36:38+00:00",
-      "lastProfileSuccessAt": "2026-12-31T22:18:26.833708Z",
+      "lastProfileSuccessAt": "2027-01-01T02:54:37.985330Z",
       "errorType": "HTTPError",
       "httpStatus": 429,
       "profileConnection": "limited",
@@ -3782,157 +3775,84 @@
       "links": []
     },
     "https://www6.twstalker.com/BitcoinArchive": {
-      "checkedAt": "2026-12-31T08:38:01.463610Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/saylor": {
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/MMCrypto": {
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/CryptoKid": {
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://www6.twstalker.com/WatcherGuru": {
-      "checkedAt": "2026-12-31T08:38:01.463610Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "x-public-profile:cryptokid": {
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "x-public-profile:mmcrypto": {
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "x-public-profile:saylor": {
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "x-public-profile:watcherguru": {
-      "checkedAt": "2026-12-31T08:38:01.463610Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "x-public-profile:themoonshow": {
-      "checkedAt": "2026-12-31T16:45:03.099249Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "https://www6.twstalker.com/TheMoonShow": {
-      "checkedAt": "2026-12-31T16:45:03.099249Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "x-public-profile:cryptorover": {
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "x-public-profile:bitcoinarchive": {
-      "checkedAt": "2026-12-31T08:38:01.463610Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
-      "method": "x-public-profile",
-      "httpStatus": 403,
-      "error": "HTTPError"
+      "method": "x-public-profile"
     },
     "https://www6.twstalker.com/cryptorover": {
-      "checkedAt": "2026-12-31T22:18:26.833708Z",
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
       "links": [],
       "httpStatus": 403,
       "error": "HTTPError"
     },
     "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
       "checkedAt": "2026-12-19T20:24:22.608684Z",
-      "links": []
-    },
-    "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
-      "links": []
-    },
-    "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
-      "links": [
-        [
-          "GivnerAriel",
-          "2130798078022373855"
-        ],
-        [
-          "Cointelegraph",
-          "2133208269569024236"
-        ]
-      ]
-    },
-    "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
-      "links": [
-        [
-          "base",
-          "2133623178404802681"
-        ]
-      ]
-    },
-    "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another/": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
-      "links": []
-    },
-    "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
-      "checkedAt": "2026-12-17T22:23:01.477843Z",
-      "links": []
-    },
-    "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/": {
-      "checkedAt": "2026-12-18T01:36:50.713112Z",
-      "links": [
-        [
-          "LowBeta",
-          "2133568059579281481"
-        ]
-      ]
-    },
-    "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/": {
-      "checkedAt": "2026-12-18T01:36:50.713112Z",
-      "links": []
-    },
-    "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": {
-      "checkedAt": "2026-12-18T01:36:50.713112Z",
-      "links": []
-    },
-    "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/": {
-      "checkedAt": "2026-12-18T01:36:50.713112Z",
-      "links": []
-    },
-    "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin": {
-      "checkedAt": "2026-12-18T01:36:50.713112Z",
       "links": []
     },
     "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -5249,21 +5169,45 @@
     "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/": {
       "checkedAt": "2026-12-31T22:18:26.833708Z",
       "links": []
+    },
+    "https://cryptoslate.com/new-york-eases-stablecoin-listing-restrictions-that-have-been-in-place-since-2023/": {
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
+      "links": []
+    },
+    "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/": {
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
+      "links": []
+    },
+    "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118": {
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
+      "links": []
+    },
+    "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/": {
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
+      "links": []
+    },
+    "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers": {
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
+      "links": []
+    },
+    "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+      "checkedAt": "2027-01-01T02:54:37.985330Z",
+      "links": []
     }
   },
   "language": {
     "version": "x-sv-rules-v1",
-    "checkedAt": "2026-12-31T22:19:34.505230+00:00",
+    "checkedAt": "2027-01-01T02:55:54.047416+00:00",
     "original": 0,
     "reviewed": 0,
-    "automatic": 75,
-    "pending": 14,
+    "automatic": 76,
+    "pending": 15,
     "machine": {
       "engine": "translategemma-12b-sv-v1",
       "cached": 0,
-      "local": 6,
+      "local": 1,
       "freeFallback": 0,
-      "pending": 14
+      "pending": 15
     }
   }
 }
